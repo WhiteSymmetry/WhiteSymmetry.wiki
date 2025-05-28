@@ -99,13 +99,13 @@ https://journals.tubitak.gov.tr/physics/vol35/iss2/10/
 ISSN: 1300-0101
 eISSN: 1303-6122
 
-Keçeci, M. (2005, September 13–16). 2N-boyutlu Fujii modelinde instanton çözümleri ve bağlantı sabitinin instantonlar arasındaki rolü. Presented at Turkish Physical Society 23rd International Physics Congress, Muğla University, Türkiye. https://dx.doi.org/10.13140/RG.2.1.1441.4887
+Keçeci, M. (2005, September 13–16). 2n-boyutlu Fujii modelinde instanton çözümleri ve bağlantı sabitinin instantonlar arasındaki rolü. 2005 Dünya Fizik Yılı Türk Fizik Derneği 23. Uluslararası Fizik Kongresi, Muğla Üniversitesi, Türkiye. https://dx.doi.org/10.13140/RG.2.1.1441.4887 (Instanton Solutions in the 2n-Dimensional Fujii Model and the Role of the Coupling Constant Between Instantons. Presented at World Year of Physics 2005 Turkish Physical Society 23rd International Physics Congress, Muğla University)
 
-Keçeci, M. (2005, May). Konformal invaryant Fujii modelinin instanton tipi tam çözümü. Presented at Geleneksel Erzurum Fizik Günleri-II, Atatürk Üniversitesi, Türkiye. https://dx.doi.org/10.13140/RG.2.1.3538.6408
+Keçeci, M. (2005, May). Konformal invaryant Fujii modelinin instanton tipi tam çözümü. Geleneksel Erzurum Fizik Günleri-II, Atatürk Üniversitesi, Türkiye. https://dx.doi.org/10.13140/RG.2.1.3538.6408 (Exact Instanton-like Solution of the Conformally Invariant Fujii Model. Presented at Traditional Erzurum Physics Days-II, Atatürk University)
 
 Keçeci, M. (2002, September 16–20). Exact instanton-like solution conformal invariant of Fujii model, construct for four-dimensional and subderivative. Presented at Working Group II, Turkish Nonlinear Science Working Group, Karaburun/Izmir, Türkiye. https://dx.doi.org/10.13140/RG.2.1.1638.0964
 
-Keçeci, M. (2001). Conformal Spinor Field Theories (Master's thesis). Gebze Technical University, Institute of Science, Gebze/Kocaeli, Türkiye.
+Keçeci, M. (2001). Konformal Spinör Alan Teorileri (Yüksek Lisans Tezi). Gebze Teknik Üniversitesi, Fen Bilimleri Fakültesi, Fizik, Gebze/Kocaeli, Türkiye. (Conformal Spinor Field Theories (Master's Thesis). Gebze Technical University, Faculty of Science, Physics)
 
 ---
 
