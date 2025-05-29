@@ -33,462 +33,465 @@ Reviewer (30 International Scientific Journal, 2011 - ***, >100 English, Turkish
 
 # International Papers:
 
-Keçeci, M. (2025). Künneth Teoremi Bağlamında Özdevinimli ve Evrişimli Kuantum Algoritmalarında Yapay Zekâ Entegrasyonu ile Hata Minimizasyonu. https://doi.org/10.5281/zenodo.15540875
+1. Keçeci, M. (2025). Künneth Teoremi Bağlamında Özdevinimli ve Evrişimli Kuantum Algoritmalarında Yapay Zekâ Entegrasyonu ile Hata Minimizasyonu. https://doi.org/10.5281/zenodo.15540875
 
-Keçeci, M. (2025). The Relationship Between Gravitational Wave Observations and Quantum Computing Technologies. https://doi.org/10.5281/zenodo.15524251
+1. Keçeci, M. (2025). The Relationship Between Gravitational Wave Observations and Quantum Computing Technologies. https://doi.org/10.5281/zenodo.15524251
 
-Keçeci, M. (2025). Kütleçekimsel Dalga Gözlemleri ile Kuantum Bilgisayar Teknolojileri Arasındaki Teknolojik ve Metodolojik Bağlantılar. https://doi.org/10.5281/zenodo.15519591
+1. Keçeci, M. (2025). Kütleçekimsel Dalga Gözlemleri ile Kuantum Bilgisayar Teknolojileri Arasındaki Teknolojik ve Metodolojik Bağlantılar. https://doi.org/10.5281/zenodo.15519591
 
-Keçeci, M. (2025). Accuracy, Noise, and Scalability in Quantum Computation: Strategies for the NISQ Era and Beyond. https://doi.org/10.5281/zenodo.15515113
+1. Keçeci, M. (2025). Accuracy, Noise, and Scalability in Quantum Computation: Strategies for the NISQ Era and Beyond. https://doi.org/10.5281/zenodo.15515113
 
-Keçeci, M. (2025). Quantum Error Correction Codes and Their Impact on Scalable Quantum Computation: Current Approaches and Future Perspectives. https://doi.org/10.5281/zenodo.15499657
+1. Keçeci, M. (2025). Quantum Error Correction Codes and Their Impact on Scalable Quantum Computation: Current Approaches and Future Perspectives. https://doi.org/10.5281/zenodo.15499657
 
-Keçeci, M. (2025). Nanoscale Quantum Computers Fundamentals, Technologies, and Future Perspectives. https://doi.org/10.5281/zenodo.15493024
+1. Keçeci, M. (2025). Nanoscale Quantum Computers Fundamentals, Technologies, and Future Perspectives. https://doi.org/10.5281/zenodo.15493024
 
-Keçeci, M. (2025). Investigating Layered Structures Containing Weyl and Majorana Fermions via the Stratum Model. 10.5281/zenodo.15489074
+1. Keçeci, M. (2025). Investigating Layered Structures Containing Weyl and Majorana Fermions via the Stratum Model. 10.5281/zenodo.15489074
 
-Keçeci, M. (2025). Diversity of Keçeci Numbers and Their Application to Prešić-Type Fixed-Point Iterations: A Numerical Exploration. https://doi.org/10.5281/zenodo.15481711
+1. Keçeci, M. (2025). Diversity of Keçeci Numbers and Their Application to Prešić-Type Fixed-Point Iterations: A Numerical Exploration. https://doi.org/10.5281/zenodo.15481711
 
-Keçeci, M. (2025). Kuantum geometri, topolojik fazlar ve yeni matematiksel yapılar: Disiplinlerarası bir perspektif. Zenodo. https://doi.org/10.5281/zenodo.15474957
+1. Keçeci, M. (2025). Kuantum geometri, topolojik fazlar ve yeni matematiksel yapılar: Disiplinlerarası bir perspektif. Zenodo. https://doi.org/10.5281/zenodo.15474957
 
-Keçeci, M. (2025). Understanding quantum mechanics through Hilbert spaces: Applications in quantum computing. Zenodo. https://doi.org/10.5281/zenodo.15468754
+1. Keçeci, M. (2025). Understanding quantum mechanics through Hilbert spaces: Applications in quantum computing. Zenodo. https://doi.org/10.5281/zenodo.15468754
 
-Keçeci, M. (2025). Nodal-line semimetals: A geometric advantage in quantum information. Zenodo. https://doi.org/10.5281/zenodo.15455271
+1. Keçeci, M. (2025). Nodal-line semimetals: A geometric advantage in quantum information. Zenodo. https://doi.org/10.5281/zenodo.15455271
 
-Keçeci, M. (2025). Weyl semimetals: Discovery of exotic electronic states and topological phases. Zenodo. https://doi.org/10.5281/zenodo.15447116
+1. Keçeci, M. (2025). Weyl semimetals: Discovery of exotic electronic states and topological phases. Zenodo. https://doi.org/10.5281/zenodo.15447116
 
-Keçeci, M. (2025, May 15). The Keçeci binomial square: A reinterpretation of the standard binomial expansion and its potential applications. Zenodo. https://doi.org/10.5281/zenodo.15425529
+1. Keçeci, M. (2025, May 15). The Keçeci binomial square: A reinterpretation of the standard binomial expansion and its potential applications. Zenodo. https://doi.org/10.5281/zenodo.15425529
 
-Keçeci, M. (2025, May 14). Kececisquares. Zenodo. https://doi.org/10.5281/zenodo.15411670
+1. Keçeci, M. (2025, May 14). Kececisquares. Zenodo. https://doi.org/10.5281/zenodo.15411670
 
-Keçeci, M. (2025, May 13). Scalable complexity: Mathematical analysis and potential for physical applications of the Keçeci circle fractal. Zenodo. https://doi.org/10.5281/zenodo.15392772
+1. Keçeci, M. (2025, May 13). Scalable complexity: Mathematical analysis and potential for physical applications of the Keçeci circle fractal. Zenodo. https://doi.org/10.5281/zenodo.15392772
 
-Keçeci, M. (2025, May 13). Kececifractals. Zenodo. https://doi.org/10.5281/zenodo.15392518
+1. Keçeci, M. (2025, May 13). Kececifractals. Zenodo. https://doi.org/10.5281/zenodo.15392518
 
-Keçeci, M. (2025, May 11). Keçeci numbers and the Keçeci prime number: A potential number theoretic exploratory tool. Zenodo. https://doi.org/10.5281/zenodo.15381697
+1. Keçeci, M. (2025, May 11). Keçeci numbers and the Keçeci prime number: A potential number theoretic exploratory tool. Zenodo. https://doi.org/10.5281/zenodo.15381697
 
-Keçeci, M. (2025, May 10). Kececinumbers. Zenodo. https://doi.org/10.5281/zenodo.15377659
+1. Keçeci, M. (2025, May 10). Kececinumbers. Zenodo. https://doi.org/10.5281/zenodo.15377659
 
-Keçeci, M. (2025). From Majorana fermions to quantum devices: The role of nanomaterials in the second quantum era. Zenodo. https://doi.org/10.5281/zenodo.15331067
+1. Keçeci, M. (2025). From Majorana fermions to quantum devices: The role of nanomaterials in the second quantum era. Zenodo. https://doi.org/10.5281/zenodo.15331067
 
-Keçeci, M. (2025, May 1). Keçeci Layout. Zenodo. https://doi.org/10.5281/zenodo.15314328
+1. Keçeci, M. (2025, May 1). Keçeci Layout. Zenodo. https://doi.org/10.5281/zenodo.15314328
 
-Keçeci, M. (2025, May 1). Kececilayout. Zenodo. https://doi.org/10.5281/zenodo.15313946
+1. Keçeci, M. (2025, May 1). Kececilayout. Zenodo. https://doi.org/10.5281/zenodo.15313946
 
-Keçeci, M. (2025, May 6). Grikod2. Zenodo. https://doi.org/10.5281/zenodo.15352206
+1. Keçeci, M. (2025, May 6). Grikod2. Zenodo. https://doi.org/10.5281/zenodo.15352206
 
-Keçeci, M. (2025, May 6). Grikod. Zenodo. https://doi.org/10.5281/zenodo.12731345
+1. Keçeci, M. (2025, May 6). Grikod. Zenodo. https://doi.org/10.5281/zenodo.12731345
 
-Garrett, J., Luis, E., Peng, H.-H., Cera, T., Gobinathj, Borrow, J., Keçeci, M., Splines, Iyer, S., Liu, Y., cjw, & Gasanov, M. (2022–2023). garrettj403/SciencePlots (Versions 2.1.1, 2.1.0, 2.0.1) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.10206719  (v2.1.1); https://doi.org/10.5281/zenodo.7986336  (v2.1.0); https://doi.org/10.5281/zenodo.7394724  (v2.0.1)
+1. Garrett, J., Luis, E., Peng, H.-H., Cera, T., Gobinathj, Borrow, J., Keçeci, M., Splines, Iyer, S., Liu, Y., cjw, & Gasanov, M. (2022–2023). garrettj403/SciencePlots (Versions 2.1.1, 2.1.0, 2.0.1) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.10206719  (v2.1.1); https://doi.org/10.5281/zenodo.7986336  (v2.1.0); https://doi.org/10.5281/zenodo.7394724  (v2.0.1)
 
-Keçeci, M. (2021). The Next Stop: Future Planet Walks. In SEDS Space Arts 2021, Global Art Competition, Sri Lanka. https://doi.org/10.13140/RG.2.2.21394.12482
+1. Keçeci, M. (2021). The Next Stop: Future Planet Walks. In SEDS Space Arts 2021, Global Art Competition, Sri Lanka. https://doi.org/10.13140/RG.2.2.21394.12482
 
-Keçeci, M. (2020). Discourse on the second quantum revolution and nanotechnology applications in the midst of the COVID-19 pandemic of inequality. International Journal of Latest Research in Science and Technology, 9 (5), 1–7. https://doi.org/10.5281/zenodo.7483395
+1. Keçeci, M. (2020). Discourse on the second quantum revolution and nanotechnology applications in the midst of the COVID-19 pandemic of inequality. International Journal of Latest Research in Science and Technology, 9 (5), 1–7. https://doi.org/10.5281/zenodo.7483395
 https://doi.org/jtnm
 https://www.mnkjournals.com/journal/ijlrst/Article.php?paper_id=11004
 eISSN: 2278-5299
 
-Keçeci, M. (2019). Quantum and art. Presented at International Workshop on Quantum Frontiers of Technology, TÜBİTAK, TÜSSİDE, Gebze, Türkiye. https://doi.org/10.13140/RG.2.2.27533.90089;
+1. Keçeci, M. (2019). Quantum and art. Presented at International Workshop on Quantum Frontiers of Technology, TÜBİTAK, TÜSSİDE, Gebze, Türkiye. https://doi.org/10.13140/RG.2.2.27533.90089;
 https://tbae.tubitak.gov.tr/en/haber/quantum-frontiers-technology (Original publication on doi; this link is no longer active. A copy of the document is available in my personal archive.)
 
-Keçeci, M. (2019, December 6). 2 boyutlu tek katmanlı yapıların su arıtımında kullanımının stratejik önemi. Presented at 23rd Liquid State Symposium, Pîrî Reis University, Türkiye. https://www.researchgate.net/publication/337812505; http://sivihal.pirireis.edu.tr/yazilar/Kitapcik_23.pdf (English translation: Strategic importance of single-layer two-dimensional structures in water purification) (Original publication on ResearchGate; this link is no longer active. A copy of the document is available in my personal archive.)
+1. Keçeci, M. (2019, December 6). 2 boyutlu tek katmanlı yapıların su arıtımında kullanımının stratejik önemi. Presented at 23rd Liquid State Symposium, Pîrî Reis University, Türkiye. https://www.researchgate.net/publication/337812505; http://sivihal.pirireis.edu.tr/yazilar/Kitapcik_23.pdf (English translation: Strategic importance of single-layer two-dimensional structures in water purification) (Original publication on ResearchGate; this link is no longer active. A copy of the document is available in my personal archive.)
 
-Keçeci, M. (2017, July 19–21). Açık Dijital Rozetlerin Eğitim ve Kariyer Planlamasında Kullanımı, ADIM Fizik Günleri VI, Fen-Edebiyat Fakültesi, Fizik Bölümü, Balıkesir Üniversitesi, Türkiye. https://adimfizikvi.balikesir.edu.tr; https://www.researchgate.net/publication/318658786 (English translation: Use of open digital badges in education and career planning. Presented at ADIM Physics Days VI, Balıkesir University)
+1. Keçeci, M. (2017, July 19–21). Açık Dijital Rozetlerin Eğitim ve Kariyer Planlamasında Kullanımı, ADIM Fizik Günleri VI, Fen-Edebiyat Fakültesi, Fizik Bölümü, Balıkesir Üniversitesi, Türkiye. https://adimfizikvi.balikesir.edu.tr; https://www.researchgate.net/publication/318658786 (English translation: Use of open digital badges in education and career planning. Presented at ADIM Physics Days VI, Balıkesir University)
 
-Keçeci, M. (2011). 2n-dimensional at Fujii model instanton-like solutions and coupling constant's role between instantons with higher derivatives. Turkish Journal of Physics, 35 (2), 173–178. https://doi.org/10.3906/fiz-1012-66
+1. Keçeci, M. (2011). 2n-dimensional at Fujii model instanton-like solutions and coupling constant's role between instantons with higher derivatives. Turkish Journal of Physics, 35 (2), 173–178. https://doi.org/10.3906/fiz-1012-66
 https://doi.org/jp4p
 https://journals.tubitak.gov.tr/physics/vol35/iss2/10/
 ISSN: 1300-0101
 eISSN: 1303-6122
 
-Keçeci, M. (2005, September 13–16). 2n-boyutlu Fujii modelinde instanton çözümleri ve bağlantı sabitinin instantonlar arasındaki rolü. 2005 Dünya Fizik Yılı Türk Fizik Derneği 23. Uluslararası Fizik Kongresi, Muğla Üniversitesi, Türkiye. https://dx.doi.org/10.13140/RG.2.1.1441.4887 (Instanton Solutions in the 2n-Dimensional Fujii Model and the Role of the Coupling Constant Between Instantons. Presented at World Year of Physics 2005 Turkish Physical Society 23rd International Physics Congress, Muğla University)
+1. Keçeci, M. (2005, September 13–16). 2n-boyutlu Fujii modelinde instanton çözümleri ve bağlantı sabitinin instantonlar arasındaki rolü. 2005 Dünya Fizik Yılı Türk Fizik Derneği 23. Uluslararası Fizik Kongresi, Muğla Üniversitesi, Türkiye. https://dx.doi.org/10.13140/RG.2.1.1441.4887 (Instanton Solutions in the 2n-Dimensional Fujii Model and the Role of the Coupling Constant Between Instantons. Presented at World Year of Physics 2005 Turkish Physical Society 23rd International Physics Congress, Muğla University)
 
-Keçeci, M. (2005, May). Konformal invaryant Fujii modelinin instanton tipi tam çözümü. Geleneksel Erzurum Fizik Günleri-II, Atatürk Üniversitesi, Türkiye. https://dx.doi.org/10.13140/RG.2.1.3538.6408 (Exact Instanton-like Solution of the Conformally Invariant Fujii Model. Presented at Traditional Erzurum Physics Days-II, Atatürk University)
+1. Keçeci, M. (2005, May). Konformal invaryant Fujii modelinin instanton tipi tam çözümü. Geleneksel Erzurum Fizik Günleri-II, Atatürk Üniversitesi, Türkiye. https://dx.doi.org/10.13140/RG.2.1.3538.6408 (Exact Instanton-like Solution of the Conformally Invariant Fujii Model. Presented at Traditional Erzurum Physics Days-II, Atatürk University)
 
-Keçeci, M. (2002, September 16–20). Exact instanton-like solution conformal invariant of Fujii model, construct for four-dimensional and subderivative. Presented at Working Group II, Turkish Nonlinear Science Working Group, Karaburun/Izmir, Türkiye. https://dx.doi.org/10.13140/RG.2.1.1638.0964
+1. Keçeci, M. (2002, September 16–20). Exact instanton-like solution conformal invariant of Fujii model, construct for four-dimensional and subderivative. Presented at Working Group II, Turkish Nonlinear Science Working Group, Karaburun/Izmir, Türkiye. https://dx.doi.org/10.13140/RG.2.1.1638.0964
 
-Keçeci, M. (2001). Konformal Spinör Alan Teorileri (Yüksek Lisans Tezi). Gebze Teknik Üniversitesi, Fen Bilimleri Fakültesi, Fizik, Gebze/Kocaeli, Türkiye. (Conformal Spinor Field Theories (Master's Thesis). Gebze Technical University, Faculty of Science, Physics)
+1. Keçeci, M. (2001). Konformal Spinör Alan Teorileri (Yüksek Lisans Tezi). Gebze Teknik Üniversitesi, Fen Bilimleri Fakültesi, Fizik, Gebze/Kocaeli, Türkiye. (Conformal Spinor Field Theories (Master's Thesis). Gebze Technical University, Faculty of Science, Physics)
 
 ---
 
 # Other Citation Indexes/Indices:
 
-TR Dizin: https://search.trdizin.gov.tr/tr/yayin/detay/116593
+1. TR Dizin: https://search.trdizin.gov.tr/tr/yayin/detay/116593
 
-https://avesis.medipol.edu.tr/yayin/9b26b0bd-759b-459b-8cb7-713d8b67b987/2n-dimensional-at-fujii-model-instanton-like-solutions-and-coupling-constants-role-between-instantons-with-higher-derivatives
+1. https://avesis.medipol.edu.tr/yayin/9b26b0bd-759b-459b-8cb7-713d8b67b987/2n-dimensional-at-fujii-model-instanton-like-solutions-and-coupling-constants-role-between-instantons-with-higher-derivatives
 
-https://inspirehep.net/literature/1181899
+1. https://inspirehep.net/literature/1181899
 
-https://search.worldcat.org/title/732013006
+1. https://search.worldcat.org/title/732013006
 
-https://makaleler.mkutup.gov.tr/SonucDetay.aspx?MakId=1016817
+1. https://makaleler.mkutup.gov.tr/SonucDetay.aspx?MakId=1016817
 
-https://www.scienceopen.com/document?vid=5d43d2f1-4ef9-4ded-82b1-6541cb6f14a3
+1. https://www.scienceopen.com/document?vid=5d43d2f1-4ef9-4ded-82b1-6541cb6f14a3
 
-https://www.semanticscholar.org/paper/2n-dimensional-at-Fujii-model-instanton-like-and-Ke%C3%A7eci/a8903b7923a43fd5053479db860f95e5b4dec506
+1. https://www.semanticscholar.org/paper/2n-dimensional-at-Fujii-model-instanton-like-and-Ke%C3%A7eci/a8903b7923a43fd5053479db860f95e5b4dec506
 
-https://scholar.google.com.tr/citations?view_op=view_citation&hl=en&user=PleXSXMAAAAJ&citation_for_view=PleXSXMAAAAJ:u5HHmVD_uO8C
+1. https://scholar.google.com.tr/citations?view_op=view_citation&hl=en&user=PleXSXMAAAAJ&citation_for_view=PleXSXMAAAAJ:u5HHmVD_uO8C
 
-https://www.researchgate.net/publication/264788339_2n-dimensional_at_Fujii_model_instanton-like_solutions_and_coupling_constant's_role_between_instantons_with_higher_derivatives
+1. https://www.researchgate.net/publication/264788339_2n-dimensional_at_Fujii_model_instanton-like_solutions_and_coupling_constant's_role_between_instantons_with_higher_derivatives
 
-https://www.academia.edu/78945916/2n_dimensional_at_Fujii_model_instanton_like_solutions_and_coupling_constants_role_between_instantons_with_higher_derivatives
+1. https://www.academia.edu/78945916/2n_dimensional_at_Fujii_model_instanton_like_solutions_and_coupling_constants_role_between_instantons_with_higher_derivatives
 
-https://www.mendeley.com/catalogue/c9a6e1d9-965e-3a1e-969a-6b5f240c0638/
+1. https://www.mendeley.com/catalogue/c9a6e1d9-965e-3a1e-969a-6b5f240c0638/
 
-https://www.scopus.com/authid/detail.uri?authorId=39762289000
+1. https://www.scopus.com/authid/detail.uri?authorId=39762289000
 
 ---
 
 # Books:
 
-https://www.blurb.com/user/mkececi
+1. https://www.blurb.com/user/mkececi
 
-Authored scientific and general books in Turkish and English, published with ISBN
+## Authored scientific and general books in Turkish and English, published with ISBN
 
-Türkçe Alıntılar: Turkish Proverbs, Turkish Ed., 2015, ISBN-13: 978-1507893340
+1. Türkçe Alıntılar: Turkish Proverbs, Turkish Ed., 2015, ISBN-13: 978-1507893340
 
-Biyoenformatik I: Bioinformatics I, 23.03.2015, ISBN-13: 978-1511410755, Paperback/E-Kitap: E-Book/Kindle
+1. Biyoenformatik I: Bioinformatics I, 23.03.2015, ISBN-13: 978-1511410755, Paperback/E-Kitap: E-Book/Kindle
 
-Turkish Quotes I: Türkçe Alıntılar I, Turkish Ed., 07.04.2015, ISBN-13: 978-1511632331
+1. Turkish Quotes I: Türkçe Alıntılar I, Turkish Ed., 07.04.2015, ISBN-13: 978-1511632331
 
-Turkish Quotes II: Türkçe Alıntılar II, Turkish Ed., 09.04.2015, ISBN-13: 978-1511654913
+1. Turkish Quotes II: Türkçe Alıntılar II, Turkish Ed., 09.04.2015, ISBN-13: 978-1511654913
 
-Turkish Quotes III: Türkçe Alıntılar III, Turkish Ed., 09.04.2015, ISBN-13: 978-1511661447
+1. Turkish Quotes III: Türkçe Alıntılar III, Turkish Ed., 09.04.2015, ISBN-13: 978-1511661447
 
-Turkish Quotes IV: Türkçe Alıntılar IV, Turkish Ed., 11.04.2015, ISBN-13: 978-1511685740
+1. Turkish Quotes IV: Türkçe Alıntılar IV, Turkish Ed., 11.04.2015, ISBN-13: 978-1511685740
 
-Turkish Proverbs I: Türkçe Özlü Sözler I, ISBN: 978-1-71669-557-5
+1. Turkish Proverbs I: Türkçe Özlü Sözler I, ISBN: 978-1-71669-557-5
 
-Biyoenformatik 1: Bioinformatics 1, Tam Renkli, 16.05.2015, ISBN-13: 978-1511760904
+1. Biyoenformatik 1: Bioinformatics 1, Tam Renkli, 16.05.2015, ISBN-13: 978-1511760904
 
-Bioinformatics I: Introduction to Bioinformatics, English Ed., ISBN-13: 978-1511789127, Paperback/E-Kitap: E-Book/Kindle
+1. Bioinformatics I: Introduction to Bioinformatics, English Ed., ISBN-13: 978-1511789127, Paperback/E-Kitap: E-Book/Kindle
 
-Bioinformatics 1: Introduction to Bioinformatics, English Ed., Full Color, 18.04.2015, ISBN-13: 978-1511789882, Paperback/E-Kitap: E-Book/Kindle
+1. Bioinformatics 1: Introduction to Bioinformatics, English Ed., Full Color, 18.04.2015, ISBN-13: 978-1511789882, Paperback/E-Kitap: E-Book/Kindle
 
-Student Bingo: Öğrenci Bingosu, ISBN-13: 978-1512034516
+1. Student Bingo: Öğrenci Bingosu, ISBN-13: 978-1512034516
 
-Student Buzzword: Öğrenci Buzzwordu, ISBN-13: 978-1512050837, Paperback/E-Kitap: E-Book/Kindle
+1. Student Buzzword: Öğrenci Buzzwordu, ISBN-13: 978-1512050837, Paperback/E-Kitap: E-Book/Kindle
 
-Türkçe Alıntılar: Turkish Quotes, ISBN: 9781312916296, E-Kitap: E-Book
+1. Türkçe Alıntılar: Turkish Quotes, ISBN: 9781312916296, E-Kitap: E-Book
 
-Turkish Quotes: Türkçe Alıntılar, ISBN: 9781312986565, E-Book
+1. Turkish Quotes: Türkçe Alıntılar, ISBN: 9781312986565, E-Book
 
-Türkçe Özlü Sözler, ISBN: 9781311398024, E-Kitap: E-Book/EPUB/Kindle
+1. Türkçe Özlü Sözler, ISBN: 9781311398024, E-Kitap: E-Book/EPUB/Kindle
 
-Simetri I: Symmetry I, ISBN-13: 978-1512392159
+1. Simetri I: Symmetry I, ISBN-13: 978-1512392159
 
-Kâf Dağı Operasyonu: Entropy Operasyonu, ISBN-13: 978-1514159194
+1. Kâf Dağı Operasyonu: Entropy Operasyonu, ISBN-13: 978-1514159194
 
-Toplumsal Kanser: Social Cancer, ISBN-13:978-1514304594
+1. Toplumsal Kanser: Social Cancer, ISBN-13:978-1514304594
 
-Turkish Quotes V: Türkçe Alıntılar V, Turkish Ed., 21.07.2015, ISBN-13: 978-1515170617
+1. Turkish Quotes V: Türkçe Alıntılar V, Turkish Ed., 21.07.2015, ISBN-13: 978-1515170617
 
-Turkish Quotes VI: Türkçe Alıntılar VI, Turkish Ed., 19.09.2015, ISBN-13: 978-1517382520
+1. Turkish Quotes VI: Türkçe Alıntılar VI, Turkish Ed., 19.09.2015, ISBN-13: 978-1517382520
 
-Çocukların Meslek Seçimi: Ne olmak istiyorsunuz?, Turkish Ed., 16.09.2015, ISBN-13: 978-1517382643
+1. Çocukların Meslek Seçimi: Ne olmak istiyorsunuz?, Turkish Ed., 16.09.2015, ISBN-13: 978-1517382643
 
-Abstract Thought & Analytic Thinking Quotes, English Ed., 26.11.2015, ISBN: 978-1519559340, Paperback, E-Kitap: E-Book/Kindle
+1. Abstract Thought & Analytic Thinking Quotes, English Ed., 26.11.2015, ISBN: 978-1519559340, Paperback, E-Kitap: E-Book/Kindle
 
-Beginning Bioinformatics: Presentation to Bioinformatics, English Ed., 26.01.2016, ISBN: 978-1530196067, Paperback/E-Kitap: E-Book/Kindle
+1. Beginning Bioinformatics: Presentation to Bioinformatics, English Ed., 26.01.2016, ISBN: 978-1530196067, Paperback/E-Kitap: E-Book/Kindle
 
-Turkish Quotes VII: Türkçe Alıntılar VII, Turkish Ed., 14.05.2016, ISBN-13: 978-1533268440
+1. Turkish Quotes VII: Türkçe Alıntılar VII, Turkish Ed., 14.05.2016, ISBN-13: 978-1533268440
 
-Quotes of Mehmet Keçeci: Mehmet Keçeci’nin Sözleri, Turkish Ed., 11.08.2016, ISBN-13: 978-1537032986
+1. Quotes of Mehmet Keçeci: Mehmet Keçeci’nin Sözleri, Turkish Ed., 11.08.2016, ISBN-13: 978-1537032986
 
-Turkish Quotes VIII: Türkçe Alıntılar VIII, Turkish Ed., 11.08.2016, ISBN-13: 978-1537033044
+1. Turkish Quotes VIII: Türkçe Alıntılar VIII, Turkish Ed., 11.08.2016, ISBN-13: 978-1537033044
 
-Turkish Quotes IX: Türkçe Alıntılar IX, Turkish Ed., 20.10.2016, ISBN-13: 978-1539645337
+1. Turkish Quotes IX: Türkçe Alıntılar IX, Turkish Ed., 20.10.2016, ISBN-13: 978-1539645337
 
-Info & Data: Bilgi & Veri, English & Turkish Ed., 08.11.2016, ISBN-13: 978-1539999393, Paperback/E-Kitap: E-Book/Kindle
+1. Info & Data: Bilgi & Veri, English & Turkish Ed., 08.11.2016, ISBN-13: 978-1539999393, Paperback/E-Kitap: E-Book/Kindle
 
-Words: Kelimeler, Turkish Ed., 08.11.2016, ISBN-13: 978-1539999478
+1. Words: Kelimeler, Turkish Ed., 08.11.2016, ISBN-13: 978-1539999478
 
-Düşündüren Alıntılar: Thought Quotes, Turkish Ed., E-Kitap: E-Book, 15.11.2016, ISBN: 1230001428698
+1. Düşündüren Alıntılar: Thought Quotes, Turkish Ed., E-Kitap: E-Book, 15.11.2016, ISBN: 1230001428698
 
-Turkish Quotes X: Türkçe Alıntılar X, Turkish Ed., 25.04.2018, ISBN-13: 978-1717427106
+1. Turkish Quotes X: Türkçe Alıntılar X, Turkish Ed., 25.04.2018, ISBN-13: 978-1717427106
 
-A Guide to Bioinformatics Tools, English Ed., 18.04.2019, ISBN-13: 978-1095163856
+1. A Guide to Bioinformatics Tools, English Ed., 18.04.2019, ISBN-13: 978-1095163856
 
-Bioinformatics Tools, English Ed., 25.04.2019, ISBN-13: 978-1095890714
+1. Bioinformatics Tools, English Ed., 25.04.2019, ISBN-13: 978-1095890714
 
-Farkındalık: Awareness (Bilgeliğin İlk Adımı: First Step of Wisdom), ISBN: 9781715682897/Cream & ISBN: 9781034696032/White, Blurb
+1. Farkındalık: Awareness (Bilgeliğin İlk Adımı: First Step of Wisdom), ISBN: 9781715682897/Cream & ISBN: 9781034696032/White, Blurb
 
-Çocukların Meslek Seçimi: Job Choice for Kids (Ne olmak istiyorsunuz?: What do you want to be?), ISBN: 9781715785901, Blurb
+1. Çocukların Meslek Seçimi: Job Choice for Kids (Ne olmak istiyorsunuz?: What do you want to be?), ISBN: 9781715785901, Blurb
 
-Türkçe Alıntılar I: Turkish Quotes I (Bilgeliğin Yapı Taşları: Building Blocks of Wisdom), ISBN: 9781034080497, Blurb
+1. Türkçe Alıntılar I: Turkish Quotes I (Bilgeliğin Yapı Taşları: Building Blocks of Wisdom), ISBN: 9781034080497, Blurb
 
-Türkçe Alıntılar II: Turkish Quotes II (Bilgeliğin Yapı Taşları: Building Blocks of Wisdom), ISBN: 9781034150886, Blurb
+1. Türkçe Alıntılar II: Turkish Quotes II (Bilgeliğin Yapı Taşları: Building Blocks of Wisdom), ISBN: 9781034150886, Blurb
 
-Türkçe Alıntılar III: Turkish Quotes III (Bilgeliğin Yapı Taşları: Building Blocks of Wisdom), ISBN: 9781034153115, Blurb
+1. Türkçe Alıntılar III: Turkish Quotes III (Bilgeliğin Yapı Taşları: Building Blocks of Wisdom), ISBN: 9781034153115, Blurb
 
-Türkçe Alıntılar IV: Turkish Quotes IV (Bilgeliğin Yapı Taşları: Building Blocks of Wisdom), ISBN: 9781034153986, Blurb
+1. Türkçe Alıntılar IV: Turkish Quotes IV (Bilgeliğin Yapı Taşları: Building Blocks of Wisdom), ISBN: 9781034153986, Blurb
 
-Türkçe Alıntılar V: Turkish Quotes V (Bilgeliğin Yapı Taşları: Building Blocks of Wisdom), ISBN: 9781034155720, Blurb
+1. Türkçe Alıntılar V: Turkish Quotes V (Bilgeliğin Yapı Taşları: Building Blocks of Wisdom), ISBN: 9781034155720, Blurb
 
-Türkçe Alıntılar VI: Turkish Quotes VI (Bilgeliğin Yapı Taşları: Building Blocks of Wisdom), ISBN: 9781034155805, Blurb
+1. Türkçe Alıntılar VI: Turkish Quotes VI (Bilgeliğin Yapı Taşları: Building Blocks of Wisdom), ISBN: 9781034155805, Blurb
 
-Türkçe Alıntılar VII: Turkish Quotes VII (Bilgeliğin Yapı Taşları: Building Blocks of Wisdom), ISBN: 9781034156529, Blurb
+1. Türkçe Alıntılar VII: Turkish Quotes VII (Bilgeliğin Yapı Taşları: Building Blocks of Wisdom), ISBN: 9781034156529, Blurb
 
-Türkçe Alıntılar VIII: Turkish Quotes VIII (Bilgeliğin Yapı Taşları: Building Blocks of Wisdom), ISBN: 9781034156543, Blurb
+1. Türkçe Alıntılar VIII: Turkish Quotes VIII (Bilgeliğin Yapı Taşları: Building Blocks of Wisdom), ISBN: 9781034156543, Blurb
 
-Türkçe Alıntılar IX: Turkish Quotes IX (Bilgeliğin Yapı Taşları: Building Blocks of Wisdom), ISBN: 9781034158806, Blurb
+1. Türkçe Alıntılar IX: Turkish Quotes IX (Bilgeliğin Yapı Taşları: Building Blocks of Wisdom), ISBN: 9781034158806, Blurb
 
-Aşkın Anatomisi: Anatomy of Love, ISBN: 9781034515982, Blurb
+1. Aşkın Anatomisi: Anatomy of Love, ISBN: 9781034515982, Blurb
 
-Küresel Gambit: The Global Gambit, ISBN: 9781006625435, Blurb
+1. Küresel Gambit: The Global Gambit, ISBN: 9781006625435, Blurb
 
-Keçeci, M. (2021). Öz Farkındalık: Mindfulness (Bilgeliğin Üçüncü Adımı: Third Step of Wisdom), ISBN: 9781034850311, Blurb
+1. Keçeci, M. (2021). Öz Farkındalık: Mindfulness (Bilgeliğin Üçüncü Adımı: Third Step of Wisdom), ISBN: 9781034850311, Blurb
 
-Digital Art Therapy I, 03.03.2023, ISBN: 9798211486119, Blurb
+1. Keçeci, M. (2023). Digital Art Therapy I, ISBN: 9798211486119, Blurb
 
 ---
 
 # Book Links:
 
-https://www.blurb.com/user/mkececi
+1. https://www.blurb.com/user/mkececi
 
-https://www.amazon.com/stores/Mehmet-Ke%C3%A7eci/author/B00WH281P0
+1. https://www.amazon.com/stores/Mehmet-Ke%C3%A7eci/author/B00WH281P0
 
-https://www.smashwords.com/profile/view/mkececi
+1. https://www.smashwords.com/profile/view/mkececi
 
-https://www.kobo.com/us/en/ebook/dusunduren-alntlar
+1. https://www.kobo.com/us/en/ebook/dusunduren-alntlar
 
-https://www.lulu.com/spotlight/mkececi
+1. https://www.lulu.com/spotlight/mkececi
 
-https://www.overdrive.com/creators/937291/mehmet-kececi
+1. https://www.overdrive.com/creators/937291/mehmet-kececi
 
-https://books.apple.com/us/author/mehmet-ke%C3%A7eci/id1014080843
+1. https://books.apple.com/us/author/mehmet-ke%C3%A7eci/id1014080843
 
 ---
 
 # Scientific Links:
 
-https://orcid.org/0000-0001-9937-9839
+1. https://orcid.org/0000-0001-9937-9839
 
-https://www.researchgate.net/profile/Mehmet-Kececi
+1. https://www.researchgate.net/profile/Mehmet-Kececi
 
-https://independent.academia.edu/MehmetKececi
+1. https://independent.academia.edu/MehmetKececi
 
-https://dergipark.org.tr/tr/pub/@mkececi
+1. https://dergipark.org.tr/tr/pub/@mkececi
 
-https://www.webofscience.com/wos/author/record/H-7476-2014
+1. https://www.webofscience.com/wos/author/record/H-7476-2014
 
-https://inspirehep.net/authors/1361774
+1. https://inspirehep.net/authors/1361774
 
-https://scholar.google.com/citations?user=PleXSXMAAAAJ
+1. https://scholar.google.com/citations?user=PleXSXMAAAAJ
 
-https://www.scopus.com/authid/detail.uri?authorId=39762289000
+1. https://www.scopus.com/authid/detail.uri?authorId=39762289000
 
-Web of Science ResearcherID: H-7476-2014
+   # Scientific IDs
 
-ORCID: 0000-0001-9937-9839
+1. Web of Science ResearcherID: H-7476-2014
 
-Scopus Author ID: 39762289000
+1. ORCID: 0000-0001-9937-9839
 
-Loop profile: 905355
+1. Scopus Author ID: 39762289000
 
-SciProfiles: 110585
+1. Loop profile: 905355
 
-Ciência ID: 411D- 32F4-237F
+1. SciProfiles: 110585
+
+1. Ciência ID: 411D- 32F4-237F
 
 # Internships, Courses, Certificates
 
-1.	Quantum Computing & Programming, Diploma Number: QNickel20-50, CRS4, QWorld, QItaly, DLAB, April 2025
-2.	Quantum Computing & Programming, Diploma Number: QBronze153-27, QWorld, Qiskit, CRS4, DLAB, February 2025, QItaly153
-3.	Destek AFAD Gönüllüsü Eğitimi, 25 saat, 10-14.02.2025, Katılım Belgesi, Belge No: 32184, Ümraniye AFAD, İstanbul, T.C. İstanbul Valiliği İl Afet ve Acil Durum Müdürlüğü, 14.02.2025
-4.	İşyerlerinde Yangın Risklerinin Yönetimi Eğitimi, 24 saat, Başarı Belgesi, İstanbul Sanayi Odası (Istanbul Chamber of Industry), İSO Akademi, Belgeyi Onaylayan: Murat Çalışır, Belge No: ISG-00224-379, 15.10.2024 – 14.01.2025
-5.	Elements of Quantum Computing and Programming, QCourse501-2-88, QWorld, September 2024- December 2024
-6.	Gradle Build Caching with Develocity, Gradle Inc.Gradle Inc., Diploma Number: d1a09899-d943-4235-b5a7-1fed0d3a2e11, 2024
-7.	Gönüllü Oryantasyon Semineri, Türk Kızılay Akademi, Diploma Number: sJacJt6FFB
-8.	Kızılay Uyum Eğitimi, Türk Kızılay Akademi, 31 Aralık 2024, Belge No: zs1Sl3NaVS
-9.	NASA-National Aeronautics and Space Administration, NASA Open Science
-10.	Basics of Quantum Information, IBM, 01.11.2024, Diploma Number: 6155bf93-65f9-4b1f-9640-5ca7380b4a87
-11.	Mendeley Advisor, 2024
-12.	Practical Introduction to Quantum-Safe Cryptography, IBM, 2024, Diploma Number: 57832e33-eb4b-4542-94a6-00f5650a9a92
-13.	Ingenii QML for Medical Imaging Course, 25.11.2024
-14.	Ingenii Quantum Machine Learning Fundamentals Course, 08.10.2024
-15.	Quantum with String Diagrams, Diploma Number: Quantum with String Diagrams1-16, Quantum Barsaat 2024, QWorld & QPakistan, August 2024
-16.	QCobalt, Quantum Annealing, Quantum Barsaat 2024, QWorld & QPakistan, Diploma Number: QCobalt6-18, July 2024
-17.	QBronze Using Qiskit, Quantum Computing & Programming, Quantum Barsaat 2024, QWorld & QPakistan & Qiskit, Diploma Number: QBronze137-25, July 2024
-18.	QPrep: Preparation for Quantum Computing & Programming, Quantum Barsaat 2024, QWorld & QPakistan, Diploma Number: QPrep14-32, July 2024
-19.	Quantum Annealing, QClass23/24, Diploma Number: QCobalt4-21, University of Latvia Faculty of Computing, QWorld, May 2024
-20.	Topological Quantum Computing, QClass23/24, Diploma Number: QTitanium1-28, University of Latvia Faculty of Computing, CQTech, QWorld, May 2024
-21.	Quantum Error Correction, QClass23/24, Diploma Number: QZinc2-27, University of Latvia Faculty of Computing, QWorld, May 2024
-22.	QHack 2024 Coding Challenge Completionist, ID: 45fd53e4-dc95-4849-add2-5ad26fb7b764,
-23.	Xanadu, 2024.03.05
-24.	Elements of Quantum Computing and Programming. QCourse501-1 Certificate, QCourse501-1-107, QClass23/24, QWorld, Sept. 23-Jan. 2024
-25.	11. Womanium Global Quantum Sensing Training Program, Womanium Global Quantum Program 2023, ID: 35199426, 08.11.2023
-26.	Quantum Computing Hardware Certificate, Global Quantum Program 2023, Womanium
-27.	Quantum Computing & Programming, Womanium Global Quantum Program 2023, QNickel
-28.	Diploma, Womanium, QWorld, QNickel7-52
-29.	Introduction to Programming with Neutral Atoms Certificate, QuEra Computing Inc. &
-30.	Womanium, July'23
-31.	Quantum Key Distribution, QMercury Diploma, Womanium Global Quantum Program 2023, Womanium, QWorld, 2023
-32.	Quantum Computing & Programming, Womanium Global Quantum Program 2023, QNickel Diploma, Womanium, QWorld
-33.	Quantum Error Correction, QZinc, Womanium Global Quantum Program, QWorld, 2023
-34.	Quantum Computing Software Certificate, Womanium Quantum Global Quantum Program, 2023
-35.	QMercury (Quantum Key Distribution) Diploma, Womanium Global Quantum Program 2023, Womanium, QWorld
-36.	QHack 2023 Certificate (Advanced), Xanadu
+1.  Quantum Computing & Programming, Diploma Number: QNickel20-50, CRS4, QWorld, QItaly, DLAB, April 2025
+2.  Quantitative Techniques, Columbia+, 139237802, April 6, 2025, https://badges.plus.columbia.edu/18f4fbec-2b56-41b0-8460-f4a61a58d5ed; https://badges.plus.columbia.edu/profile/mehmetkeeci404433/wallet
+3.  Quantum Computing & Programming, Diploma Number: QBronze153-27, QWorld, Qiskit, CRS4, DLAB, February 2025, QItaly153
+4.  Destek AFAD Gönüllüsü Eğitimi, 25 saat, 10-14.02.2025, Katılım Belgesi, Belge No: 32184, Ümraniye AFAD, İstanbul, T.C. İstanbul Valiliği İl Afet ve Acil Durum Müdürlüğü, 14.02.2025
+5.  İşyerlerinde Yangın Risklerinin Yönetimi Eğitimi, 24 saat, Başarı Belgesi, İstanbul Sanayi Odası (Istanbul Chamber of Industry), İSO Akademi, Belgeyi Onaylayan: Murat Çalışır, Belge No: ISG-00224-379, 15.10.2024 – 14.01.2025
+6.  Elements of Quantum Computing and Programming, QCourse501-2-88, QWorld, September 2024- December 2024
+7.  Gradle Build Caching with Develocity, Gradle Inc.Gradle Inc., Diploma Number: d1a09899-d943-4235-b5a7-1fed0d3a2e11, 2024
+8.  Gönüllü Oryantasyon Semineri, Türk Kızılay Akademi, Diploma Number: sJacJt6FFB
+9.  Kızılay Uyum Eğitimi, Türk Kızılay Akademi, 31 Aralık 2024, Belge No: zs1Sl3NaVS
+10. NASA-National Aeronautics and Space Administration, NASA Open Science
+11. Basics of Quantum Information, IBM, 01.11.2024, Diploma Number: 6155bf93-65f9-4b1f-9640-5ca7380b4a87
+12. Mendeley Advisor, 2024
+13. Practical Introduction to Quantum-Safe Cryptography, IBM, 2024, Diploma Number: 57832e33-eb4b-4542-94a6-00f5650a9a92
+14. Ingenii QML for Medical Imaging Course, 25.11.2024
+15. Ingenii Quantum Machine Learning Fundamentals Course, 08.10.2024
+16. Quantum with String Diagrams, Diploma Number: Quantum with String Diagrams1-16, Quantum Barsaat 2024, QWorld & QPakistan, August 2024
+17. QCobalt, Quantum Annealing, Quantum Barsaat 2024, QWorld & QPakistan, Diploma Number: QCobalt6-18, July 2024
+18. QBronze Using Qiskit, Quantum Computing & Programming, Quantum Barsaat 2024, QWorld & QPakistan & Qiskit, Diploma Number: QBronze137-25, July 2024
+19. QPrep: Preparation for Quantum Computing & Programming, Quantum Barsaat 2024, QWorld & QPakistan, Diploma Number: QPrep14-32, July 2024
+20. Quantum Annealing, QClass23/24, Diploma Number: QCobalt4-21, University of Latvia Faculty of Computing, QWorld, May 2024
+21. Topological Quantum Computing, QClass23/24, Diploma Number: QTitanium1-28, University of Latvia Faculty of Computing, CQTech, QWorld, May 2024
+22. Quantum Error Correction, QClass23/24, Diploma Number: QZinc2-27, University of Latvia Faculty of Computing, QWorld, May 2024
+23. QHack 2024 Coding Challenge Completionist, ID: 45fd53e4-dc95-4849-add2-5ad26fb7b764,
+24. Xanadu, 2024.03.05
+25. Elements of Quantum Computing and Programming. QCourse501-1 Certificate, QCourse501-1-107, QClass23/24, QWorld, Sept. 23-Jan. 2024
+26. 11. Womanium Global Quantum Sensing Training Program, Womanium Global Quantum Program 2023, ID: 35199426, 08.11.2023
+27. Quantum Computing Hardware Certificate, Global Quantum Program 2023, Womanium
+28. Quantum Computing & Programming, Womanium Global Quantum Program 2023, QNickel
+29. Diploma, Womanium, QWorld, QNickel7-52
+30. Introduction to Programming with Neutral Atoms Certificate, QuEra Computing Inc. &
+31. Womanium, July'23
+32. Quantum Key Distribution, QMercury Diploma, Womanium Global Quantum Program 2023, Womanium, QWorld, 2023
+33. Quantum Computing & Programming, Womanium Global Quantum Program 2023, QNickel Diploma, Womanium, QWorld
+34. Quantum Error Correction, QZinc, Womanium Global Quantum Program, QWorld, 2023
+35. Quantum Computing Software Certificate, Womanium Quantum Global Quantum Program, 2023
+36. QMercury (Quantum Key Distribution) Diploma, Womanium Global Quantum Program 2023, Womanium, QWorld
+37. QHack 2023 Certificate (Advanced), Xanadu
 https://mcusercontent.com/725f07a1d1a4337416c3129fd/images/df50a12c-8605-99c3-4a6f-a6223364cd3c.png
-37.	Quantum Computing Hardware Certificate, Global Quantum Computing & Entrepreneurship Program, Certificate Number: 35199426, Womanium, 2022, https://www.womanium.org/Quantum
-38.	Quantum Computing & Programming, Womanium Global Quantum Computing & Entrepreneurship Program, Aug 2022, Diploma Number: QSilver14-50, QWorld
-39.	Monkeypox: Introductory course for African outbreak contexts, OpenWHO, WHO, 05.25.2022
-40.	Monkeypox: Epidemiology, preparedness and response for African outbreak contexts, OpenWHO, WHO, 05.25.2022
-41.	İşyerlerinde Acil Durum Yönetimi, ISG-2021-280952, İstanbul Sanayi Odası (Istanbul Chamber of Industry), İSO, İSOAkademi, 11.2021-12.2021
-42.	Quantum Computing & Programming, QBronze (QBronze65-19, QLibya & QBronze72-27, QTürkiye), QSilver (QSilver4-8, QTürkiye & QSilver7, QPakistan & QSilver12, QLibya, QSilver14-50 (<Womanium|Quantum>)), QWorld, 2021-22; Quantum Computing Hardware Certificate, Womanium Quantum 2022: Global Quantum Computing & Entrepreneurship Program
-43.	IEEE Quantum AI Sustainability Symposium, IEEE Quantum, September 01, 2021
-44.	Inclusion & Diversity in scientific publishing: why it’s a requirement, not a choice, 26.08.2021, Elsevier
-45.	Introduction to Quantum Computing, 08.25.2021, by Yassin Marco, Udemy
-46.	Microsoft Esports Leader, Microsoft Education, 24.08.2021
-47.	Quantum Engineering: Photonics in Quantum Computing and Quantum Networking, IEEE
-48.	Quantum, July 28, 2021
-49.	Mote Certified Educator, 27.07.2021
-50.	Create an E-book Cover Using Canva, 26.07.2021, Coursera, ID: FKT59GZXJQPS, https://www.coursera.org/account/accomplishments/certificate/FKT59GZXJQPS
-51.	Disaster Awareness Training (Afet Farkındalık Eğitimi), Kocaeli AFAD, 06.07.2021
-52.	Understanding Disaster Risks, 26.07.2021, Republic of Türkiye Ministry of Interior Disaster and Emergency Management (AFAD)
-53.	Certified, Kızılay (Red Crescent), 2021
-54.	Basic Training for ISO 45001:2018 Occupational Health & Safety Management Systems, Sigmacert, 09.05.202
-55.	Theme 1: Uniting Funders, Doers, and Custodians of Research to Strategically and Comprehensively Advance Quality Gender Research for SDGs, Elsevier, 2021
-56.	Sustainable Development Goals for Researchers, Elsevier, 2021
-57.	Social impact, Elsevier, 2021
-58.	Going through peer review, Elsevier, 2021
-59.	Becoming a peer reviewer, Elsevier, 2021
-60.	Certified Peer Reviewer Course, Elsevier, 2021
-61.	Fundamentals of peer review, Elsevier, 2021
-62.	Newsela Certified Educator Program, Newsela Learning, 18.01.2021 https://verify.skilljar.com/c/p552dp5oqc5y
-63.	WeVideo Expert Creator, 2021
-64.	Wakelet Community Leader, 2020
-65.	0.504x: Sorting Truth from Fiction: Civic Online Reasoning, 16.11.2020, edX & MITx https://courses.edx.org/certificates/045b69cbc5ce45ba87f5736e2d3068cf
-66.	ISO 9001:2015 Kalite Yönetim Sistemi Temel Eğitimi (Quality Management System Basic Training), Sigmacert, 05.11.2020
-67.	Certified Edjineer, 2020
-68.	Sountrap Certified Educator & Expert, 2020
-69.	Adobe Creative Educator (Trendsetter, 12 Certificates, 13 Badges), 2020
-70.	Julia for Data Science, JuliaAcademy, 2020 (Introduction to Julia, Getting Started with JuliaAcademy, Foundations of Machine Learning, Deep Learning with Flux.jl, Parallel Computing, The World of Machine Learning with Knet)
-71.	Learning Python, Sep 20, 2020, LinkedIn Learning, Certificate Id:  Ad8kqQiVh5o8TYDezjyyeWaHuCpB
-72.	Time Management: Working from Home, Sep 15, 2020, LinkedIn Learning & Program: PMI®  (Project Management Institute, Inc.) Registered Education Provider, Provider ID: #4101,  Certificate No: AbgVkahYuljE01qnSVd6D-3XaeG7, PDUs/Contact Hours: 1.25, Activity #:  100020003926 & Field of Study: Personal Development, Program: National Association of State  Boards of Accountancy (NASBA), Registry ID: #140940, Certificate No:  AXFs33FrKhz4w7OTBsSCuSGEz5JR, Continuing Professional Education Credit (CPE): 2.20
-73.	BTK Academy (3 Participation Certificates, 4 Completed Courses), 2020 (Google Dijital Vatandaşlık ve Çevrim İçi Güvenlik, Bilgi Teknolojileri İletişim Kurumu, BTK Akademi, 10.09.2020)
-74.	Nearpod Certified Educator, 18.08.2020
-75.	Azure Quantum Developer Workshop, The Azure Quantum Team, 2020
-76.	Make your data accessible -It's Not FAIR! Improving Data Publishing Practices in Research,
-77.	Elsevier, 2020
-78.	Building trust and engagement in peer review, Elsevier, 2020
-79.	How to prepare a proposal for a review article, Elsevier, 2020
-80.	Beginners’ guide to writing a manuscript in LaTeX, Elsevier, 2020
-81.	Certificate of Excellence, Elsevier, 2020
-82.	How to design effective figures for review articles, Elsevier, 2020
-83.	Fundamentals of manuscript preparation, Elsevier, 2020
-84.	How to write an abstract and improve your article, Elsevier, 2020
-85.	Guide to reference managers: How to effectively manage your references, Elsevier, 2020
-86.	Systematic reviews 101, Technical Writing Skills, Elsevier, 2020
-87.	Using proper manuscript language, Writing Skills, Elsevier
-88.	How to turn your thesis into an article, Writing Skills, Elsevier
-89.	10 tips for writing a truly terrible journal article, Writing Skills, Elsevier
-90.	Techniques for Publishing in Transformative Ground-Breaking Journals, Cell Press, Elsevier
-91.	Strengthening Research Capabilities Remotely, Cell Press, Elsevier
-92.	How to prepare your manuscript, Fundamentals of Manuscript Preparation, Elsevier
-93.	Structuring your article correctly, Fundamentals of Manuscript Preparation, Elsevier
-94.	How to review a manuscript, Becoming a Peer Reviewer, Elsevier
-95.	Efficient Literature Search (Physical Sciences), Elsevier Türkiye Webinar
-96.	Efficient Journal Selection (Physical Sciences), Elsevier Türkiye Webinar
-97.	Efficient Research Area Discovery (Physical Sciences), Elsevier Türkiye Webinar
-98.	Mendeley New Tools, Elsevier Türkiye Webinar
-99.	Scientific Literature Discovery for Undergraduate Student, Elsevier Türkiye Webinar
-100.	Scientific Literature Discovery for Undergraduate Students, Elsevier Türkiye Webinar
-101.	ORSAM Summer School on Middle Eastern Affairs, 21-24.09.2020
-102.	ePROTECT Respiratory Infections, May 8, 2020, OpenWHO, World Health Organization
-103.	Mechanical Ventilation for COVID-19, 16.04.2020, Harvard Medical School is accredited by the Accreditation Council for Continuing Medical Education (ACCME®) to provide continuing medical education for physicians.
-104.	Personal Stress Management Program, 11.04.2020, Ministry of Interior, Disaster and Emergency Management Directorate (AFAD)
-105.	Crisis Management Program, 10.04.2020, Ministry of Interior, Disaster and Emergency Management Directorate (AFAD)
-106.	Leadership Program, 08.04.2020, Ministry of Interior, Disaster and Emergency Management
-107.	Directorate (AFAD)
-108.	COVID-19: Operational Planning Guidelines and COVID-19 Partners Platform to support country preparedness and response, March 29, 2020, OpenWHO, World Health Organization
-109.	How to learn a language, Kiron, 2020
-110.	Introduction to Psychology, Psychological First Aid (PFA), Kiron, 2020
-111.	Nodes Program Used in Search and Rescue Activities, 28.01.2020, Ministry of Interior, Disaster and Emergency Management Directorate (AFAD)
-112.	Disaster Awareness Training Program for Individuals and Families, 28.01.2020, Ministry of Interior, Disaster and Emergency Management Directorate (AFAD)
-113.	Flipgrid Certified Educator, 2019
-114.	Unleash creativity with MakeCode and Minecraft: Education Edition & My M. Journey, Code Builder, Example M. Lesson, Classroom Management, Multiplayer, World Setup, Microsoft, 2018
-115.	Physical computing for the non-computer science educator, Microsoft, 2018
-116.	Computational Thinking and its importance in education, Microsoft, 2018
-117.	How to Infuse Computational Thinking in your Teaching with Maker Challenges, Microsoft, 2018
-118.	Getting started with Azure for Education, Microsoft Education, 2018
-119.	OneNote Staff Notebook: Tools for staff collaboration, Microsoft, 2017
-120.	OneNote Class Notebook: A teacher's all-in-one notebook for students, Microsoft, 2017
-121.	Getting Started with OneNote, Microsoft, 2017
-122.	Streamline efficiency with Office 365 apps, Microsoft, 2017
-123.	Microsoft Forms: Creating Authentic Assessments, Microsoft, 2017
-124.	Teach Student-Led Computer Science Advocacy, Microsoft, 2017
-125.	Working with a visual learning tool (Sensavis). Microsoft, 2017
-126.	Microsoft Innovative Educator Expert 2017-2021
-127.	Microsoft Master Trainer, 2016-2021
-128.	Skype in the Classroom Expert. Microsoft, 2017
-129.	LEGO® MINDSTORMS® Education EV3. Microsoft, 2017
-130.	LEGO® MINDSTORMS® Education EV3 - In the Classroom. Microsoft, 2017
-131.	LEGO® MINDSTORMS® Education EV3 – Programming. Microsoft, 2017
-132.	LEGO® MINDSTORMS® Education EV3 - Getting Started. Microsoft, 2017
-133.	Create a world of tomorrow in your classroom with Windows 10, 2017
-134.	Game Development Crash Course w/Solar2D: Fast and EASY!, 02.23.2017, by J.A. Whye, Udemy
-135.	Build and Deploy Your First Decentralized App with Etherem, 12.10.2017, by Gary Simon, Udemy
-136.	Best Online Excel Training | Best Shortcuts in 30 mins, 02.24.2017, by Yoda Learning, Udemy
-137.	Deploying Android Apps to Different App Stores - Correctly!, 02.26.2017,by Jason Low, Udemy
-138.	How to Create Your Udemy Course, 02.24.2017, by Udemy Instructor Team, Udemy
-139.	Adobe Presenter ile Powerpointlerden Elearning yapalım, 02.24.2017, by Ercan Altuğ Yılmaz, Udemy
-140.	Udemy LIVE 2016, 02.24.2017, by Udemy Instructor Team, Udemy
-141.	How to Self-Study English Online, 02.24.2017, by Nikki Joslin, Udemy
-142.	Lean In Presents: Centered Leadership, 03.06.2017, by Joanna Barsh, LeanIn Foundation, Udemy
-143.	El Islam: Una Religión de Paz, 03.06.2017, by Claudia Ruiz Arriola, Udemy
-144.	The biography of Prophet Muhammad part 1, 03.12.2017, by Islamic Guidance, Udemy
-145.	CK-12 Certified Educator. CK-12 Foundation, 2018-2022
-146.	Summer School 101 & 201. Microsoft, 2017
-147.	Windows 10 and Classroom Agility. Microsoft, 2017
-148.	Introduction to Microsoft Teams, Microsoft, 2017
-149.	The Student Teacher Education Program, Microsoft, 2017
-150.	Reimagine the writing process with Microsoft in Education, Microsoft, 2017
-151.	Creating a digitally inclusive learning community, Microsoft, 2017
-152.	Microsoft DevOps200.3: Continuous Integration and Continuous Deployment, 10.06.2017, Certification Number: 49bde4faf53f40abb6b0ac51961fc451
-153.	Training teachers to author accessible content. Microsoft, 2017
-154.	Problem-Based Learning. Microsoft, 2017
-155.	Online Marketing Basic Training. TOBB, İŞKUR, ÇSGB Ministry confirmed (Türkiye), Google Dijital Atölye (Digital Garage), 2017 (Dijital Pazarlamanın Temelleri, Google Dijital Atölye, Google EMEA, IAB Europe, Certificate No: LBB N26 W8Q)
-156.	Teaching Sustainable Development Goals. Microsoft, 2017
-157.	Introduction to Kodu. Microsoft, 2017
-158.	TweetMeet. Microsoft, 2017
-159.	Make What's Next Through Collaboration, Citizenship, and Creative Thinking. Microsoft, 2017
-160.	Design, Deploy & Transform Workshop. Microsoft, 2017
-161.	MIE Trainer. Microsoft, 2016
-162.	Teacher academy: Windows 10. Microsoft, 2016
-163.	Digital Inking with Surface. Microsoft, 2016 145. Digital Citizenship. Microsoft, 2016
-164.	Step up to Computer Science.
-165.	Occupational Safety Specialist, OSS-C, Ministry of Labour and Social Security of the
-166.	Republic of Türkiye, 2016
-167.	Certified Microsoft Innovative Educator. Microsoft, 2016
-168.	Teacher academy: Windows 10. Microsoft, 2016
-169.	Digital Inking with Surface. Microsoft, 2016
-170.	Digital Citizenship. Microsoft, 2016
-171.	Step up to Computer Science. Microsoft, 2016
-172.	Amplifying Student Voice. Microsoft, 2016 154. Microsoft Imagine Academy. Microsoft, 2016
-173.	Prepare to Teach Creative Coding Through Games and Apps. Microsoft, 2016
-174.	Teacher Academy: Office 365. Microsoft, 2016
-175.	Introduction to Microsoft Classroom. Microsoft, 2016
-176.	Hour of Code: Facilitation Training and Lots of Resources! Microsoft, 2016
-177.	Teacher Academy: OneNote, The Ultimate Collaboration Tool. Microsoft, 2016
-178.	Technology Enriched Instruction. Microsoft, 2016 161. Educator Community Contributor. Microsoft, 2016 162. Educator Community Influencer. Microsoft, 2016
-179.	21st Century Learning Design. Microsoft, 2016
-180.	Microsoft in Education. Microsoft, 2016
-181.	Microsoft in the Classroom. Microsoft, 2016
-182.	MIE Trainer Academy Learning Path. Microsoft, 2016
-183.	Teaching with Technology 2016. Microsoft, 2016
-184.	Teaching with Technology Basics. Microsoft, 2016
-185.	Minecraft Certified Educator, Minecraft, 2016
-186.	Certified Web Solutions Provider: Web Çözümleri Sağlayıcısı Sertifikası, ResellerClub University, 2016
-187.	Occupational Safety and Health (OSH, Marmara University), 2015
-188.	120 Hour English Course (Dilko), 2005
-189.	Master Computer Teacher Certificate from M.E.B. (National Education Ministry), 2000
-190.	Expert Computer Teacher Certificate from Governorship (Yalova & Istanbul), 2000
-191.	Pedagogical Formation (University of Kocaeli), 1998
-192.	Astronomy Course (University of Ege), 1997
-193.	720 Hour English Course (University of Kocaeli), 1993-1994
-194.	Electric Counter Attention T.E.K. (Türkiye Electric Corporation) (Internship), 1993
-195.	Enamelled Wire Production, EMTEL (Internship), 1992
-196.	Arabic Language Certificate I., II. Level, Egypt, Arab Radio, 1991
-197.	~1000 Badges & Certificates: 79 Elsevier, Pennylane (1 Certificate, 18 Badges) (https://pennylane.ai/profile/mkececi), B+C Microsoft Education 858 modules, 516 badges, 95 trophies, 1 reputation (https://learn.microsoft.com/en-us/users/mkececi/), 16 MVA, 30 Google, 3 ResellerClub, 3 Firefox, 1 WordPress, 3 Minecraft, 7 Fedora, 43 Spiceworks, 10 Edmodo, 27B+1C European Schoolnet, 30 Sociabble, 12 Udemy, 21 Brighttalk, 4 OpenWHO, etc.
+38. Quantum Computing Hardware Certificate, Global Quantum Computing & Entrepreneurship Program, Certificate Number: 35199426, Womanium, 2022, https://www.womanium.org/Quantum
+39. Quantum Computing & Programming, Womanium Global Quantum Computing & Entrepreneurship Program, Aug 2022, Diploma Number: QSilver14-50, QWorld
+40. Monkeypox: Introductory course for African outbreak contexts, OpenWHO, WHO, 05.25.2022
+41. Monkeypox: Epidemiology, preparedness and response for African outbreak contexts, OpenWHO, WHO, 05.25.2022
+42. İşyerlerinde Acil Durum Yönetimi, ISG-2021-280952, İstanbul Sanayi Odası (Istanbul Chamber of Industry), İSO, İSOAkademi, 11.2021-12.2021
+43. Quantum Computing & Programming, QBronze (QBronze65-19, QLibya & QBronze72-27, QTürkiye), QSilver (QSilver4-8, QTürkiye & QSilver7, QPakistan & QSilver12, QLibya, QSilver14-50 (<Womanium|Quantum>)), QWorld, 2021-22; Quantum Computing Hardware Certificate, Womanium Quantum 2022: Global Quantum Computing & Entrepreneurship Program
+44. IEEE Quantum AI Sustainability Symposium, IEEE Quantum, September 01, 2021
+45. Inclusion & Diversity in scientific publishing: why it’s a requirement, not a choice, 26.08.2021, Elsevier
+46. Introduction to Quantum Computing, 08.25.2021, by Yassin Marco, Udemy
+47. Microsoft Esports Leader, Microsoft Education, 24.08.2021
+48. Quantum Engineering: Photonics in Quantum Computing and Quantum Networking, IEEE
+49. Quantum, July 28, 2021
+50. Mote Certified Educator, 27.07.2021
+51. Create an E-book Cover Using Canva, 26.07.2021, Coursera, ID: FKT59GZXJQPS, https://www.coursera.org/account/accomplishments/certificate/FKT59GZXJQPS
+52. Disaster Awareness Training (Afet Farkındalık Eğitimi), Kocaeli AFAD, 06.07.2021
+53. Understanding Disaster Risks, 26.07.2021, Republic of Türkiye Ministry of Interior Disaster and Emergency Management (AFAD)
+54. Certified, Kızılay (Red Crescent), 2021
+55. Basic Training for ISO 45001:2018 Occupational Health & Safety Management Systems, Sigmacert, 09.05.202
+56. Theme 1: Uniting Funders, Doers, and Custodians of Research to Strategically and Comprehensively Advance Quality Gender Research for SDGs, Elsevier, 2021
+57. Sustainable Development Goals for Researchers, Elsevier, 2021
+58. Social impact, Elsevier, 2021
+59. Going through peer review, Elsevier, 2021
+60. Becoming a peer reviewer, Elsevier, 2021
+61. Certified Peer Reviewer Course, Elsevier, 2021
+62. Fundamentals of peer review, Elsevier, 2021
+63. Newsela Certified Educator Program, Newsela Learning, 18.01.2021 https://verify.skilljar.com/c/p552dp5oqc5y
+64. WeVideo Expert Creator, 2021
+65. Wakelet Community Leader, 2020
+66. 0.504x: Sorting Truth from Fiction: Civic Online Reasoning, 16.11.2020, edX & MITx https://courses.edx.org/certificates/045b69cbc5ce45ba87f5736e2d3068cf
+67. ISO 9001:2015 Kalite Yönetim Sistemi Temel Eğitimi (Quality Management System Basic Training), Sigmacert, 05.11.2020
+68. Certified Edjineer, 2020
+69. Sountrap Certified Educator & Expert, 2020
+70. Adobe Creative Educator (Trendsetter, 12 Certificates, 13 Badges), 2020
+71. Julia for Data Science, JuliaAcademy, 2020 (Introduction to Julia, Getting Started with JuliaAcademy, Foundations of Machine Learning, Deep Learning with Flux.jl, Parallel Computing, The World of Machine Learning with Knet)
+72. Learning Python, Sep 20, 2020, LinkedIn Learning, Certificate Id:  Ad8kqQiVh5o8TYDezjyyeWaHuCpB
+73. Time Management: Working from Home, Sep 15, 2020, LinkedIn Learning & Program: PMI®  (Project Management Institute, Inc.) Registered Education Provider, Provider ID: #4101,  Certificate No: AbgVkahYuljE01qnSVd6D-3XaeG7, PDUs/Contact Hours: 1.25, Activity #:  100020003926 & Field of Study: Personal Development, Program: National Association of State  Boards of Accountancy (NASBA), Registry ID: #140940, Certificate No:  AXFs33FrKhz4w7OTBsSCuSGEz5JR, Continuing Professional Education Credit (CPE): 2.20
+74. BTK Academy (3 Participation Certificates, 4 Completed Courses), 2020 (Google Dijital Vatandaşlık ve Çevrim İçi Güvenlik, Bilgi Teknolojileri İletişim Kurumu, BTK Akademi, 10.09.2020)
+75. Nearpod Certified Educator, 18.08.2020
+76. Azure Quantum Developer Workshop, The Azure Quantum Team, 2020
+77. Make your data accessible -It's Not FAIR! Improving Data Publishing Practices in Research,
+78. Elsevier, 2020
+79. Building trust and engagement in peer review, Elsevier, 2020
+80. How to prepare a proposal for a review article, Elsevier, 2020
+81. Beginners’ guide to writing a manuscript in LaTeX, Elsevier, 2020
+82. Certificate of Excellence, Elsevier, 2020
+83. How to design effective figures for review articles, Elsevier, 2020
+84. Fundamentals of manuscript preparation, Elsevier, 2020
+85. How to write an abstract and improve your article, Elsevier, 2020
+86. Guide to reference managers: How to effectively manage your references, Elsevier, 2020
+87. Systematic reviews 101, Technical Writing Skills, Elsevier, 2020
+88. Using proper manuscript language, Writing Skills, Elsevier
+89. How to turn your thesis into an article, Writing Skills, Elsevier
+90. 10 tips for writing a truly terrible journal article, Writing Skills, Elsevier
+91. Techniques for Publishing in Transformative Ground-Breaking Journals, Cell Press, Elsevier
+92. Strengthening Research Capabilities Remotely, Cell Press, Elsevier
+93. How to prepare your manuscript, Fundamentals of Manuscript Preparation, Elsevier
+94. Structuring your article correctly, Fundamentals of Manuscript Preparation, Elsevier
+95. How to review a manuscript, Becoming a Peer Reviewer, Elsevier
+96. Efficient Literature Search (Physical Sciences), Elsevier Türkiye Webinar
+97. Efficient Journal Selection (Physical Sciences), Elsevier Türkiye Webinar
+98. Efficient Research Area Discovery (Physical Sciences), Elsevier Türkiye Webinar
+99. Mendeley New Tools, Elsevier Türkiye Webinar
+100.    Scientific Literature Discovery for Undergraduate Student, Elsevier Türkiye Webinar
+101.    Scientific Literature Discovery for Undergraduate Students, Elsevier Türkiye Webinar
+102.    ORSAM Summer School on Middle Eastern Affairs, 21-24.09.2020
+103.    ePROTECT Respiratory Infections, May 8, 2020, OpenWHO, World Health Organization
+104.    Mechanical Ventilation for COVID-19, 16.04.2020, Harvard Medical School is accredited by the Accreditation Council for Continuing Medical Education (ACCME®) to provide continuing medical education for physicians.
+105.    Personal Stress Management Program, 11.04.2020, Ministry of Interior, Disaster and Emergency Management Directorate (AFAD)
+106.    Crisis Management Program, 10.04.2020, Ministry of Interior, Disaster and Emergency Management Directorate (AFAD)
+107.    Leadership Program, 08.04.2020, Ministry of Interior, Disaster and Emergency Management
+108.    Directorate (AFAD)
+109.    COVID-19: Operational Planning Guidelines and COVID-19 Partners Platform to support country preparedness and response, March 29, 2020, OpenWHO, World Health Organization
+110.    How to learn a language, Kiron, 2020
+111.    Introduction to Psychology, Psychological First Aid (PFA), Kiron, 2020
+112.    Nodes Program Used in Search and Rescue Activities, 28.01.2020, Ministry of Interior, Disaster and Emergency Management Directorate (AFAD)
+113.    Disaster Awareness Training Program for Individuals and Families, 28.01.2020, Ministry of Interior, Disaster and Emergency Management Directorate (AFAD)
+114.    Flipgrid Certified Educator, 2019
+115.    Unleash creativity with MakeCode and Minecraft: Education Edition & My M. Journey, Code Builder, Example M. Lesson, Classroom Management, Multiplayer, World Setup, Microsoft, 2018
+116.    Physical computing for the non-computer science educator, Microsoft, 2018
+117.    Computational Thinking and its importance in education, Microsoft, 2018
+118.    How to Infuse Computational Thinking in your Teaching with Maker Challenges, Microsoft, 2018
+119.    Getting started with Azure for Education, Microsoft Education, 2018
+120.    OneNote Staff Notebook: Tools for staff collaboration, Microsoft, 2017
+121.    OneNote Class Notebook: A teacher's all-in-one notebook for students, Microsoft, 2017
+122.    Getting Started with OneNote, Microsoft, 2017
+123.    Streamline efficiency with Office 365 apps, Microsoft, 2017
+124.    Microsoft Forms: Creating Authentic Assessments, Microsoft, 2017
+125.    Teach Student-Led Computer Science Advocacy, Microsoft, 2017
+126.    Working with a visual learning tool (Sensavis). Microsoft, 2017
+127.    Microsoft Innovative Educator Expert 2017-2021
+128.    Microsoft Master Trainer, 2016-2021
+129.    Skype in the Classroom Expert. Microsoft, 2017
+130.    LEGO® MINDSTORMS® Education EV3. Microsoft, 2017
+131.    LEGO® MINDSTORMS® Education EV3 - In the Classroom. Microsoft, 2017
+132.    LEGO® MINDSTORMS® Education EV3 – Programming. Microsoft, 2017
+133.    LEGO® MINDSTORMS® Education EV3 - Getting Started. Microsoft, 2017
+134.    Create a world of tomorrow in your classroom with Windows 10, 2017
+135.    Game Development Crash Course w/Solar2D: Fast and EASY!, 02.23.2017, by J.A. Whye, Udemy
+136.    Build and Deploy Your First Decentralized App with Etherem, 12.10.2017, by Gary Simon, Udemy
+137.    Best Online Excel Training | Best Shortcuts in 30 mins, 02.24.2017, by Yoda Learning, Udemy
+138.    Deploying Android Apps to Different App Stores - Correctly!, 02.26.2017,by Jason Low, Udemy
+139.    How to Create Your Udemy Course, 02.24.2017, by Udemy Instructor Team, Udemy
+140.    Adobe Presenter ile Powerpointlerden Elearning yapalım, 02.24.2017, by Ercan Altuğ Yılmaz, Udemy
+141.    Udemy LIVE 2016, 02.24.2017, by Udemy Instructor Team, Udemy
+142.    How to Self-Study English Online, 02.24.2017, by Nikki Joslin, Udemy
+143.    Lean In Presents: Centered Leadership, 03.06.2017, by Joanna Barsh, LeanIn Foundation, Udemy
+144.    El Islam: Una Religión de Paz, 03.06.2017, by Claudia Ruiz Arriola, Udemy
+145.    The biography of Prophet Muhammad part 1, 03.12.2017, by Islamic Guidance, Udemy
+146.    CK-12 Certified Educator. CK-12 Foundation, 2018-2022
+147.    Summer School 101 & 201. Microsoft, 2017
+148.    Windows 10 and Classroom Agility. Microsoft, 2017
+149.    Introduction to Microsoft Teams, Microsoft, 2017
+150.    The Student Teacher Education Program, Microsoft, 2017
+151.    Reimagine the writing process with Microsoft in Education, Microsoft, 2017
+152.    Creating a digitally inclusive learning community, Microsoft, 2017
+153.    Microsoft DevOps200.3: Continuous Integration and Continuous Deployment, 10.06.2017, Certification Number: 49bde4faf53f40abb6b0ac51961fc451
+154.    Training teachers to author accessible content. Microsoft, 2017
+155.    Problem-Based Learning. Microsoft, 2017
+156.    Online Marketing Basic Training. TOBB, İŞKUR, ÇSGB Ministry confirmed (Türkiye), Google Dijital Atölye (Digital Garage), 2017 (Dijital Pazarlamanın Temelleri, Google Dijital Atölye, Google EMEA, IAB Europe, Certificate No: LBB N26 W8Q)
+157.    Teaching Sustainable Development Goals. Microsoft, 2017
+158.    Introduction to Kodu. Microsoft, 2017
+159.    TweetMeet. Microsoft, 2017
+160.    Make What's Next Through Collaboration, Citizenship, and Creative Thinking. Microsoft, 2017
+161.    Design, Deploy & Transform Workshop. Microsoft, 2017
+162.    MIE Trainer. Microsoft, 2016
+163.    Teacher academy: Windows 10. Microsoft, 2016
+164.    Digital Inking with Surface. Microsoft, 2016 145. Digital Citizenship. Microsoft, 2016
+165.    Step up to Computer Science.
+166.    Occupational Safety Specialist, OSS-C, Ministry of Labour and Social Security of the
+167.    Republic of Türkiye, 2016
+168.    Certified Microsoft Innovative Educator. Microsoft, 2016
+169.    Teacher academy: Windows 10. Microsoft, 2016
+170.    Digital Inking with Surface. Microsoft, 2016
+171.    Digital Citizenship. Microsoft, 2016
+172.    Step up to Computer Science. Microsoft, 2016
+173.    Amplifying Student Voice. Microsoft, 2016 154. Microsoft Imagine Academy. Microsoft, 2016
+174.    Prepare to Teach Creative Coding Through Games and Apps. Microsoft, 2016
+175.    Teacher Academy: Office 365. Microsoft, 2016
+176.    Introduction to Microsoft Classroom. Microsoft, 2016
+177.    Hour of Code: Facilitation Training and Lots of Resources! Microsoft, 2016
+178.    Teacher Academy: OneNote, The Ultimate Collaboration Tool. Microsoft, 2016
+179.    Technology Enriched Instruction. Microsoft, 2016 161. Educator Community Contributor. Microsoft, 2016 162. Educator Community Influencer. Microsoft, 2016
+180.    21st Century Learning Design. Microsoft, 2016
+181.    Microsoft in Education. Microsoft, 2016
+182.    Microsoft in the Classroom. Microsoft, 2016
+183.    MIE Trainer Academy Learning Path. Microsoft, 2016
+184.    Teaching with Technology 2016. Microsoft, 2016
+185.    Teaching with Technology Basics. Microsoft, 2016
+186.    Minecraft Certified Educator, Minecraft, 2016
+187.    Certified Web Solutions Provider: Web Çözümleri Sağlayıcısı Sertifikası, ResellerClub University, 2016
+188.    Occupational Safety and Health (OSH, Marmara University), 2015
+189.    120 Hour English Course (Dilko), 2005
+190.    Master Computer Teacher Certificate from M.E.B. (National Education Ministry), 2000
+191.    Expert Computer Teacher Certificate from Governorship (Yalova & Istanbul), 2000
+192.    Pedagogical Formation (University of Kocaeli), 1998
+193.    Astronomy Course (University of Ege), 1997
+194.    720 Hour English Course (University of Kocaeli), 1993-1994
+195.    Electric Counter Attention T.E.K. (Türkiye Electric Corporation) (Internship), 1993
+196.    Enamelled Wire Production, EMTEL (Internship), 1992
+197.    Arabic Language Certificate I., II. Level, Egypt, Arab Radio, 1991
+198.    ~1000 Badges & Certificates: 79 Elsevier, Pennylane (1 Certificate, 18 Badges) (https://pennylane.ai/profile/mkececi), B+C Microsoft Education 858 modules, 516 badges, 95 trophies, 1 reputation (https://learn.microsoft.com/en-us/users/mkececi/), 16 MVA, 30 Google, 3 ResellerClub, 3 Firefox, 1 WordPress, 3 Minecraft, 7 Fedora, 43 Spiceworks, 10 Edmodo, 27B+1C European Schoolnet, 30 Sociabble, 12 Udemy, 21 Brighttalk, 4 OpenWHO, etc.
 
