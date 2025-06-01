@@ -20,6 +20,20 @@
 [![GitHub Streak](https://streak-stats.demolab.com?user=WhiteSymmetry&theme=merko)](https://git.io/streak-stats)
 
 ---
+  <a
+    id="cy-effective-orcid-url"
+    class="underline"
+     href="https://orcid.org/0000-0001-9937-9839"
+     target="orcid.widget"
+     rel="me noopener noreferrer"
+     style="vertical-align: top">
+     <img
+        src="https://orcid.org/sites/default/files/images/orcid_16x16.png"
+        style="width: 1em; margin-inline-start: 0.5em"
+        alt="ORCID iD icon"/>
+      https://orcid.org/0000-0001-9937-9839
+    </a>
+---
 
 Physicist (Completed the dissertation phase of the Ph.D. in Physics), Reviewer, Author, Teacher & Lecturer, Occupational Safety Specialist
 
@@ -30,6 +44,78 @@ Reviewer (30 International Scientific Journal, 2011 - ***, >100 English, Turkish
 Physicist (Completed the dissertation phase of the Ph.D. in Physics), Reviewer, Author, Teacher & Lecturer, Occupational Safety Specialist
 
 Reviewer (30 International Scientific Journal, 2011 - ***, >100 English, Turkish articles)
+
+## References/Kaynakça
+
+Keçeci, M. (2025). *Yüksek Kübit Sayılı Kuantum Hesaplamada Ölçeklenebilirlik ve Hata Yönetimi: Yüzey Kodları, Topolojik Malzemeler ve Hibrit Algoritmik Yaklaşımlar*. https://doi.org/10.5281/zenodo.15558153  
+
+Keçeci, M. (2025). *Künneth Teoremi Bağlamında Özdevinimli ve Evrişimli Kuantum Algoritmalarında Yapay Zekâ Entegrasyonu ile Hata Minimizasyonu*. https://doi.org/10.5281/zenodo.15540875  
+
+Keçeci, M. (2025). *The Relationship Between Gravitational Wave Observations and Quantum Computing Technologies*. https://doi.org/10.5281/zenodo.15524251  
+
+Keçeci, M. (2025). *Kütleçekimsel Dalga Gözlemleri ile Kuantum Bilgisayar Teknolojileri Arasındaki Teknolojik ve Metodolojik Bağlantılar*. https://doi.org/10.5281/zenodo.15519591  
+
+Keçeci, M. (2025). *Accuracy, Noise, and Scalability in Quantum Computation: Strategies for the NISQ Era and Beyond*. https://doi.org/10.5281/zenodo.15515113  
+
+Keçeci, M. (2025). *Quantum Error Correction Codes and Their Impact on Scalable Quantum Computation: Current Approaches and Future Perspectives*. https://doi.org/10.5281/zenodo.15499657  
+
+Keçeci, M. (2025). *Nanoscale Quantum Computers Fundamentals, Technologies, and Future Perspectives*. https://doi.org/10.5281/zenodo.15493024  
+
+Keçeci, M. (2025). *Investigating Layered Structures Containing Weyl and Majorana Fermions via the Stratum Model*. https://doi.org/10.5281/zenodo.15489074  
+
+Keçeci, M. (2025). *Diversity of Keçeci Numbers and Their Application to Prešić-Type Fixed-Point Iterations: A Numerical Exploration*. https://doi.org/10.5281/zenodo.15481711  
+
+Keçeci, M. (2025). *Kuantum geometri, topolojik fazlar ve yeni matematiksel yapılar: Disiplinlerarası bir perspektif*. Zenodo. https://doi.org/10.5281/zenodo.15474957  
+
+Keçeci, M. (2025). *Understanding quantum mechanics through Hilbert spaces: Applications in quantum computing*. Zenodo. https://doi.org/10.5281/zenodo.15468754  
+
+Keçeci, M. (2025). *Nodal-line semimetals: A geometric advantage in quantum information*. Zenodo. https://doi.org/10.5281/zenodo.15455271  
+
+Keçeci, M. (2025). *Weyl semimetals: Discovery of exotic electronic states and topological phases*. Zenodo. https://doi.org/10.5281/zenodo.15447116  
+
+Keçeci, M. (2025, May 15). *The Keçeci binomial square: A reinterpretation of the standard binomial expansion and its potential applications*. Zenodo. https://doi.org/10.5281/zenodo.15425529  
+
+Keçeci, M. (2025, May 14). *Kececisquares*. Zenodo. https://doi.org/10.5281/zenodo.15411670  
+
+Keçeci, M. (2025, May 13). *Scalable complexity: Mathematical analysis and potential for physical applications of the Keçeci circle fractal*. Zenodo. https://doi.org/10.5281/zenodo.15392772  
+
+Keçeci, M. (2025, May 13). *Kececifractals*. Zenodo. https://doi.org/10.5281/zenodo.15392518  
+
+Keçeci, M. (2025, May 11). *Keçeci numbers and the Keçeci prime number: A potential number theoretic exploratory tool*. Zenodo. https://doi.org/10.5281/zenodo.15381697  
+
+Keçeci, M. (2025, May 10). *Kececinumbers*. Zenodo. https://doi.org/10.5281/zenodo.15377659  
+
+Keçeci, M. (2025). *From Majorana fermions to quantum devices: The role of nanomaterials in the second quantum era*. Zenodo. https://doi.org/10.5281/zenodo.15331067  
+
+Keçeci, M. (2025, May 1). *Keçeci Layout*. Zenodo. https://doi.org/10.5281/zenodo.15314328  
+
+Keçeci, M. (2025, May 1). *Kececilayout*. Zenodo. https://doi.org/10.5281/zenodo.15313946  
+
+Keçeci, M. (2025, May 6). *Grikod2*. Zenodo. https://doi.org/10.5281/zenodo.15352206  
+
+Keçeci, M. (2025, May 6). *Grikod*. Zenodo. https://doi.org/10.5281/zenodo.12731345  
+
+Garrett, J., Luis, E., Peng, H.-H., Cera, T., Gobinathj, Borrow, J., Keçeci, M., Splines, Iyer, S., Liu, Y., cjw, & Gasanov, M. (2022–2023). *garrettj403/SciencePlots* (Versions 2.1.1, 2.1.0, 2.0.1) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.10206719 (v2.1.1); https://doi.org/10.5281/zenodo.7986336 (v2.1.0); https://doi.org/10.5281/zenodo.7394724 (v2.0.1)
+
+Keçeci, M. (2021). *The Next Stop: Future Planet Walks*. In SEDS Space Arts 2021, Global Art Competition, Sri Lanka. https://doi.org/10.13140/RG.2.2.21394.12482  
+
+Keçeci, M. (2020, October 25). Discourse on the second quantum revolution and nanotechnology applications in the midst of the COVID-19 pandemic of inequality. *International Journal of Latest Research in Science and Technology*, *9*(5), 1–7. eISSN: 2278-5299. https://doi.org/10.5281/zenodo.7483395; https://doi.org/jtnm; https://www.mnkjournals.com/journal/ijlrst/Article.php?paper_id=11004  
+
+Keçeci, M. (2019). *Quantum and Art*. Presented at International Workshop on Quantum Frontiers of Technology, TÜBİTAK, TÜSSİDE, Gebze, Türkiye. https://doi.org/10.13140/RG.2.2.27533.90089; https://tbae.tubitak.gov.tr/en/haber/quantum-frontiers-technology  
+
+Keçeci, M. (2019, December 6). *2 Boyutlu Tek Katmanlı Yapıların Su Arıtımında Kullanımının Stratejik Önemi (Strategic Importance of Use of 2 Dimensional Monolayer Structures in Water Purification)*. 23. Sıvı Hâl Sempozyumu (23rd Liquid State Symposium), Pîrî Reis University, Türkiye. https://doi.org/10.5281/zenodo.15567811; https://www.researchgate.net/publication/337812505
+
+Keçeci, M. (2017, July 19–21). *Açık Dijital Rozetlerin Eğitim ve Kariyer Planlamasında Kullanımı (Use of open digital badges in education and career planning)*. ADIM Fizik Günleri VI, Balıkesir Üniversitesi (ADIM Physics Days VI, Balıkesir University), Türkiye. https://doi.org/10.5281/zenodo.15567962; https://adimfizikvi.balikesir.edu.tr; https://www.researchgate.net/publication/318658786  
+
+Keçeci, M. (2011). 2n-dimensional at Fujii model instanton-like solutions and coupling constant's role between instantons with higher derivatives. *Turkish Journal of Physics*, *35*(2), 173–178. ISSN: 1300-0101, eISSN: 1303-6122. https://doi.org/10.3906/fiz-1012-66  
+
+Keçeci, M. (2005, September 13–16). *2n-boyutlu Fujii modelinde instanton çözümleri ve bağlantı sabitinin instantonlar arasındaki rolü*. Presented at World Year of Physics 2005 Turkish Physical Society 23rd International Physics Congress, Muğla University, Türkiye. https://dx.doi.org/10.13140/RG.2.1.1441.4887  
+
+Keçeci, M. (2005, May). *Konformal invaryant Fujii modelinin instanton tipi tam çözümü*. Presented at Geleneksel Erzurum Fizik Günleri-II, Atatürk University, Türkiye. https://dx.doi.org/10.13140/RG.2.1.3538.6408  
+
+Keçeci, M. (2002, September 16–20). *Exact instanton-like solution conformal invariant of Fujii model, construct for four-dimensional and subderivative*. Presented at Working Group II, Turkish Nonlinear Science Working Group, Karaburun/Izmir, Türkiye. https://dx.doi.org/10.13140/RG.2.1.1638.0964  
+
+Keçeci, M. (2001). *Konformal Spinör Alan Teorileri* (Yüksek Lisans tezi). Gebze Teknik Üniversitesi, Fen Bilimleri Fakültesi, Fizik.
 
 # International Papers:
 
@@ -87,12 +173,9 @@ Reviewer (30 International Scientific Journal, 2011 - ***, >100 English, Turkish
 
 1. Keçeci, M. (2020). Discourse on the second quantum revolution and nanotechnology applications in the midst of the COVID-19 pandemic of inequality. International Journal of Latest Research in Science and Technology, 9 (5), 1–7. eISSN: 2278-5299, https://doi.org/10.5281/zenodo.7483395; https://doi.org/jtnm; https://www.mnkjournals.com/journal/ijlrst/Article.php?paper_id=11004
 
-1. Keçeci, M. (2019). Quantum and Art. Presented at International Workshop on Quantum Frontiers of Technology, TÜBİTAK, TÜSSİDE, Gebze, Türkiye. https://doi.org/10.13140/RG.2.2.27533.90089;
-https://tbae.tubitak.gov.tr/en/haber/quantum-frontiers-technology (Original publication on doi; this link is no longer active. A copy of the document is available in my personal archive.)
+1. Keçeci, M. (2019, December 6). *2 Boyutlu Tek Katmanlı Yapıların Su Arıtımında Kullanımının Stratejik Önemi (Strategic Importance of Use of 2 Dimensional Monolayer Structures in Water Purification)*. 23. Sıvı Hâl Sempozyumu (23rd Liquid State Symposium), Pîrî Reis University, Türkiye. https://doi.org/10.5281/zenodo.15567811; https://www.researchgate.net/publication/337812505
 
-1. Keçeci, M. (2019, December 6). 2 Boyutlu Tek Katmanlı Yapıların Su Arıtımında Kullanımının Stratejik Önemi. Presented at 23rd Liquid State Symposium, Pîrî Reis University, Türkiye. https://www.researchgate.net/publication/337812505; http://sivihal.pirireis.edu.tr/yazilar/Kitapcik_23.pdf (English translation: Strategic importance of single-layer two-dimensional structures in water purification) (Original publication on ResearchGate; this link is no longer active. A copy of the document is available in my personal archive.)
-
-1. Keçeci, M. (2017, July 19–21). Açık Dijital Rozetlerin Eğitim ve Kariyer Planlamasında Kullanımı, ADIM Fizik Günleri VI, Fen-Edebiyat Fakültesi, Fizik Bölümü, Balıkesir Üniversitesi, Türkiye. https://adimfizikvi.balikesir.edu.tr; https://www.researchgate.net/publication/318658786 (English translation: Use of open digital badges in education and career planning. Presented at ADIM Physics Days VI, Balıkesir University)
+1. Keçeci, M. (2017, July 19–21). Açık Dijital Rozetlerin Eğitim ve Kariyer Planlamasında Kullanımı, ADIM Fizik Günleri VI, Fen-Edebiyat Fakültesi, Fizik Bölümü, Balıkesir Üniversitesi, Türkiye. https://doi.org/10.5281/zenodo.15567962; https://adimfizikvi.balikesir.edu.tr; https://www.researchgate.net/publication/318658786 (English translation: Use of open digital badges in education and career planning. Presented at ADIM Physics Days VI, Balıkesir University)
 
 1. Keçeci, M. (2011). 2n-dimensional at Fujii model instanton-like solutions and coupling constant's role between instantons with higher derivatives. Turkish Journal of Physics, 35 (2), 173–178. ISSN: 1300-0101, eISSN: 1303-6122, https://doi.org/10.3906/fiz-1012-66; https://doi.org/jp4p; https://journals.tubitak.gov.tr/physics/vol35/iss2/10/
 
