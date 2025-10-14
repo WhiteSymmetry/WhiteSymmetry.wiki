@@ -61,11 +61,19 @@ Reviewer (~30 International Scientific Journal, 2011 - ***, >150 English, Turkis
 
 # International & National Papers, Scientific Symposium, Announcements, Conference Proceedings, etc.:
 
-Keçeci, M. (2025). Recursion Optimisation and Extreme Noise Tolerance in Quantum Error Correction Algorithms: Assessing the Potential for a Quantum Leap. https://doi.org/10.5281/zenodo.17243336
+Keçeci, M. (2025). Kuantum Hesaplamada Doğruluk, Gürültü ve Ölçeklenebilirlik: NISQ Çağı ve Ötesi için Stratejiler. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.17342849
 
-Keçeci, M. (2025). Scalability and Error Management in High-Qubit-Count Quantum Computing: Surface Codes, Topological Materials, and Hybrid Algorithmic Approaches. https://doi.org/10.5281/zenodo.17227501
+Keçeci, M. (2025). Weyl ve Majorana Fermiyonlarını İçeren Katmanlı Yapıların Stratum Modeli ile İncelenmesi. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.17295984
 
-Keçeci, M. (2025). Error Minimisation in Autonomous and Convolutional Quantum Algorithms through Artificial Intelligence Integration in the Context of the Künneth Theorem. https://doi.org/10.5281/zenodo.17214806
+Keçeci, M. (2025). Accelerating Quantum Algorithm Simulations in Multi-Processor Architectures: Optimisation Techniques with Cython, Numba, and Jax. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.17287508
+
+Keçeci, M. (2025). The Impact of Metric Selection and Algorithmic Optimisation on Large-Scale Surface Codes in Quantum Error Correction. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.17259861
+
+Keçeci, M. (2025). Recursion Optimisation and Extreme Noise Tolerance in Quantum Error Correction Algorithms: Assessing the Potential for a Quantum Leap. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.17243336
+
+Keçeci, M. (2025). Scalability and Error Management in High-Qubit-Count Quantum Computing: Surface Codes, Topological Materials, and Hybrid Algorithmic Approaches. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.17227501
+
+Keçeci, M. (2025). Error Minimisation in Autonomous and Convolutional Quantum Algorithms through Artificial Intelligence Integration in the Context of the Künneth Theorem. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.17214806
 
 Keçeci, M. (2025). Characterization of Keçeci Number Systems as Chaotic and Hyperchaotic Maps. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.16954468
 
@@ -373,6 +381,13 @@ Keçeci, M. (2001). Konformal spinör alan teorileri [Conformal spinor field the
 
 # International Papers:
 
+157\. Keçeci, M. (2025). Kuantum Hesaplamada Doğruluk, Gürültü ve Ölçeklenebilirlik: NISQ Çağı ve Ötesi için Stratejiler. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.17342849
+
+156\. Keçeci, M. (2025). Weyl ve Majorana Fermiyonlarını İçeren Katmanlı Yapıların Stratum Modeli ile İncelenmesi. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.17295984
+
+155\. Keçeci, M. (2025). Accelerating Quantum Algorithm Simulations in Multi-Processor Architectures: Optimisation Techniques with Cython, Numba, and Jax. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.17287508
+
+154\. Keçeci, M. (2025). The Impact of Metric Selection and Algorithmic Optimisation on Large-Scale Surface Codes in Quantum Error Correction. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.17259861
 
 153\. Keçeci, M. (2025). Recursion Optimisation and Extreme Noise Tolerance in Quantum Error Correction Algorithms: Assessing the Potential for a Quantum Leap. https://doi.org/10.5281/zenodo.17243336
 
@@ -685,6 +700,13 @@ Keçeci, M. (2001). Konformal spinör alan teorileri [Conformal spinor field the
 ---
 # International Papers:
 
+1. Keçeci, M. (2025). Kuantum Hesaplamada Doğruluk, Gürültü ve Ölçeklenebilirlik: NISQ Çağı ve Ötesi için Stratejiler. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.17342849
+
+1. Keçeci, M. (2025). Weyl ve Majorana Fermiyonlarını İçeren Katmanlı Yapıların Stratum Modeli ile İncelenmesi. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.17295984
+
+1. Keçeci, M. (2025). Accelerating Quantum Algorithm Simulations in Multi-Processor Architectures: Optimisation Techniques with Cython, Numba, and Jax. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.17287508
+
+1. Keçeci, M. (2025). The Impact of Metric Selection and Algorithmic Optimisation on Large-Scale Surface Codes in Quantum Error Correction. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.17259861
 
 1. Keçeci, M. (2025). Recursion Optimisation and Extreme Noise Tolerance in Quantum Error Correction Algorithms: Assessing the Potential for a Quantum Leap. https://doi.org/10.5281/zenodo.17243336
 
