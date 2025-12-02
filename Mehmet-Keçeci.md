@@ -54,6 +54,63 @@
     </a>
 ---
 
+```mermaid
+  graph TD;
+    grikod[<a href="https://github.com/KuantumBS/grikod" style="text-decoration:none;">grikod</a> <br><span style="font-size:10px;">grikod</span>];
+    grikod2[<a href="https://github.com/KuantumBS/grikod2" style="text-decoration:none;">grikod2</a> <br><span style="font-size:10px;">grikod2</span>];
+    adnus[<a href="https://github.com/WhiteSymmetry/adnus" style="text-decoration:none;">adnus</a> <br><span style="font-size:10px;">adnus</span>];
+    oresme[<a href="https://github.com/WhiteSymmetry/oresme" style="text-decoration:none;">oresme</a> <br><span style="font-size:10px;">oresme</span>];
+    oresmej[<a href="https://github.com/WhiteSymmetry/oresmej" style="text-decoration:none;">oresmej</a> <br><span style="font-size:10px;">oresmej</span>];
+    oresmen[<a href="https://github.com/WhiteSymmetry/oresmen" style="text-decoration:none;">oresmen</a> <br><span style="font-size:10px;">oresmen</span>];
+    kececilayout[<a href="https://github.com/WhiteSymmetry/kececilayout" style="text-decoration:none;">kececilayout</a> <br><span style="font-size:10px;">kececilayout</span>];
+    kececifractals[<a href="https://github.com/WhiteSymmetry/kececifractals" style="text-decoration:none;">kececifractals</a> <br><span style="font-size:10px;">kececifractals</span>];
+    kececisquares[<a href="https://github.com/WhiteSymmetry/kececisquares" style="text-decoration:none;">kececisquares</a> <br><span style="font-size:10px;">kececisquares</span>];
+    kececinumbers[<a href="https://github.com/WhiteSymmetry/kececinumbers" style="text-decoration:none;">kececinumbers</a> <br><span style="font-size:10px;">kececinumbers</span>];
+```
+
+```mermaid
+mindmap
+  root((Keçeci Projeleri))
+    Temel Altyapı Projeleri
+      grikod
+        ::icon(fa fa-code)
+        Temel matematiksel algoritmalar
+      grikod2
+        ::icon(fa fa-code)
+        Geliştirilmiş matematiksel algoritmalar
+    Graf Teorisi ve Görselleştirme
+      adnus
+        ::icon(fa fa-project-diagram)
+        Graf teorisi ve görselleştirme
+      oresme
+        ::icon(fa fa-project-diagram)
+        Graf teorisi ve görselleştirme araçları
+        oresmej
+          ::icon(fa fa-code-branch)
+          Jax için oresme
+        oresmen
+          ::icon(fa fa-code-branch)
+          Numba için oresme
+    Keçeci Görselleştirme Projeleri
+      kececilayout
+        ::icon(fa fa-sitemap)
+        Graf düzenleme ve görselleştirme
+      kececifractals
+        ::icon(fa fa-infinity)
+        Fraktal görselleştirme
+      kececisquares
+        ::icon(fa fa-th)
+        Kare düzenlemeleri
+      kececinumbers
+        ::icon(fa fa-sort-numeric-down)
+        Sayısal desenler ve görselleştirme
+    Kullanılan Araçlar ve Kütüphaneler
+      ::icon(fa fa-tools)
+      Python Kütüphaneleri
+```
+
+---
+
 Physicist (Completed the dissertation phase of the Ph.D. in Physics), Reviewer, Author, Teacher & Lecturer, Occupational Safety Specialist
 
 Reviewer (~30 International Scientific Journal, 2011 - ***, >150 English, Turkish articles)
@@ -61,6 +118,8 @@ Reviewer (~30 International Scientific Journal, 2011 - ***, >150 English, Turkis
 ---
 
 # International & National Papers, Scientific Symposium, Announcements, Conference Proceedings, etc.:
+
+Keçeci, M. (2025). From Chaos to Clarity: The Keçeci Layout for Order-Dependent Systems. https://doi.org/10.5281/zenodo.17665770
 
 Keçeci, M. (2025). Kuantum Hesaplamada Doğruluk, Gürültü ve Ölçeklenebilirlik: NISQ Çağı ve Ötesi için Stratejiler. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.17342849
 
@@ -382,6 +441,8 @@ Keçeci, M. (2001). Konformal spinör alan teorileri [Conformal spinor field the
 
 # International Papers:
 
+158\. Keçeci, M. (2025). From Chaos to Clarity: The Keçeci Layout for Order-Dependent Systems. https://doi.org/10.5281/zenodo.17665770
+
 157\. Keçeci, M. (2025). Kuantum Hesaplamada Doğruluk, Gürültü ve Ölçeklenebilirlik: NISQ Çağı ve Ötesi için Stratejiler. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.17342849
 
 156\. Keçeci, M. (2025). Weyl ve Majorana Fermiyonlarını İçeren Katmanlı Yapıların Stratum Modeli ile İncelenmesi. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.17295984
@@ -700,6 +761,8 @@ Keçeci, M. (2001). Konformal spinör alan teorileri [Conformal spinor field the
    
 ---
 # International Papers:
+
+1. Keçeci, M. (2025). From Chaos to Clarity: The Keçeci Layout for Order-Dependent Systems. https://doi.org/10.5281/zenodo.17665770
 
 1. Keçeci, M. (2025). Kuantum Hesaplamada Doğruluk, Gürültü ve Ölçeklenebilirlik: NISQ Çağı ve Ötesi için Stratejiler. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.17342849
 
