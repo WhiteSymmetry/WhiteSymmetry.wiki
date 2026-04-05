@@ -109,6 +109,12 @@ Reviewer (~30 International Scientific Journal, 2011 - ***, >150 English, Turkis
 
 # International & National Papers, Scientific Symposium, Announcements, Conference Proceedings, etc.:
 
+Keçeci, M. (2026). Hilbert Uzayları Üzerinden Kuantum Mekaniğini Anlamak: Kuantum Hesaplamada Uygulamalar. Open Science Articles (OSAs), Zenodo.	 https://doi.org/10.5281/zenodo.19221265
+
+Keçeci, M. (2026). Majorana Fermiyonlarından Kuantum Cihazlarına: 2. Kuantum Çağında Nanomalzemeler. Mendeley Data, https://doi.org/10.17632/7zn25dktdh 
+
+Keçeci, M. (2026). Nodal-Line Yarımetalleri: Kuantum Bilişiminde Geometrik Bir Avantaj. Open Pub Articles (OPAs). https://doi.org/10.21428/aaf7bfa8.7cda9748, https://opas.pubpub.org/pub/lqhxrioo
+
 Keçeci, M. (2026). Majorana Fermiyonlarından Kuantum Cihazlarına: İkinci Kuantum Çağında Nanomalzemelerin Rolü. Open Pub Articles (OPAs). https://doi.org/10.21428/aaf7bfa8.215373ff, https://opas.pubpub.org/pub/odgdo83p
 
 Keçeci, M. (2026). Tenth-Century Scholar Imam Ismail al-Jawhari: The Second Founder of Aerodynamics. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.18418431
@@ -367,6 +373,8 @@ Keçeci, M. (2025). Kütleçekimsel Dalga Gözlemleri ile Kuantum Bilgisayar Tek
 
 Keçeci, M. (2025). Accuracy, Noise, and Scalability in Quantum Computation: Strategies for the NISQ Era and Beyond. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.15515113
 
+Keçeci, M. (2025). Kuantum Hata Düzeltme Kodlarının Tekâmülü ve Ölçeklenebilir Kuantum Hesaplamaya Etkileri: Güncel Yaklaşımlar ve Gelecek Perspektifleri. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.17328711
+
 Keçeci, M. (2025). Quantum Error Correction Codes and Their Impact on Scalable Quantum Computation: Current Approaches and Future Perspectives. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.15499657
 
 Keçeci, M. (2025). Nanoscale Quantum Computers Fundamentals, Technologies, and Future Perspectives. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.15493024
@@ -441,7 +449,7 @@ Keçeci, M. (2005, May). Konformal invaryant Fujii modelinin instanton tipi tam 
 
 Keçeci, M. (2002, September 16–20). Exact instanton-like solution conformal invariant of Fujii model, construct for four-dimensional and subderivative [Conference presentation]. Presented at Working Group II, Turkish Nonlinear Science Working Group, Karaburun/Izmir, Türkiye. https://dx.doi.org/10.13140/RG.2.1.1638.0964
 
-Keçeci, M. (2001). Konformal spinör alan teorileri [Conformal spinor field theories] [Master's thesis, Gebze Technical University]. YÖK National Thesis Center. https://tez.yok.gov.tr/UlusalTezMerkezi/tezSorguSonucYeni.jsp (Thesis No: 109951)
+Keçeci, M. (2001). Konformal Spinör Alan Teorileri [Conformal Spinor Field Theories] [Master's thesis, Gebze Technical University]. YÖK National Thesis Center. https://tez.yok.gov.tr/UlusalTezMerkezi/tezSorguSonucYeni.jsp (Thesis No: 109951)
 
 ---
 
@@ -791,7 +799,7 @@ Keçeci, M. (2026). Ezan. Open Science Articles (OSAs), Zenodo. 10.5281/zenodo.1
 
 2\.	Keçeci, M. (2002, September 16–20). Exact instanton-like solution conformal invariant of Fujii model, construct for four-dimensional and subderivative [Conference presentation]. Presented at Working Group II, Turkish Nonlinear Science Working Group, Karaburun/Izmir, Türkiye. https://dx.doi.org/10.13140/RG.2.1.1638.0964
 
-1\.	Keçeci, M. (2001). Konformal spinör alan teorileri [Conformal spinor field theories] [Master's thesis, Gebze Technical University]. YÖK National Thesis Center. https://tez.yok.gov.tr/UlusalTezMerkezi/tezSorguSonucYeni.jsp (Thesis No: 109951)
+1\.	Keçeci, M. (2001). Konformal Spinör Alan Teorileri [Conformal Spinor Field Theories] [Master's thesis, Gebze Technical University]. YÖK National Thesis Center. https://tez.yok.gov.tr/UlusalTezMerkezi/tezSorguSonucYeni.jsp (Thesis No: 109951)
    
 ---
 # International Papers:
@@ -1126,7 +1134,7 @@ Keçeci, M. (2026). Ezan. Open Science Articles (OSAs), Zenodo. 10.5281/zenodo.1
 
 1. Keçeci, M. (2002, September 16–20). Exact instanton-like solution conformal invariant of Fujii model, construct for four-dimensional and subderivative [Conference presentation]. Presented at Working Group II, Turkish Nonlinear Science Working Group, Karaburun/Izmir, Türkiye. https://dx.doi.org/10.13140/RG.2.1.1638.0964
 
-1. Keçeci, M. (2001). Konformal spinör alan teorileri [Conformal spinor field theories] [Master's thesis, Gebze Technical University]. YÖK National Thesis Center. https://tez.yok.gov.tr/UlusalTezMerkezi/tezSorguSonucYeni.jsp (Thesis No: 109951)
+1. Keçeci, M. (2001). Konformal Spinör Alan Teorileri [Conformal Spinor Field Theories] [Master's thesis, Gebze Technical University]. YÖK National Thesis Center. https://tez.yok.gov.tr/UlusalTezMerkezi/tezSorguSonucYeni.jsp (Thesis No: 109951)
 
 ---
 
@@ -1301,6 +1309,13 @@ Keçeci, M. (2026). Ezan. Open Science Articles (OSAs), Zenodo. 10.5281/zenodo.1
 1. https://scholar.google.com/citations?user=PleXSXMAAAAJ
 
 1. https://www.scopus.com/authid/detail.uri?authorId=39762289000
+   
+1. https://commons.datacite.org/orcid.org/0000-0001-9937-9839
+
+1. https://profiles.impactstory.org/u/0000-0001-9937-9839
+
+1. https://europepmc.org/authors/0000-0001-9937-9839
+   
 
    # Scientific IDs
 
@@ -1315,93 +1330,97 @@ Keçeci, M. (2026). Ezan. Open Science Articles (OSAs), Zenodo. 10.5281/zenodo.1
 1. SciProfiles: 110585
 
 1. Ciência ID: 411D- 32F4-237F
+
+1. Google Scholar: PleXSXMAAAAJ
+   
 ---
 
 # Internships, Courses, Certificates
 
-1. Quantum Anneling, QCobalt Workshop, QCobalt8-10, QPakistan, QWorld, October 2025
-2. Quantum Sensing Workshop, Building Quantum Foundation QBarsaat 2025, Quantum Sensing Workshop1-3, QPakistan, QWorld, October 2025
-3.	2025 Quantum Program, The Washington Institute for STEM, Entrepreneurship and Research, Badge ID: 049a61e1-4dfe-415c-a788-9faebf0aa085, 08/21/2025	 https://www.virtualbadge.io/certificate-validator?credential=049a61e1-4dfe-415c-a788-9faebf0aa085 
-4.	Module 5. Quantum Algorithms for Nonlinear Problems, The Washington Institute for STEM, Entrepreneurship and Research, 08/11/2025, 
+1. Quantum Computing & Programming, QSilver Workshop, QPloand, QWORLD, Fundacja Quantum AI, QSilver36-1, March 2026
+2. Quantum Anneling, QCobalt Workshop, QCobalt8-10, QPakistan, QWorld, October 2025
+3. Quantum Sensing Workshop, Building Quantum Foundation QBarsaat 2025, Quantum Sensing Workshop1-3, QPakistan, QWorld, October 2025
+4.	2025 Quantum Program, The Washington Institute for STEM, Entrepreneurship and Research, Badge ID: 049a61e1-4dfe-415c-a788-9faebf0aa085, 08/21/2025	 https://www.virtualbadge.io/certificate-validator?credential=049a61e1-4dfe-415c-a788-9faebf0aa085 
+5.	Module 5. Quantum Algorithms for Nonlinear Problems, The Washington Institute for STEM, Entrepreneurship and Research, 08/11/2025, 
 https://www.virtualbadge.io/certificate-validator?credential=04d261e1-943e-40d9-b454-6600d8d87d42
-5.	Module 2. Quantum Algorithms to Solve Partial Differential Equations, The Washington Institute for STEM, Entrepreneurship and Research, 06/08/2025,	 https://www.virtualbadge.io/certificate-validator?credential=f58c5aa0-8734-44a7-b5f5-28be52f72ddd 
-6.	PennyLane LCU Challenge at the Womanium & Wiser Quantum Program 2025, July 2025. https://cloud.pennylane.ai/profiles/ob/certificates/permalink/a7f8a33a-e192-43b7-9d25-1ff65162ae59 
-7.	Introduction to PennyLane Certificate, PennyLane, 30.06.2025,	 https://pennylane.ai/profile/mkececi/certificate/introduction-to-pennylane 
-8.	Introduction to Quantum Computing, Completion certificate, D-Wave, 21.06.2025
-9.	Introduction to Artificial Intelligence (2023), LinkedIn Learning, National Association of State Boards of Accountancy (NASBA), 18.06.2025,
+6.	Module 2. Quantum Algorithms to Solve Partial Differential Equations, The Washington Institute for STEM, Entrepreneurship and Research, 06/08/2025,	 https://www.virtualbadge.io/certificate-validator?credential=f58c5aa0-8734-44a7-b5f5-28be52f72ddd 
+7.	PennyLane LCU Challenge at the Womanium & Wiser Quantum Program 2025, July 2025. https://cloud.pennylane.ai/profiles/ob/certificates/permalink/a7f8a33a-e192-43b7-9d25-1ff65162ae59 
+8.	Introduction to PennyLane Certificate, PennyLane, 30.06.2025,	 https://pennylane.ai/profile/mkececi/certificate/introduction-to-pennylane 
+9.	Introduction to Quantum Computing, Completion certificate, D-Wave, 21.06.2025
+10.	Introduction to Artificial Intelligence (2023), LinkedIn Learning, National Association of State Boards of Accountancy (NASBA), 18.06.2025,
 https://www.linkedin.com/learning/certificates/47b23dc546a920aa98f813617e795e8ea9e034f99ad58a78cc68e794c72d5eac &
 https://www.linkedin.com/learning/certificates/bfd9e11dc7c9a6044f5074f2bd5dbf6bd48e4688f539a650f8a3686fcd7d7538 
-10.	Learning AI Through Visualization, Columbia+, 150372189, June 16, 2025,
+11.	Learning AI Through Visualization, Columbia+, 150372189, June 16, 2025,
 https://badges.plus.columbia.edu/4e747f60-0ebc-423c-a7ac-ff8ab8da3f0d 
-11.	Quantum Computing & Programming, Diploma Number: QNickel20-50, CRS4, QWorld, QItaly, DLAB, April 2025
-12.	Quantitative Techniques, Columbia+, 139237802, April 6, 2025,	 https://badges.plus.columbia.edu/18f4fbec-2b56-41b0-8460-f4a61a58d5ed
-13.	Quantum Computing & Programming, Diploma Number: QBronze153-27, QWorld, Qiskit, CRS4, DLAB, QItaly153, February 2025
-14.	Destek AFAD Gönüllüsü Eğitimi, 25 saat, 10-14.02.2025, Katılım Belgesi, Belge No: 32184, Ümraniye AFAD, İstanbul, T.C. İstanbul Valiliği İl Afet ve Acil Durum Müdürlüğü, 14.02.2025
-15.	İşyerlerinde Yangın Risklerinin Yönetimi Eğitimi, 24 saat, Başarı Belgesi, İstanbul Sanayi Odası (Istanbul Chamber of Industry), İSO Akademi, Belgeyi Onaylayan: Murat Çalışır, Belge No: ISG-00224-379, 15.10.2024 – 14.01.2025
-16.	Elements of Quantum Computing and Programming, QCourse501-2-88, QWorld, September 2024- December 2024
-17.	Gradle Build Caching with Develocity, Gradle Inc., Diploma Number: d1a09899-d943-4235-b5a7-1fed0d3a2e11, 2024
-18.	Gönüllü Oryantasyon Semineri, Türk Kızılay Akademi, Diploma Number: sJacJt6FFB
-19.	Kızılay Uyum Eğitimi, Türk Kızılay Akademi, Belge No: zs1Sl3NaVS, 31 Aralık 2024
-20.	NASA-National Aeronautics and Space Administration, NASA Open Science
-21.	Basics of Quantum Information, IBM, 01.11.2024, Diploma Number: 6155bf93-65f9-4b1f-9640-5ca7380b4a87
-22.	Mendeley Advisor, 2024
-23.	Practical Introduction to Quantum-Safe Cryptography, IBM, 2024, Diploma Number: 57832e33-eb4b-4542-94a6-00f5650a9a92
-24.	Ingenii QML for Medical Imaging Course, 25.11.2024
-25.	Ingenii Quantum Machine Learning Fundamentals Course, 08.10.2024
-26.	Quantum with String Diagrams, Diploma Number: Quantum with String Diagrams1-16, Quantum Barsaat 2024, QWorld & QPakistan, August 2024
-27.	QCobalt, Quantum Annealing, Quantum Barsaat 2024, QWorld & QPakistan, Diploma Number: QCobalt6-18, July 2024
-28.	QBronze Using Qiskit, Quantum Computing & Programming, Quantum Barsaat 2024, QWorld & QPakistan & Qiskit, Diploma Number: QBronze137-25, July 2024
-29.	QPrep: Preparation for Quantum Computing & Programming, Quantum Barsaat 2024, QWorld & QPakistan, Diploma Number: QPrep14-32, July 2024
-30.	Quantum Annealing, QClass23/24, Diploma Number: QCobalt4-21, University of Latvia Faculty of Computing, QWorld, May 2024
-31.	Topological Quantum Computing, QClass23/24, Diploma Number: QTitanium1-28, University of Latvia Faculty of Computing, CQTech, QWorld, May 2024
-32.	Quantum Error Correction (QEC), QClass23/24, Diploma Number: QZinc2-27, University of Latvia Faculty of Computing, QWorld, May 2024
-33.	QHack 2024 Coding Challenge Completionist, ID: 45fd53e4-dc95-4849-add2-5ad26fb7b764, Xanadu, 2024.03.05
-34.	Elements of Quantum Computing and Programming. QCourse501-1 Certificate, QCourse501-1-107, QClass23/24, QWorld, Sept. 23-Jan. 2024
-35.	Womanium Global Quantum Sensing Training Program, Womanium Global Quantum Program 2023, ID: 35199426, 08.11.2023
-36.	Quantum Computing Hardware Certificate, Global Quantum Program, Womanium, 2023
-37.	Quantum Computing & Programming, Womanium Global Quantum Program, QNickel Diploma, Womanium, QWorld, QNickel7-52, 2023
-38.	Introduction to Programming with Neutral Atoms Certificate, QuEra Computing Inc. & Womanium, July'23
-39.	Quantum Key Distribution (QKD), QMercury Diploma, Womanium Global Quantum Program 2023, Womanium, QWorld, QMercury1-78, 2023
-40.	Quantum Error Correction (QEC), Womanium Global Quantum Program, QWorld, QZinc1-156, 2023
-41.	Quantum Computing Software Certificate, Womanium Quantum Global Quantum Program, 2023
-42.	QHack 2023 Certificate (Advanced), Xanadu, 2023
+12.	Quantum Computing & Programming, Diploma Number: QNickel20-50, CRS4, QWorld, QItaly, DLAB, April 2025
+13.	Quantitative Techniques, Columbia+, 139237802, April 6, 2025,	 https://badges.plus.columbia.edu/18f4fbec-2b56-41b0-8460-f4a61a58d5ed
+14.	Quantum Computing & Programming, Diploma Number: QBronze153-27, QWorld, Qiskit, CRS4, DLAB, QItaly153, February 2025
+15.	Destek AFAD Gönüllüsü Eğitimi, 25 saat, 10-14.02.2025, Katılım Belgesi, Belge No: 32184, Ümraniye AFAD, İstanbul, T.C. İstanbul Valiliği İl Afet ve Acil Durum Müdürlüğü, 14.02.2025
+16.	İşyerlerinde Yangın Risklerinin Yönetimi Eğitimi, 24 saat, Başarı Belgesi, İstanbul Sanayi Odası (Istanbul Chamber of Industry), İSO Akademi, Belgeyi Onaylayan: Murat Çalışır, Belge No: ISG-00224-379, 15.10.2024 – 14.01.2025
+17.	Elements of Quantum Computing and Programming, QCourse501-2-88, QWorld, September 2024- December 2024
+18.	Gradle Build Caching with Develocity, Gradle Inc., Diploma Number: d1a09899-d943-4235-b5a7-1fed0d3a2e11, 2024
+19.	Gönüllü Oryantasyon Semineri, Türk Kızılay Akademi, Diploma Number: sJacJt6FFB
+20.	Kızılay Uyum Eğitimi, Türk Kızılay Akademi, Belge No: zs1Sl3NaVS, 31 Aralık 2024
+21.	NASA-National Aeronautics and Space Administration, NASA Open Science
+22.	Basics of Quantum Information, IBM, 01.11.2024, Diploma Number: 6155bf93-65f9-4b1f-9640-5ca7380b4a87
+23.	Mendeley Advisor, 2024
+24.	Practical Introduction to Quantum-Safe Cryptography, IBM, 2024, Diploma Number: 57832e33-eb4b-4542-94a6-00f5650a9a92
+25.	Ingenii QML for Medical Imaging Course, 25.11.2024
+26.	Ingenii Quantum Machine Learning Fundamentals Course, 08.10.2024
+27.	Quantum with String Diagrams, Diploma Number: Quantum with String Diagrams1-16, Quantum Barsaat 2024, QWorld & QPakistan, August 2024
+28.	QCobalt, Quantum Annealing, Quantum Barsaat 2024, QWorld & QPakistan, Diploma Number: QCobalt6-18, July 2024
+29.	QBronze Using Qiskit, Quantum Computing & Programming, Quantum Barsaat 2024, QWorld & QPakistan & Qiskit, Diploma Number: QBronze137-25, July 2024
+30.	QPrep: Preparation for Quantum Computing & Programming, Quantum Barsaat 2024, QWorld & QPakistan, Diploma Number: QPrep14-32, July 2024
+31.	Quantum Annealing, QClass23/24, Diploma Number: QCobalt4-21, University of Latvia Faculty of Computing, QWorld, May 2024
+32.	Topological Quantum Computing, QClass23/24, Diploma Number: QTitanium1-28, University of Latvia Faculty of Computing, CQTech, QWorld, May 2024
+33.	Quantum Error Correction (QEC), QClass23/24, Diploma Number: QZinc2-27, University of Latvia Faculty of Computing, QWorld, May 2024
+34.	QHack 2024 Coding Challenge Completionist, ID: 45fd53e4-dc95-4849-add2-5ad26fb7b764, Xanadu, 2024.03.05
+35.	Elements of Quantum Computing and Programming. QCourse501-1 Certificate, QCourse501-1-107, QClass23/24, QWorld, Sept. 23-Jan. 2024
+36.	Womanium Global Quantum Sensing Training Program, Womanium Global Quantum Program 2023, ID: 35199426, 08.11.2023
+37.	Quantum Computing Hardware Certificate, Global Quantum Program, Womanium, 2023
+38.	Quantum Computing & Programming, Womanium Global Quantum Program, QNickel Diploma, Womanium, QWorld, QNickel7-52, 2023
+39.	Introduction to Programming with Neutral Atoms Certificate, QuEra Computing Inc. & Womanium, July'23
+40.	Quantum Key Distribution (QKD), QMercury Diploma, Womanium Global Quantum Program 2023, Womanium, QWorld, QMercury1-78, 2023
+41.	Quantum Error Correction (QEC), Womanium Global Quantum Program, QWorld, QZinc1-156, 2023
+42.	Quantum Computing Software Certificate, Womanium Quantum Global Quantum Program, 2023
+43.	QHack 2023 Certificate (Advanced), Xanadu, 2023
 https://mcusercontent.com/725f07a1d1a4337416c3129fd/images/df50a12c-8605-99c3-4a6f-a6223364cd3c.png	
-43.	41.	From Qubits to Quantum Computers, Womanium Quantum 2022: Global Quantum Computing & Entrepreneurship Program, Womanium Quantum Computing Hardware Program, Number: 35199426, Womanium, 2022
-44.	Quantum Computing & Programming, Womanium Global Quantum Computing & Entrepreneurship Program, Diploma Number: QSilver14-50, QWorld, Aug 2022
-45.	Monkeypox: Introductory course for African outbreak contexts, OpenWHO, WHO, 05.25.2022
-46.	Monkeypox: Epidemiology, preparedness and response for African outbreak contexts, OpenWHO, WHO, 05.25.2022
-47.	İşyerlerinde Acil Durum Yönetimi, ISG-2021-280952, İstanbul Sanayi Odası (Istanbul Chamber of Industry), İSO, İSOAkademi, 11.2021-12.2021
-48.	Quantum Computing & Programming, Diploma Number: QBronze72-27, QWorld, Qiskit, QTurkey, December 2021
-49.	Quantum Computing & Programming, Diploma Number: QBronze65-19, QWorld, Qiskit, QLibya, September 2021
-50.	Quantum Computing & Programming, QBronze (QBronze65-19, QLibya, 2021 & QBronze72-27, QTürkiye, 2021 & QBronze137-25, QPakistan, 2024 & QBronze153-27, QItaly, 2025), QSilver (QSilver4-8, QTürkiye & QSilver7, QPakistan & QSilver12, QLibya, QSilver14-50 (<Womanium Quantum>)), QWorld, 2021-22; Quantum Computing Hardware Certificate, Womanium Quantum 2022: Global Quantum Computing & Entrepreneurship Program
-51.	IEEE Quantum AI Sustainability Symposium, IEEE Quantum, September 01, 2021
-52.	Inclusion & Diversity in scientific publishing: why it’s a requirement, not a choice, 26.08.2021, Elsevier
-53.	Introduction to Quantum Computing, 08.25.2021, by Yassin Marco, Udemy
-54.	Microsoft Esports Leader, Microsoft Education, 24.08.2021
-55.	Quantum Engineering: Photonics in Quantum Computing and Quantum Networking, IEEE
-56.	Quantum, July 28, 2021
-57.	Mote Certified Educator, 27.07.2021
-58.	Create an E-book Cover Using Canva, 26.07.2021, Coursera, ID: FKT59GZXJQPS,	 https://www.coursera.org/account/accomplishments/certificate/FKT59GZXJQPS 
-59.	Disaster Awareness Training (Afet Farkındalık Eğitimi), Kocaeli AFAD, 06.07.2021
-60.	Understanding Disaster Risks, 26.07.2021, Republic of Türkiye Ministry of Interior Disaster and Emergency Management (AFAD)
-61.	Certified, Kızılay (Red Crescent), 2021
-62.	Basic Training for ISO 45001:2018 Occupational Health & Safety Management Systems, Sigmacert, 09.05.202
-63.	Theme 1: Uniting Funders, Doers, and Custodians of Research to Strategically and Comprehensively Advance Quality Gender Research for SDGs, Elsevier, 2021
-64.	Sustainable Development Goals for Researchers, Elsevier, 2021
-65.	Social impact, Elsevier, 2021
-66.	Going through peer review, Elsevier, 2021
-67.	Becoming a peer reviewer, Elsevier, 2021
-68.	Certified Peer Reviewer Course, Elsevier, 2021
-69.	Fundamentals of peer review, Elsevier, 2021
-70.	Newsela Certified Educator Program, Newsela Learning, 18.01.2021	 https://verify.skilljar.com/c/p552dp5oqc5y 
-71.	WeVideo Expert Creator, 2021
-72.	Wakelet Community Leader, 2020
-73.	0.504x: Sorting Truth from Fiction: Civic Online Reasoning, 16.11.2020, edX & MITx https://courses.edx.org/certificates/045b69cbc5ce45ba87f5736e2d3068cf
-74.	ISO 9001:2015 Kalite Yönetim Sistemi Temel Eğitimi (Quality Management System Basic Training), Sigmacert, 05.11.2020
-75.	Certified Edjineer, 2020
-76.	Sountrap Certified Educator & Expert, 2020
-77.	Adobe Creative Educator (Trendsetter, 12 Certificates, 13 Badges), 2020
-78.	Julia Academy (JuliaAcademy, 12 Certificates), https://juliaacademy.com:
+44.	41.	From Qubits to Quantum Computers, Womanium Quantum 2022: Global Quantum Computing & Entrepreneurship Program, Womanium Quantum Computing Hardware Program, Number: 35199426, Womanium, 2022
+45.	Quantum Computing & Programming, Womanium Global Quantum Computing & Entrepreneurship Program, Diploma Number: QSilver14-50, QWorld, Aug 2022
+46.	Monkeypox: Introductory course for African outbreak contexts, OpenWHO, WHO, 05.25.2022
+47.	Monkeypox: Epidemiology, preparedness and response for African outbreak contexts, OpenWHO, WHO, 05.25.2022
+48.	İşyerlerinde Acil Durum Yönetimi, ISG-2021-280952, İstanbul Sanayi Odası (Istanbul Chamber of Industry), İSO, İSOAkademi, 11.2021-12.2021
+49.	Quantum Computing & Programming, Diploma Number: QBronze72-27, QWorld, Qiskit, QTurkey, December 2021
+50.	Quantum Computing & Programming, Diploma Number: QBronze65-19, QWorld, Qiskit, QLibya, September 2021
+51.	Quantum Computing & Programming, QBronze (QBronze65-19, QLibya, 2021 & QBronze72-27, QTürkiye, 2021 & QBronze137-25, QPakistan, 2024 & QBronze153-27, QItaly, 2025), QSilver (QSilver4-8, QTürkiye & QSilver7, QPakistan & QSilver12, QLibya, QSilver14-50 (<Womanium Quantum>)), QWorld, 2021-22; Quantum Computing Hardware Certificate, Womanium Quantum 2022: Global Quantum Computing & Entrepreneurship Program
+52.	IEEE Quantum AI Sustainability Symposium, IEEE Quantum, September 01, 2021
+53.	Inclusion & Diversity in scientific publishing: why it’s a requirement, not a choice, 26.08.2021, Elsevier
+54.	Introduction to Quantum Computing, 08.25.2021, by Yassin Marco, Udemy
+55.	Microsoft Esports Leader, Microsoft Education, 24.08.2021
+56.	Quantum Engineering: Photonics in Quantum Computing and Quantum Networking, IEEE
+57.	Quantum, July 28, 2021
+58.	Mote Certified Educator, 27.07.2021
+59.	Create an E-book Cover Using Canva, 26.07.2021, Coursera, ID: FKT59GZXJQPS,	 https://www.coursera.org/account/accomplishments/certificate/FKT59GZXJQPS 
+60.	Disaster Awareness Training (Afet Farkındalık Eğitimi), Kocaeli AFAD, 06.07.2021
+61.	Understanding Disaster Risks, 26.07.2021, Republic of Türkiye Ministry of Interior Disaster and Emergency Management (AFAD)
+62.	Certified, Kızılay (Red Crescent), 2021
+63.	Basic Training for ISO 45001:2018 Occupational Health & Safety Management Systems, Sigmacert, 09.05.202
+64.	Theme 1: Uniting Funders, Doers, and Custodians of Research to Strategically and Comprehensively Advance Quality Gender Research for SDGs, Elsevier, 2021
+65.	Sustainable Development Goals for Researchers, Elsevier, 2021
+66.	Social impact, Elsevier, 2021
+67.	Going through peer review, Elsevier, 2021
+68.	Becoming a peer reviewer, Elsevier, 2021
+69.	Certified Peer Reviewer Course, Elsevier, 2021
+70.	Fundamentals of peer review, Elsevier, 2021
+71.	Newsela Certified Educator Program, Newsela Learning, 18.01.2021	 https://verify.skilljar.com/c/p552dp5oqc5y 
+72.	WeVideo Expert Creator, 2021
+73.	Wakelet Community Leader, 2020
+74.	0.504x: Sorting Truth from Fiction: Civic Online Reasoning, 16.11.2020, edX & MITx https://courses.edx.org/certificates/045b69cbc5ce45ba87f5736e2d3068cf
+75.	ISO 9001:2015 Kalite Yönetim Sistemi Temel Eğitimi (Quality Management System Basic Training), Sigmacert, 05.11.2020
+76.	Certified Edjineer, 2020
+77.	Sountrap Certified Educator & Expert, 2020
+78.	Adobe Creative Educator (Trendsetter, 12 Certificates, 13 Badges), 2020
+79.	Julia Academy (JuliaAcademy, 12 Certificates), https://juliaacademy.com:
     
 •	Computational Modeling in Julia with Applications to the COVID-19 Pandemic, Serial No: cert_trp9nnhj, 2023-05-12
 
@@ -1619,3 +1638,8 @@ https://mcusercontent.com/725f07a1d1a4337416c3129fd/images/df50a12c-8605-99c3-4a
 4. https://prefix.dev/channels/bilgi
 5. https://crates.io/users/WhiteSymmetry (Rust)
 
+---
+
+# International & National Papers, Scientific Symposium, Announcements, Conference Proceedings, etc.:
+
+1. Keçeci, Mehmet (2026), “Majorana Fermiyonlarından Kuantum Cihazlarına: 2. Kuantum Çağında Nanomalzemeler”, Mendeley Data, V1, doi: 10.17632/7zn25dktdh.1
