@@ -107,6 +107,8 @@ Reviewer (~30 International Scientific Journal, 2012 - ***, > 200 English, Turki
 
 # International & National Papers, Scientific Symposium, Announcements, Conference Proceedings, etc.:
 
+Keçeci, M. (2026). Keçeci Eğrisi Âilesinin Yerellik Performansı ve Kuantum Durum Simülasyonlarındaki Uygulamaları. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.20263326
+
 Keçeci, M. (2026). Keçeci Curve: A Circular-Based Parametric Space-Filling Curve Family. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.19885259
 
 Keçeci, M. (2026). Keçeci Eğrisi: Dairesel Temelli Parametrik Bir Uzay Doldurma Eğrisi Âilesi. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.19796065
@@ -297,9 +299,9 @@ Keçeci, M. (2025). oresmej [Data set]. Open Work Flow Articles (OWFAs), Workflo
 
 Keçeci, M. (2025). oresmej. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.15874178
 
-Keçeci,  M. (2025). Analysing the Dynamic and Static Structures of Keçeci and Oresme Sequences. Authorea. https://doi.org/10.22541/au.175199926.64529709/v1
+Keçeci, M. (2025). Analysing the Dynamic and Static Structures of Keçeci and Oresme Sequences. Authorea. https://doi.org/10.22541/au.175199926.64529709/v1
 
-Keçeci,  M. (2025). Dynamic Sequences Versus Static Sequences: Keçeci and Oresme Numbers in Focus. Preprints. https://doi.org/10.20944/preprints202507.0781.v1
+Keçeci, M. (2025). Dynamic Sequences Versus Static Sequences: Keçeci and Oresme Numbers in Focus. Preprints. https://doi.org/10.20944/preprints202507.0781.v1
 
 Keçeci, M. (2025). Mobility and Constancy in Mathematical Sequences: A Study on Keçeci and Oresme Numbers. Science Output Articles (OSOAs), OSF. https://doi.org/10.17605/osf.io/68r4v
 
@@ -474,6 +476,8 @@ Keçeci, M. (2026). Microbenchmark Performance Analysis: Python 3.15.0a3 vs 3.11
 ---
 
 # Yazılım/Software/Animation/Image/Table/Other
+
+Keçeci, M. (2026). gridshape. https://github.com/WhiteSymmetry/gridshape
 
 Keçeci, M. (2026). kececicurve. IEEE Dataport. https://dx.doi.org/10.21227/s756-cy21 
 
@@ -732,9 +736,9 @@ Keçeci, M.. (2021). Türkish Lira. Zenodo. https://doi.org/10.5281/zenodo.47241
 
 79\. Keçeci, M. (2025). oresmej. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.15874178
 
-78\. Keçeci,  M. (2025). Analysing the Dynamic and Static Structures of Keçeci and Oresme Sequences. Authorea. https://doi.org/10.22541/au.175199926.64529709/v1
+78\. Keçeci, M. (2025). Analysing the Dynamic and Static Structures of Keçeci and Oresme Sequences. Authorea. https://doi.org/10.22541/au.175199926.64529709/v1
 
-77\. Keçeci,  M. (2025). Dynamic Sequences Versus Static Sequences: Keçeci and Oresme Numbers in Focus. Preprints. https://doi.org/10.20944/preprints202507.0781.v1
+77\. Keçeci, M. (2025). Dynamic Sequences Versus Static Sequences: Keçeci and Oresme Numbers in Focus. Preprints. https://doi.org/10.20944/preprints202507.0781.v1
 
 76\. Keçeci, M. (2025). Mobility and Constancy in Mathematical Sequences: A Study on Keçeci and Oresme Numbers. Science Output Articles (OSOAs), OSF. https://doi.org/10.17605/osf.io/68r4v
 
@@ -1426,72 +1430,73 @@ Keçeci, M.. (2021). Türkish Lira. Zenodo. https://doi.org/10.5281/zenodo.47241
 
 # Internships, Courses, Certificates
 
-1. Quantum Computing & Programming, QSilver Workshop, QPloand, QWORLD, Fundacja Quantum AI, QSilver36-1, March 2026
-2. Quantum Anneling, QCobalt Workshop, QCobalt8-10, QPakistan, QWorld, October 2025
-3. Quantum Sensing Workshop, Building Quantum Foundation QBarsaat 2025, Quantum Sensing Workshop1-3, QPakistan, QWorld, October 2025
-4.	2025 Quantum Program, The Washington Institute for STEM, Entrepreneurship and Research, Badge ID: 049a61e1-4dfe-415c-a788-9faebf0aa085, 08/21/2025	 https://www.virtualbadge.io/certificate-validator?credential=049a61e1-4dfe-415c-a788-9faebf0aa085 
-5.	Module 5. Quantum Algorithms for Nonlinear Problems, The Washington Institute for STEM, Entrepreneurship and Research, 08/11/2025, 
+1. Certificate of Appreciation. This certificate is proudly. Presented to Mehmet Keçeci in recognition of exceptional professionalism, timely feedback, and thoughtful academic evaluation during the peer-review process of the manuscript titled: "...". icSmartGrid 2026, Suceava/Romania.
+2. Quantum Computing & Programming, QSilver Workshop, QPloand, QWORLD, Fundacja Quantum AI, QSilver36-1, March 2026
+3. Quantum Anneling, QCobalt Workshop, QCobalt8-10, QPakistan, QWorld, October 2025
+4. Quantum Sensing Workshop, Building Quantum Foundation QBarsaat 2025, Quantum Sensing Workshop1-3, QPakistan, QWorld, October 2025
+5.	2025 Quantum Program, The Washington Institute for STEM, Entrepreneurship and Research, Badge ID: 049a61e1-4dfe-415c-a788-9faebf0aa085, 08/21/2025	 https://www.virtualbadge.io/certificate-validator?credential=049a61e1-4dfe-415c-a788-9faebf0aa085 
+6.	Module 5. Quantum Algorithms for Nonlinear Problems, The Washington Institute for STEM, Entrepreneurship and Research, 08/11/2025, 
 https://www.virtualbadge.io/certificate-validator?credential=04d261e1-943e-40d9-b454-6600d8d87d42
-6.	Module 2. Quantum Algorithms to Solve Partial Differential Equations, The Washington Institute for STEM, Entrepreneurship and Research, 06/08/2025,	 https://www.virtualbadge.io/certificate-validator?credential=f58c5aa0-8734-44a7-b5f5-28be52f72ddd 
-7.	PennyLane LCU Challenge at the Womanium & Wiser Quantum Program 2025, July 2025. https://cloud.pennylane.ai/profiles/ob/certificates/permalink/a7f8a33a-e192-43b7-9d25-1ff65162ae59 
-8.	Introduction to PennyLane Certificate, PennyLane, 30.06.2025,	 https://pennylane.ai/profile/mkececi/certificate/introduction-to-pennylane 
-9.	Introduction to Quantum Computing, Completion certificate, D-Wave, 21.06.2025
-10.	Introduction to Artificial Intelligence (2023), LinkedIn Learning, National Association of State Boards of Accountancy (NASBA), 18.06.2025,
+7.	Module 2. Quantum Algorithms to Solve Partial Differential Equations, The Washington Institute for STEM, Entrepreneurship and Research, 06/08/2025,	 https://www.virtualbadge.io/certificate-validator?credential=f58c5aa0-8734-44a7-b5f5-28be52f72ddd 
+8.	PennyLane LCU Challenge at the Womanium & Wiser Quantum Program 2025, July 2025. https://cloud.pennylane.ai/profiles/ob/certificates/permalink/a7f8a33a-e192-43b7-9d25-1ff65162ae59 
+9.	Introduction to PennyLane Certificate, PennyLane, 30.06.2025,	 https://pennylane.ai/profile/mkececi/certificate/introduction-to-pennylane 
+10.	Introduction to Quantum Computing, Completion certificate, D-Wave, 21.06.2025
+11.	Introduction to Artificial Intelligence (2023), LinkedIn Learning, National Association of State Boards of Accountancy (NASBA), 18.06.2025,
 https://www.linkedin.com/learning/certificates/47b23dc546a920aa98f813617e795e8ea9e034f99ad58a78cc68e794c72d5eac &
 https://www.linkedin.com/learning/certificates/bfd9e11dc7c9a6044f5074f2bd5dbf6bd48e4688f539a650f8a3686fcd7d7538 
-11.	Learning AI Through Visualization, Columbia+, 150372189, June 16, 2025,
+12.	Learning AI Through Visualization, Columbia+, 150372189, June 16, 2025,
 https://badges.plus.columbia.edu/4e747f60-0ebc-423c-a7ac-ff8ab8da3f0d 
-12.	Quantum Computing & Programming, Diploma Number: QNickel20-50, CRS4, QWorld, QItaly, DLAB, April 2025
-13.	Quantitative Techniques, Columbia+, 139237802, April 6, 2025,	 https://badges.plus.columbia.edu/18f4fbec-2b56-41b0-8460-f4a61a58d5ed
-14.	Quantum Computing & Programming, Diploma Number: QBronze153-27, QWorld, Qiskit, CRS4, DLAB, QItaly153, February 2025
-15.	Destek AFAD Gönüllüsü Eğitimi, 25 saat, 10-14.02.2025, Katılım Belgesi, Belge No: 32184, Ümraniye AFAD, İstanbul, T.C. İstanbul Valiliği İl Afet ve Acil Durum Müdürlüğü, 14.02.2025
-16.	İşyerlerinde Yangın Risklerinin Yönetimi Eğitimi, 24 saat, Başarı Belgesi, İstanbul Sanayi Odası (Istanbul Chamber of Industry), İSO Akademi, Belgeyi Onaylayan: Murat Çalışır, Belge No: ISG-00224-379, 15.10.2024 – 14.01.2025
-17.	Elements of Quantum Computing and Programming, QCourse501-2-88, QWorld, September 2024- December 2024
-18.	Gradle Build Caching with Develocity, Gradle Inc., Diploma Number: d1a09899-d943-4235-b5a7-1fed0d3a2e11, 2024
-19.	Gönüllü Oryantasyon Semineri, Türk Kızılay Akademi, Diploma Number: sJacJt6FFB
-20.	Kızılay Uyum Eğitimi, Türk Kızılay Akademi, Belge No: zs1Sl3NaVS, 31 Aralık 2024
-21.	NASA-National Aeronautics and Space Administration, NASA Open Science
-22.	Basics of Quantum Information, IBM, 01.11.2024, Diploma Number: 6155bf93-65f9-4b1f-9640-5ca7380b4a87
-23.	Mendeley Advisor, 2024
-24.	Practical Introduction to Quantum-Safe Cryptography, IBM, 2024, Diploma Number: 57832e33-eb4b-4542-94a6-00f5650a9a92
-25.	Ingenii QML for Medical Imaging Course, 25.11.2024
-26.	Ingenii Quantum Machine Learning Fundamentals Course, 08.10.2024
-27.	Quantum with String Diagrams, Diploma Number: Quantum with String Diagrams1-16, Quantum Barsaat 2024, QWorld & QPakistan, August 2024
-28.	QCobalt, Quantum Annealing, Quantum Barsaat 2024, QWorld & QPakistan, Diploma Number: QCobalt6-18, July 2024
-29.	QBronze Using Qiskit, Quantum Computing & Programming, Quantum Barsaat 2024, QWorld & QPakistan & Qiskit, Diploma Number: QBronze137-25, July 2024
-30.	QPrep: Preparation for Quantum Computing & Programming, Quantum Barsaat 2024, QWorld & QPakistan, Diploma Number: QPrep14-32, July 2024
-31.	Quantum Annealing, QClass23/24, Diploma Number: QCobalt4-21, University of Latvia Faculty of Computing, QWorld, May 2024
-32.	Topological Quantum Computing, QClass23/24, Diploma Number: QTitanium1-28, University of Latvia Faculty of Computing, CQTech, QWorld, May 2024
-33.	Quantum Error Correction (QEC), QClass23/24, Diploma Number: QZinc2-27, University of Latvia Faculty of Computing, QWorld, May 2024
-34.	QHack 2024 Coding Challenge Completionist, ID: 45fd53e4-dc95-4849-add2-5ad26fb7b764, Xanadu, 2024.03.05
-35.	Elements of Quantum Computing and Programming. QCourse501-1 Certificate, QCourse501-1-107, QClass23/24, QWorld, Sept. 23-Jan. 2024
-36.	Womanium Global Quantum Sensing Training Program, Womanium Global Quantum Program 2023, ID: 35199426, 08.11.2023
-37.	Quantum Computing Hardware Certificate, Global Quantum Program, Womanium, 2023
-38.	Quantum Computing & Programming, Womanium Global Quantum Program, QNickel Diploma, Womanium, QWorld, QNickel7-52, 2023
-39.	Introduction to Programming with Neutral Atoms Certificate, QuEra Computing Inc. & Womanium, July'23
-40.	Quantum Key Distribution (QKD), QMercury Diploma, Womanium Global Quantum Program 2023, Womanium, QWorld, QMercury1-78, 2023
-41.	Quantum Error Correction (QEC), Womanium Global Quantum Program, QWorld, QZinc1-156, 2023
-42.	Quantum Computing Software Certificate, Womanium Quantum Global Quantum Program, 2023
-43.	QHack 2023 Certificate (Advanced), Xanadu, 2023
+13.	Quantum Computing & Programming, Diploma Number: QNickel20-50, CRS4, QWorld, QItaly, DLAB, April 2025
+14.	Quantitative Techniques, Columbia+, 139237802, April 6, 2025,	 https://badges.plus.columbia.edu/18f4fbec-2b56-41b0-8460-f4a61a58d5ed
+15.	Quantum Computing & Programming, Diploma Number: QBronze153-27, QWorld, Qiskit, CRS4, DLAB, QItaly153, February 2025
+16.	Destek AFAD Gönüllüsü Eğitimi, 25 saat, 10-14.02.2025, Katılım Belgesi, Belge No: 32184, Ümraniye AFAD, İstanbul, T.C. İstanbul Valiliği İl Afet ve Acil Durum Müdürlüğü, 14.02.2025
+17.	İşyerlerinde Yangın Risklerinin Yönetimi Eğitimi, 24 saat, Başarı Belgesi, İstanbul Sanayi Odası (Istanbul Chamber of Industry), İSO Akademi, Belgeyi Onaylayan: Murat Çalışır, Belge No: ISG-00224-379, 15.10.2024 – 14.01.2025
+18.	Elements of Quantum Computing and Programming, QCourse501-2-88, QWorld, September 2024- December 2024
+19.	Gradle Build Caching with Develocity, Gradle Inc., Diploma Number: d1a09899-d943-4235-b5a7-1fed0d3a2e11, 2024
+20.	Gönüllü Oryantasyon Semineri, Türk Kızılay Akademi, Diploma Number: sJacJt6FFB
+21.	Kızılay Uyum Eğitimi, Türk Kızılay Akademi, Belge No: zs1Sl3NaVS, 31 Aralık 2024
+22.	NASA-National Aeronautics and Space Administration, NASA Open Science
+23.	Basics of Quantum Information, IBM, 01.11.2024, Diploma Number: 6155bf93-65f9-4b1f-9640-5ca7380b4a87
+24.	Mendeley Advisor, 2024
+25.	Practical Introduction to Quantum-Safe Cryptography, IBM, 2024, Diploma Number: 57832e33-eb4b-4542-94a6-00f5650a9a92
+26.	Ingenii QML for Medical Imaging Course, 25.11.2024
+27.	Ingenii Quantum Machine Learning Fundamentals Course, 08.10.2024
+28.	Quantum with String Diagrams, Diploma Number: Quantum with String Diagrams1-16, Quantum Barsaat 2024, QWorld & QPakistan, August 2024
+29.	QCobalt, Quantum Annealing, Quantum Barsaat 2024, QWorld & QPakistan, Diploma Number: QCobalt6-18, July 2024
+30.	QBronze Using Qiskit, Quantum Computing & Programming, Quantum Barsaat 2024, QWorld & QPakistan & Qiskit, Diploma Number: QBronze137-25, July 2024
+31.	QPrep: Preparation for Quantum Computing & Programming, Quantum Barsaat 2024, QWorld & QPakistan, Diploma Number: QPrep14-32, July 2024
+32.	Quantum Annealing, QClass23/24, Diploma Number: QCobalt4-21, University of Latvia Faculty of Computing, QWorld, May 2024
+33.	Topological Quantum Computing, QClass23/24, Diploma Number: QTitanium1-28, University of Latvia Faculty of Computing, CQTech, QWorld, May 2024
+34.	Quantum Error Correction (QEC), QClass23/24, Diploma Number: QZinc2-27, University of Latvia Faculty of Computing, QWorld, May 2024
+35.	QHack 2024 Coding Challenge Completionist, ID: 45fd53e4-dc95-4849-add2-5ad26fb7b764, Xanadu, 2024.03.05
+36.	Elements of Quantum Computing and Programming. QCourse501-1 Certificate, QCourse501-1-107, QClass23/24, QWorld, Sept. 23-Jan. 2024
+37.	Womanium Global Quantum Sensing Training Program, Womanium Global Quantum Program 2023, ID: 35199426, 08.11.2023
+38.	Quantum Computing Hardware Certificate, Global Quantum Program, Womanium, 2023
+39.	Quantum Computing & Programming, Womanium Global Quantum Program, QNickel Diploma, Womanium, QWorld, QNickel7-52, 2023
+40.	Introduction to Programming with Neutral Atoms Certificate, QuEra Computing Inc. & Womanium, July'23
+41.	Quantum Key Distribution (QKD), QMercury Diploma, Womanium Global Quantum Program 2023, Womanium, QWorld, QMercury1-78, 2023
+42.	Quantum Error Correction (QEC), Womanium Global Quantum Program, QWorld, QZinc1-156, 2023
+43.	Quantum Computing Software Certificate, Womanium Quantum Global Quantum Program, 2023
+44.	QHack 2023 Certificate (Advanced), Xanadu, 2023
 https://mcusercontent.com/725f07a1d1a4337416c3129fd/images/df50a12c-8605-99c3-4a6f-a6223364cd3c.png	
-44.	From Qubits to Quantum Computers, Womanium Quantum 2022: Global Quantum Computing & Entrepreneurship Program, Womanium Quantum Computing Hardware Program, Number: 35199426, Womanium, 2022
-45.	Quantum Computing & Programming, Womanium Global Quantum Computing & Entrepreneurship Program, Diploma Number: QSilver14-50, QWorld, Aug 2022
-46.	Monkeypox: Introductory course for African outbreak contexts, OpenWHO, WHO, 05.25.2022
-47.	Monkeypox: Epidemiology, preparedness and response for African outbreak contexts, OpenWHO, WHO, 05.25.2022
-48.	İşyerlerinde Acil Durum Yönetimi, ISG-2021-280952, İstanbul Sanayi Odası (Istanbul Chamber of Industry), İSO, İSOAkademi, 11.2021-12.2021
-49.	Quantum Computing & Programming, Diploma Number: QBronze72-27, QWorld, Qiskit, QTurkey, December 2021
-50.	Quantum Computing & Programming, Diploma Number: QBronze65-19, QWorld, Qiskit, QLibya, September 2021
-51.	Quantum Computing & Programming, QBronze (QBronze65-19, QLibya, 2021 & QBronze72-27, QTürkiye, 2021 & QBronze137-25, QPakistan, 2024 & QBronze153-27, QItaly, 2025), QSilver (QSilver4-8, QTürkiye & QSilver7, QPakistan & QSilver12, QLibya, QSilver14-50 (<Womanium Quantum>)), QWorld, 2021-22; Quantum Computing Hardware Certificate, Womanium Quantum 2022: Global Quantum Computing & Entrepreneurship Program
-52.	IEEE Quantum AI Sustainability Symposium, IEEE Quantum, September 01, 2021
-53.	Inclusion & Diversity in scientific publishing: why it’s a requirement, not a choice, 26.08.2021, Elsevier
-54.	Introduction to Quantum Computing, 08.25.2021, by Yassin Marco, Udemy
-55.	Microsoft Esports Leader, Microsoft Education, 24.08.2021
-56.	Quantum Engineering: Photonics in Quantum Computing and Quantum Networking, IEEE Quantum, July 28, 2021
-57.	Mote Certified Educator, 27.07.2021
-58.	Create an E-book Cover Using Canva, 26.07.2021, Coursera, ID: FKT59GZXJQPS,	 https://www.coursera.org/account/accomplishments/certificate/FKT59GZXJQPS 
-59.	Disaster Awareness Training (Afet Farkındalık Eğitimi), Kocaeli AFAD, 06.07.2021
-60.	Understanding Disaster Risks, 26.07.2021, Republic of Türkiye Ministry of Interior Disaster and Emergency Management (AFAD)
-61.	Certified, Kızılay (Red Crescent), 2021
+45.	From Qubits to Quantum Computers, Womanium Quantum 2022: Global Quantum Computing & Entrepreneurship Program, Womanium Quantum Computing Hardware Program, Number: 35199426, Womanium, 2022
+46.	Quantum Computing & Programming, Womanium Global Quantum Computing & Entrepreneurship Program, Diploma Number: QSilver14-50, QWorld, Aug 2022
+47.	Monkeypox: Introductory course for African outbreak contexts, OpenWHO, WHO, 05.25.2022
+48.	Monkeypox: Epidemiology, preparedness and response for African outbreak contexts, OpenWHO, WHO, 05.25.2022
+49.	İşyerlerinde Acil Durum Yönetimi, ISG-2021-280952, İstanbul Sanayi Odası (Istanbul Chamber of Industry), İSO, İSOAkademi, 11.2021-12.2021
+50.	Quantum Computing & Programming, Diploma Number: QBronze72-27, QWorld, Qiskit, QTurkey, December 2021
+51.	Quantum Computing & Programming, Diploma Number: QBronze65-19, QWorld, Qiskit, QLibya, September 2021
+52.	Quantum Computing & Programming, QBronze (QBronze65-19, QLibya, 2021 & QBronze72-27, QTürkiye, 2021 & QBronze137-25, QPakistan, 2024 & QBronze153-27, QItaly, 2025), QSilver (QSilver4-8, QTürkiye & QSilver7, QPakistan & QSilver12, QLibya, QSilver14-50 (<Womanium Quantum>)), QWorld, 2021-22; Quantum Computing Hardware Certificate, Womanium Quantum 2022: Global Quantum Computing & Entrepreneurship Program
+53.	IEEE Quantum AI Sustainability Symposium, IEEE Quantum, September 01, 2021
+54.	Inclusion & Diversity in scientific publishing: why it’s a requirement, not a choice, 26.08.2021, Elsevier
+55.	Introduction to Quantum Computing, 08.25.2021, by Yassin Marco, Udemy
+56.	Microsoft Esports Leader, Microsoft Education, 24.08.2021
+57.	Quantum Engineering: Photonics in Quantum Computing and Quantum Networking, IEEE Quantum, July 28, 2021
+58.	Mote Certified Educator, 27.07.2021
+59.	Create an E-book Cover Using Canva, 26.07.2021, Coursera, ID: FKT59GZXJQPS,	 https://www.coursera.org/account/accomplishments/certificate/FKT59GZXJQPS 
+60.	Disaster Awareness Training (Afet Farkındalık Eğitimi), Kocaeli AFAD, 06.07.2021
+61.	Understanding Disaster Risks, 26.07.2021, Republic of Türkiye Ministry of Interior Disaster and Emergency Management (AFAD)
+62.	Certified, Kızılay (Red Crescent), 2021
 63.	Basic Training for ISO 45001:2018 Occupational Health & Safety Management Systems, Sigmacert, 09.05.202
 64.	Theme 1: Uniting Funders, Doers, and Custodians of Research to Strategically and Comprehensively Advance Quality Gender Research for SDGs, Elsevier, 2021
 65.	Sustainable Development Goals for Researchers, Elsevier, 2021
@@ -1576,91 +1581,92 @@ https://mcusercontent.com/725f07a1d1a4337416c3129fd/images/df50a12c-8605-99c3-4a
 117.	Introduction to Psychology, Psychological First Aid (PFA), Kiron, 2020
 118.	Nodes Program Used in Search and Rescue Activities, 28.01.2020, Ministry of Interior, Disaster and Emergency Management Directorate (AFAD)
 119.	Disaster Awareness Training Program for Individuals and Families, 28.01.2020, Ministry of Interior, Disaster and Emergency Management Directorate (AFAD)
-120.	Flipgrid Certified Educator, 2019
-121.	Unleash creativity with MakeCode and Minecraft: Education Edition & My M. Journey, Code Builder, Example M. Lesson, Classroom Management, Multiplayer, World Setup, Microsoft, 2018
-122.	Physical computing for the non-computer science educator, Microsoft, 2018
-123.	Computational Thinking and its importance in education, Microsoft, 2018
-124.	How to Infuse Computational Thinking in your Teaching with Maker Challenges, Microsoft, 2018
-125.	Getting started with Azure for Education, Microsoft Education, 2018
-126.	OneNote Staff Notebook: Tools for staff collaboration, Microsoft, 2017
-127.	OneNote Class Notebook: A teacher's all-in-one notebook for students, Microsoft, 2017
-128.	Getting Started with OneNote, Microsoft, 2017
-129.	Streamline efficiency with Office 365 apps, Microsoft, 2017
-130.	Microsoft Forms: Creating Authentic Assessments, Microsoft, 2017
-131.	Teach Student-Led Computer Science Advocacy, Microsoft, 2017
-132.	Working with a visual learning tool (Sensavis). Microsoft, 2017
-133.	Microsoft Innovative Educator Expert 2017-2021
-134.	Microsoft Master Trainer, 2016-2021
-135.	Skype in the Classroom Expert. Microsoft, 2017
-136.	LEGO® MINDSTORMS® Education EV3. Microsoft, 2017
-137.	LEGO® MINDSTORMS® Education EV3 - In the Classroom. Microsoft, 2017
-138.	LEGO® MINDSTORMS® Education EV3 – Programming. Microsoft, 2017
-139.	LEGO® MINDSTORMS® Education EV3 - Getting Started. Microsoft, 2017
-140.	Create a world of tomorrow in your classroom with Windows 10, 2017
-141.	Game Development Crash Course w/Solar2D: Fast and EASY!, 02.23.2017, by J.A. Whye, Udemy
-142.	Build and Deploy Your First Decentralized App with Etherem, 12.10.2017, by Gary Simon, Udemy
-143.	Best Online Excel Training | Best Shortcuts in 30 mins, 02.24.2017, by Yoda Learning, Udemy
-144.	Deploying Android Apps to Different App Stores - Correctly!, 02.26.2017, by Jason Low, Udemy
-145.	How to Create Your Udemy Course, 02.24.2017, by Udemy Instructor Team, Udemy
-146.	Adobe Presenter ile Powerpointlerden Elearning yapalım, 02.24.2017, by Ercan Altuğ Yılmaz, Udemy
-147.	Udemy LIVE 2016, 02.24.2017, by Udemy Instructor Team, Udemy
-148.	How to Self-Study English Online, 02.24.2017, by Nikki Joslin, Udemy
-149.	Lean In Presents: Centered Leadership, 03.06.2017, by Joanna Barsh, LeanIn Foundation, Udemy
-150.	El Islam: Una Religión de Paz, 03.06.2017, by Claudia Ruiz Arriola, Udemy
-151.	The biography of Prophet Muhammad part 1, 03.12.2017, by Islamic Guidance, Udemy
-152.	CK-12 Certified Educator. CK-12 Foundation, 2018-2022
-153.	Summer School 101 & 201. Microsoft, 2017
-154.	Windows 10 and Classroom Agility. Microsoft, 2017
-155.	Introduction to Microsoft Teams, Microsoft, 2017
-156.	The Student Teacher Education Program, Microsoft, 2017
-157.	Reimagine the writing process with Microsoft in Education, Microsoft, 2017
-158.	Creating a digitally inclusive learning community, Microsoft, 2017
-159.	Microsoft DevOps200.3: Continuous Integration and Continuous Deployment, 10.06.2017, Certification Number: 49bde4faf53f40abb6b0ac51961fc451
-160.	Training teachers to author accessible content. Microsoft, 2017
-161.	Problem-Based Learning. Microsoft, 2017
-162.	Online Marketing Basic Training. TOBB, İŞKUR, ÇSGB Ministry confirmed (Türkiye), Google Dijital Atölye (Digital Garage), 2017 (Dijital Pazarlamanın Temelleri, Google Dijital Atölye, Google EMEA, IAB Europe, Certificate No: LBB N26 W8Q)
-163.	Teaching Sustainable Development Goals. Microsoft, 2017
-164.	Introduction to Kodu. Microsoft, 2017
-165.	TweetMeet. Microsoft, 2017
-166.	Make What's Next Through Collaboration, Citizenship, and Creative Thinking. Microsoft, 2017
-167.	Design, Deploy & Transform Workshop. Microsoft, 2017
-168.	MIE Trainer. Microsoft, 2016
-169.	Teacher academy: Windows 10. Microsoft, 2016
-170.	Digital Inking with Surface. Microsoft, 2016 145. Digital Citizenship. Microsoft, 2016
-171.	Step up to Computer Science.
-172.	Occupational Safety Specialist, OSS-C, Ministry of Labour and Social Security of the
-173.	Republic of Türkiye, 2016
-174.	Certified Microsoft Innovative Educator. Microsoft, 2016
-175.	Teacher academy: Windows 10. Microsoft, 2016
-176.	Digital Inking with Surface. Microsoft, 2016
-177.	Digital Citizenship. Microsoft, 2016
-178.	Step up to Computer Science. Microsoft, 2016
-179.	Amplifying Student Voice. Microsoft, 2016 154. Microsoft Imagine Academy. Microsoft, 2016
-180.	Prepare to Teach Creative Coding Through Games and Apps. Microsoft, 2016
-181.	Teacher Academy: Office 365. Microsoft, 2016
-182.	Introduction to Microsoft Classroom. Microsoft, 2016
-183.	Hour of Code: Facilitation Training and Lots of Resources! Microsoft, 2016
-184.	Teacher Academy: OneNote, The Ultimate Collaboration Tool. Microsoft, 2016
-185.	Technology Enriched Instruction. Microsoft, 2016 161. Educator Community Contributor. Microsoft, 2016 162. Educator Community Influencer. Microsoft, 2016
-186.	21st Century Learning Design. Microsoft, 2016
-187.	Microsoft in Education. Microsoft, 2016
-188.	Microsoft in the Classroom. Microsoft, 2016
-189.	MIE Trainer Academy Learning Path. Microsoft, 2016
-190.	Teaching with Technology 2016. Microsoft, 2016
-191.	Teaching with Technology Basics. Microsoft, 2016
-192.	Minecraft Certified Educator, Minecraft, 2016
-193.	Certified Web Solutions Provider: Web Çözümleri Sağlayıcısı Sertifikası, ResellerClub University, 2016
-194.	Occupational Safety and Health (OSH, Marmara University), 2015
-195.	120 Hour English Course (Dilko), 2005
-196.	Master Computer Teacher Certificate from M.E.B. (National Education Ministry), 2000
-197.	Expert Computer Teacher Certificate from Governorship (Yalova & Istanbul), 2000
-198.	Pedagogical Formation (University of Kocaeli), 1998
-199.	Astronomy Course (University of Ege), 1997
-200.	720 Hour English Course (University of Kocaeli), 1993-1994
-201.	Electric Counter Attention T.E.K. (Türkiye Electric Corporation) (Internship), 1993
-202.	Enamelled Wire Production, EMTEL (Internship), 1992
-203.	Arabic Language Certificate I., II. Level, Egypt, Arab Radio, 1991
-204.	~1000 Badges & Certificates: 79 Elsevier, PennyLane (3 Certificate, 22 Badges) (https://pennylane.ai/profile/mkececi), B+C Microsoft Education 858 modules, 516 badges, 95 trophies, 1 reputation (https://learn.microsoft.com/en-us/users/mkececi/), 16 MVA, 30 Google, 3 ResellerClub, 3 Firefox, 1 WordPress, 3 Minecraft, 7 Fedora, 43 Spiceworks, 10 Edmodo, 27B+1C European Schoolnet, 30 Sociabble, 12 Udemy, 21 Brighttalk, 4 OpenWHO, Columbia+ (2C, 6B, https://badges.plus.columbia.edu/profile/mehmetkeeci404433/wallet), LinkedIn Learning (8C), Badgelist (27B, https://badgelist.com/u/mkececi), Credly (28B,	 https://www.credly.com/users/mkececi), BTK Akademi (5C), Accredible (5 C+B,	 https://www.credential.net/profile/mkececi/wallet), Parchment Digital Badges (151B, https://badges.parchment.com/public/collections/55f6069cb6a8861abd957632b5a465a9) etc.
+120.	1. Meteorit Araştırmaları Çalıştayı Katılım Belgesi, Türk Meteorit Çalışma Grubu, 21-22.06.2019
+121.	Flipgrid Certified Educator, 2019
+122.	Unleash creativity with MakeCode and Minecraft: Education Edition & My M. Journey, Code Builder, Example M. Lesson, Classroom Management, Multiplayer, World Setup, Microsoft, 2018
+123.	Physical computing for the non-computer science educator, Microsoft, 2018
+124.	Computational Thinking and its importance in education, Microsoft, 2018
+125.	How to Infuse Computational Thinking in your Teaching with Maker Challenges, Microsoft, 2018
+126.	Getting started with Azure for Education, Microsoft Education, 2018
+127.	OneNote Staff Notebook: Tools for staff collaboration, Microsoft, 2017
+128.	OneNote Class Notebook: A teacher's all-in-one notebook for students, Microsoft, 2017
+129.	Getting Started with OneNote, Microsoft, 2017
+130.	Streamline efficiency with Office 365 apps, Microsoft, 2017
+131.	Microsoft Forms: Creating Authentic Assessments, Microsoft, 2017
+132.	Teach Student-Led Computer Science Advocacy, Microsoft, 2017
+133.	Working with a visual learning tool (Sensavis). Microsoft, 2017
+134.	Microsoft Innovative Educator Expert 2017-2021
+135.	Microsoft Master Trainer, 2016-2021
+136.	Skype in the Classroom Expert. Microsoft, 2017
+137.	LEGO® MINDSTORMS® Education EV3. Microsoft, 2017
+138.	LEGO® MINDSTORMS® Education EV3 - In the Classroom. Microsoft, 2017
+139.	LEGO® MINDSTORMS® Education EV3 – Programming. Microsoft, 2017
+140.	LEGO® MINDSTORMS® Education EV3 - Getting Started. Microsoft, 2017
+141.	Create a world of tomorrow in your classroom with Windows 10, 2017
+142.	Game Development Crash Course w/Solar2D: Fast and EASY!, 02.23.2017, by J.A. Whye, Udemy
+143.	Build and Deploy Your First Decentralized App with Etherem, 12.10.2017, by Gary Simon, Udemy
+144.	Best Online Excel Training | Best Shortcuts in 30 mins, 02.24.2017, by Yoda Learning, Udemy
+145.	Deploying Android Apps to Different App Stores - Correctly!, 02.26.2017, by Jason Low, Udemy
+146.	How to Create Your Udemy Course, 02.24.2017, by Udemy Instructor Team, Udemy
+147.	Adobe Presenter ile Powerpointlerden Elearning yapalım, 02.24.2017, by Ercan Altuğ Yılmaz, Udemy
+148.	Udemy LIVE 2016, 02.24.2017, by Udemy Instructor Team, Udemy
+149.	How to Self-Study English Online, 02.24.2017, by Nikki Joslin, Udemy
+150.	Lean In Presents: Centered Leadership, 03.06.2017, by Joanna Barsh, LeanIn Foundation, Udemy
+151.	El Islam: Una Religión de Paz, 03.06.2017, by Claudia Ruiz Arriola, Udemy
+152.	The biography of Prophet Muhammad part 1, 03.12.2017, by Islamic Guidance, Udemy
+153.	CK-12 Certified Educator. CK-12 Foundation, 2018-2022
+154.	Summer School 101 & 201. Microsoft, 2017
+155.	Windows 10 and Classroom Agility. Microsoft, 2017
+156.	Introduction to Microsoft Teams, Microsoft, 2017
+157.	The Student Teacher Education Program, Microsoft, 2017
+158.	Reimagine the writing process with Microsoft in Education, Microsoft, 2017
+159.	Creating a digitally inclusive learning community, Microsoft, 2017
+160.	Microsoft DevOps200.3: Continuous Integration and Continuous Deployment, 10.06.2017, Certification Number: 49bde4faf53f40abb6b0ac51961fc451
+161.	Training teachers to author accessible content. Microsoft, 2017
+162.	Problem-Based Learning. Microsoft, 2017
+163.	Online Marketing Basic Training. TOBB, İŞKUR, ÇSGB Ministry confirmed (Türkiye), Google Dijital Atölye (Digital Garage), 2017 (Dijital Pazarlamanın Temelleri, Google Dijital Atölye, Google EMEA, IAB Europe, Certificate No: LBB N26 W8Q)
+164.	Teaching Sustainable Development Goals. Microsoft, 2017
+165.	Introduction to Kodu. Microsoft, 2017
+166.	TweetMeet. Microsoft, 2017
+167.	Make What's Next Through Collaboration, Citizenship, and Creative Thinking. Microsoft, 2017
+168.	Design, Deploy & Transform Workshop. Microsoft, 2017
+169.	MIE Trainer. Microsoft, 2016
+170.	Teacher academy: Windows 10. Microsoft, 2016
+171.	Digital Inking with Surface. Microsoft, 2016 145. Digital Citizenship. Microsoft, 2016
+172.	Step up to Computer Science.
+173.	Occupational Safety Specialist, OSS-C, Ministry of Labour and Social Security of the
+174.	Republic of Türkiye, 2016
+175.	Certified Microsoft Innovative Educator. Microsoft, 2016
+176.	Teacher academy: Windows 10. Microsoft, 2016
+177.	Digital Inking with Surface. Microsoft, 2016
+178.	Digital Citizenship. Microsoft, 2016
+179.	Step up to Computer Science. Microsoft, 2016
+180.	Amplifying Student Voice. Microsoft, 2016 154. Microsoft Imagine Academy. Microsoft, 2016
+181.	Prepare to Teach Creative Coding Through Games and Apps. Microsoft, 2016
+182.	Teacher Academy: Office 365. Microsoft, 2016
+183.	Introduction to Microsoft Classroom. Microsoft, 2016
+184.	Hour of Code: Facilitation Training and Lots of Resources! Microsoft, 2016
+185.	Teacher Academy: OneNote, The Ultimate Collaboration Tool. Microsoft, 2016
+186.	Technology Enriched Instruction. Microsoft, 2016 161. Educator Community Contributor. Microsoft, 2016 162. Educator Community Influencer. Microsoft, 2016
+187.	21st Century Learning Design. Microsoft, 2016
+188.	Microsoft in Education. Microsoft, 2016
+189.	Microsoft in the Classroom. Microsoft, 2016
+190.	MIE Trainer Academy Learning Path. Microsoft, 2016
+191.	Teaching with Technology 2016. Microsoft, 2016
+192.	Teaching with Technology Basics. Microsoft, 2016
+193.	Minecraft Certified Educator, Minecraft, 2016
+194.	Certified Web Solutions Provider: Web Çözümleri Sağlayıcısı Sertifikası, ResellerClub University, 2016
+195.	Occupational Safety and Health (OSH, Marmara University), 2015
+196.	120 Hour English Course (Dilko), 2005
+197.	Master Computer Teacher Certificate from M.E.B. (National Education Ministry), 2000
+198.	Expert Computer Teacher Certificate from Governorship (Yalova & Istanbul), 2000
+199.	Pedagogical Formation (University of Kocaeli), 1998
+200.	Astronomy Course (University of Ege), 1997
+201.	720 Hour English Course (University of Kocaeli), 1993-1994
+202.	Electric Counter Attention T.E.K. (Türkiye Electric Corporation) (Internship), 1993
+203.	Enamelled Wire Production, EMTEL (Internship), 1992
+204.	Arabic Language Certificate I., II. Level, Egypt, Arab Radio, 1991
+205.	~1000 Badges & Certificates: 79 Elsevier, PennyLane (3 Certificate, 22 Badges) (https://pennylane.ai/profile/mkececi), B+C Microsoft Education 858 modules, 516 badges, 95 trophies, 1 reputation (https://learn.microsoft.com/en-us/users/mkececi/), 16 MVA, 30 Google, 3 ResellerClub, 3 Firefox, 1 WordPress, 3 Minecraft, 7 Fedora, 43 Spiceworks, 10 Edmodo, 27B+1C European Schoolnet, 30 Sociabble, 12 Udemy, 21 Brighttalk, 4 OpenWHO, Columbia+ (2C, 6B, https://badges.plus.columbia.edu/profile/mehmetkeeci404433/wallet), LinkedIn Learning (8C), Badgelist (27B, https://badgelist.com/u/mkececi), Credly (28B,	 https://www.credly.com/users/mkececi), BTK Akademi (5C), Accredible (5 C+B,	 https://www.credential.net/profile/mkececi/wallet), Parchment Digital Badges (151B, https://badges.parchment.com/public/collections/55f6069cb6a8861abd957632b5a465a9) etc.
 
 ---
 
@@ -1722,12 +1728,45 @@ https://mcusercontent.com/725f07a1d1a4337416c3129fd/images/df50a12c-8605-99c3-4a
 
 1. https://github.com/WhiteSymmetry
 2. https://pypi.org/user/WhiteSymmetry/
-3. https://anaconda.org/bilgi
-4. https://prefix.dev/channels/bilgi
-5. https://crates.io/users/WhiteSymmetry (Rust)
+4. https://anaconda.org/bilgi
+5. https://prefix.dev/channels/bilgi
+6. https://crates.io/users/WhiteSymmetry (Rust)
+---
+
+# Python Project
+
+
+1. gridshape: A Python module for drawing geometric shapes on a cell matrix with high‑resolution subgrid support, statistical analysis and visualisation.
+2. kececifractals: Keçeci Fractals: Keçeci-style circle fractal.
+3. kececisquares: Keçeci Binomial Squares (Keçeci Binom Kareleri): The Keçeci Binomial Square is a series of binomial coefficients forming a square or other geometric shapes region within Khayyam (مثلث خیام), Pascal, Binomial Triangle, selected from a specified starting row with defined size and alignment.
+4. kececicurve: kececicurve, Keçeci Curve, Keçeci Eğrisi Modülü.
+5. kha256: Keçeci Hash Algorithm (Keçeci Hash Algoritması), KHA-256.
+6. kececilayout: Çeşitli graf kütüphaneleri için sıralı-zigzag yerleşimleri sağlayan bir Python paketi.
+7. kececinumbers: Keçeci Numbers: An Exploration of a Dynamic Sequence Across Diverse Number Sets.
+8. spacecurves: Space Curves (spacecurves, Uzay Eğrileri): Uzay Dolduran Eğriler Modülü.
+9. oresmen: A module for generating Oresme numbers (harmonic series partial sums).
+10. ezan: Namaz vakitleri ve kıble hesaplama aracı.
+11. adnus: A Python library for Advanced Number Systems (AdNuS), including Bicomplex, Neutrosophic, Hyperreal numbers, reals, Complex, Quaternion, Octonion, Sedenion, Pathion, Chingon, Routon, Voudon.
+12. grikod2: Converts binary numbers to Gray Code. grikod2 (Gray Code, Grey Code).
+13. oresmej: Oresme numbers refer to the sums related to the harmonic series.
+14. grikod: Converts binary numbers to Gray Code. Grikod (Gray Code, Grey Code).
+15. oresme: Oresme numbers refer to the sums related to the harmonic series
 
 ---
 
+# Rust Projesi
+
+1. grikod. https://crates.io/crates/grikod
+2. https://github.com/WhiteSymmetry/grikodrs
+
+---
+
+ # R Projesi
+
+ 1. graykoder. https://github.com/WhiteSymmetry/graycoder
+
+---
+ 
 # International & National Papers, Scientific Symposium, Announcements, Conference Proceedings, etc.:
 
 1. Keçeci, Mehmet (2026), “Majorana Fermiyonlarından Kuantum Cihazlarına: 2. Kuantum Çağında Nanomalzemeler”, Mendeley Data, V1, doi: 10.17632/7zn25dktdh.1
