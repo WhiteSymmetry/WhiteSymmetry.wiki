@@ -43,6 +43,84 @@
     </a>
 ---
 
+### Keçeci Projects
+
+| Category | Projects |
+|---|---|
+| Core | grikod, grikod2, grikod3, kha256 |
+| Number Systems | adnus |
+| Graph & Layout | oresme, oresmej, oresmen, kececilayout, gridshape, spacecurves |
+| Visualizations | kececifractals, kececicurve, kececisquares, kececinumbers |
+| Applications | ezan |
+
+```mermaid
+mindmap
+  root((Keçeci Projects))
+    Core
+      grikod
+        Gray code conversion
+      grikod2
+        Gray code conversion
+      grikod3
+        Gray code conversion
+      kha256
+        Keçeci Hash Algorithm
+    Number Systems
+      adnus
+        Advanced number systems
+    Graph & Layout
+      oresme
+        Oresme numbers
+      oresmej
+        Oresme for JAX
+      oresmen
+        Oresme for Numba
+      kececilayout
+        Graph layout algorithms
+      gridshape
+        Cell-matrix shape drawing
+      spacecurves
+        Space-filling curves
+    Visualizations
+      kececifractals
+        Circle fractals
+      kececicurve
+        Keçeci curve
+      kececisquares
+        Binomial squares
+      kececinumbers
+        Number sequences
+    Applications
+      ezan
+        Prayer times and qibla
+```
+
+```mermaid
+mindmap
+  root((Keçeci Projects))
+    Core
+      grikod
+      grikod2
+      grikod3
+      kha256
+    Number Systems
+      adnus
+    Graph & Layout
+      oresme
+      oresmej
+      oresmen
+      kececilayout
+      gridshape
+      spacecurves
+    Visualizations
+      kececifractals
+      kececicurve
+      kececisquares
+      kececinumbers
+    Applications
+      ezan
+```
+
 ```mermaid
 graph TD;
     grikod[<a href="https://github.com/KuantumBS/grikod" style="text-decoration:none;">grikod</a> <br><span style="font-size:10px;">grikod</span>];
