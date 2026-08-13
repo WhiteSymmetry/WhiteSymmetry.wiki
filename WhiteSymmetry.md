@@ -1,14 +1,12 @@
 
-
 ![GitHub followers](https://img.shields.io/github/followers/WhiteSymmetry?label=Follow&style=social)
 
-![](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=WhiteSymmetry&theme=2077)
 
-![](http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=WhiteSymmetry&theme=2077) ![](http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=WhiteSymmetry&theme=2077)
-
-![](http://github-profile-summary-cards.vercel.app/api/cards/stats?username=WhiteSymmetry&theme=2077) ![](http://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=WhiteSymmetry&theme=2077&utcOffset=8)
-
-
+![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=WhiteSymmetry&theme=2077&name=WhiteSymmetry)
+![](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=WhiteSymmetry&theme=2077)
+![](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=WhiteSymmetry&theme=2077)
+![](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=WhiteSymmetry&theme=2077)
+![](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=WhiteSymmetry&theme=2077&utcOffset=0)
 
 
 [![Mehmet Keçeci's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=WhiteSymmetry&bg_color=fffff0&color=708090&line=24292e&point=24292e&area=true&hide_border=true)](https://github.com/WhiteSymmetry/WhiteSymmetry)
@@ -43,15 +41,19 @@
     </a>
 ---
 
+![Projects](https://img.shields.io/badge/Projects-18-blue)
+![Languages](https://img.shields.io/badge/Languages-Python%2C%20R%2C%20Rust-yellow)
+![Scope](https://img.shields.io/badge/Scope-Scientific%20%26%20Mathematical-brightgreen)
+
 ### Keçeci Projects
 
-| Category | Projects |
-|---|---|
-| Core | grikod, grikod2, grikod3, kha256 |
-| Number Systems | adnus |
-| Graph & Layout | oresme, oresmej, oresmen, kececilayout, gridshape, spacecurves |
-| Visualizations | kececifractals, kececicurve, kececisquares, kececinumbers |
-| Applications | ezan |
+| Category | Projects | Notes |
+|---|---|---|
+| Core | grikod, grikod2, grikod3, graycoder, grikodrs, kha256 | Gray code and hashing |
+| Number Systems | adnus | Advanced number systems |
+| Graph & Layout | oresme, oresmej, oresmen, kececilayout, gridshape, spacecurves | Graph theory, layouts, and geometry |
+| Visualizations | kececifractals, kececicurve, kececisquares, kececinumbers | Fractals, curves, and numeric patterns |
+| Applications | ezan | Prayer times and qibla |
 
 
 ```mermaid
@@ -59,6 +61,8 @@ graph TD;
     grikod[<a href="https://github.com/KuantumBS/grikod" style="text-decoration:none;">grikod</a> <br><span style="font-size:10px;">grikod</span>];
     grikod2[<a href="https://github.com/KuantumBS/grikod2" style="text-decoration:none;">grikod2</a> <br><span style="font-size:10px;">grikod2</span>];
     grikod3[<a href="https://github.com/KuantumBS/grikod3" style="text-decoration:none;">grikod3</a> <br><span style="font-size:10px;">grikod3</span>];
+    grikoder[<a href="https://github.com/WhiteSymmetry/graycoder" style="text-decoration:none;">grikoder</a> <br><span style="font-size:10px;">grikod3er</span>];
+    grikodrs[<a href="https://github.com/WhiteSymmetry/grikodrs" style="text-decoration:none;">grikodrs</a> <br><span style="font-size:10px;">grikodrs</span>];
     adnus[<a href="https://github.com/WhiteSymmetry/adnus" style="text-decoration:none;">adnus</a> <br><span style="font-size:10px;">adnus</span>];
     oresme[<a href="https://github.com/WhiteSymmetry/oresme" style="text-decoration:none;">oresme</a> <br><span style="font-size:10px;">oresme</span>];
     oresmej[<a href="https://github.com/WhiteSymmetry/oresmej" style="text-decoration:none;">oresmej</a> <br><span style="font-size:10px;">oresmej</span>];
@@ -87,6 +91,12 @@ mindmap
       grikod3
         ::icon(fa fa-code)
         Binary to Gray code conversion
+      graycoder
+        ::icon(fa fa-code)
+        Binary to Gray Code dönüşümü
+      grikodrs
+        ::icon(fa fa-code)
+        Binary to Gray Code dönüşümü
       kha256
         ::icon(fa fa-hashtag)
         Keçeci Hash Algorithm (KHA-256)
@@ -145,6 +155,12 @@ mindmap
       grikod3
         ::icon(fa fa-code)
         Binary to Gray Code dönüşümü
+      graycoder
+        ::icon(fa fa-code)
+        Binary to Gray Code dönüşümü
+      grikodrs
+        ::icon(fa fa-code)
+        Binary to Gray Code dönüşümü
       kha256
         ::icon(fa fa-hashtag)
         Keçeci Hash Algorithm (KHA-256)
@@ -201,6 +217,10 @@ mindmap
         Gray code conversion
       grikod3
         Gray code conversion
+      graycoder
+        Gray code conversion
+      grikodrs
+        Gray code conversion
       kha256
         Keçeci Hash Algorithm
     Number Systems
@@ -240,6 +260,8 @@ mindmap
       grikod
       grikod2
       grikod3
+      graycoder
+      grikodrs
       kha256
     Number Systems
       adnus
@@ -268,6 +290,8 @@ Reviewer (~30 International Scientific Journal, 2012 - ***, > 200 English, Turki
 ---
 
 # International & National Papers, Scientific Symposium, Announcements, Conference Proceedings, etc.:
+
+Keçeci, M. (2026). Weyl–Süperiletken Heteroyapılarda Topolojik Arayüz Mühendisliği: Stratum Modeli ile Ortaya Çıkan Majorana Yayları, Non-Abelian Örgüleme ve K‑Teorisi Sınıflandırması. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.21908118
 
 Keçeci, M. (2026). From Feeble Signals to Intense X-rays: Physical Foundations, Technological Applications, and Future Perspectives of Amplification. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.21235074
 
