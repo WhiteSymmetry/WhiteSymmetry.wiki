@@ -43,7 +43,7 @@
 
 ![Projects](https://img.shields.io/badge/Projects-18-blue)
 ![Languages](https://img.shields.io/badge/Languages-Python%2C%20R%2C%20Rust-yellow)
-![Scope](https://img.shields.io/badge/Scope-Scientific%20%26%20Mathematical-brightgreen)
+![Scope](https://img.shields.io/badge/Scope-Scientific%20%26%20Mathematical-green)
 
 ### Keçeci Projects
 
@@ -1696,10 +1696,10 @@ https://mcusercontent.com/725f07a1d1a4337416c3129fd/images/df50a12c-8605-99c3-4a
 73. Becoming a peer reviewer, Elsevier, 2021
 74. Certified Peer Reviewer Course, Elsevier, 2021
 75. Fundamentals of peer review, Elsevier, 2021
-76. Newsela Certified Educator Program, Newsela Learning, 18.01.2021	 https://verify.skilljar.com/c/p552dp5oqc5y
+76. Newsela Certified Educator Program, Newsela Learning, 18.01.2021, https://verify.ar.com/c/p552dp5oqc5y
 77. WeVideo Expert Creator, 2021
 78. Wakelet Community Leader, 2020
-79. 0.504x: Sorting Truth from Fiction: Civic Online Reasoning, 16.11.2020, edX & MITx https://courses.edx.org/certificates/045b69cbc5ce45ba87f5736e2d3068cf
+79. 0.504x: Sorting Truth from Fiction: Civic Online Reasoning, 16.11.2020, edX & MITx, https://courses.edx.org/certificates/045b69cbc5ce45ba87f5736e2d3068cf
 80. ISO 9001:2015 Kalite Yönetim Sistemi Temel Eğitimi (Quality Management System Basic Training), Sigmacert, 05.11.2020
 81. Certified Edjineer, 2020
 82. Sountrap Certified Educator & Expert, 2020
@@ -1849,55 +1849,64 @@ https://mcusercontent.com/725f07a1d1a4337416c3129fd/images/df50a12c-8605-99c3-4a
 
 # Digital Badges & Certificates
 
-    1. https://www.credly.com/users/mkececi 
-    2. https://badges.parchment.com/public/collections/55f6069cb6a8861abd957632b5a465a9 
-    3. https://badges.parchment.com/public/issuers/yP8s_p1_RW2xLbBXM_NL0Q/badges
-    4. https://www.credential.net/profile/mkececi/wallet 
-    5. https://openbadgepassport.com/app/profile/15961 
-    6. https://edex.adobe.com/community/member/_9cgemrxj 
-    7. https://badgelist.com/u/mkececi 
-    8. https://badgelist.com/u/Mehmet-Kececi 
-    9. https://www.linkedin.com/learning/certificates/47b23dc546a920aa98f813617e795e8ea9e034f99ad58a78cc68e794c72d5eac 
-    10. https://www.linkedin.com/learning/certificates/bfd9e11dc7c9a6044f5074f2bd5dbf6bd48e4688f539a650f8a3686fcd7d7538 
-    11. https://www.linkedin.com/learning/certificates/be80476d7cceb1ae0b14736dcdab70d163a6b339815af5ad73dbf0f44d9ad41e 
-    12. https://www.linkedin.com/learning/certificates/048fd7c6079df7c079fa6fa64648d2a9dfec1e4dcd7a5ed8e524ee7afa8e6fda 
-    13. https://badges.plus.columbia.edu/4e747f60-0ebc-423c-a7ac-ff8ab8da3f0d 
-    14. https://badges.plus.columbia.edu/18f4fbec-2b56-41b0-8460-f4a61a58d5ed 
-    15. https://mcusercontent.com/725f07a1d1a4337416c3129fd/images/df50a12c-8605-99c3-4a6f-a6223364cd3c.png 
-    16. https://verify.skilljar.com/c/p552dp5oqc5y 
-    17. https://verify.skilljar.com/c/k86h2o7qxjbg 
-    18. https://verify.skilljar.com/c/tqo7aiesb6tr 
-    19. https://verify.skilljar.com/c/6ii26u8oqke7 
-    20. https://verify.skilljar.com/c/shkbvnp3eyq5 
-    21. https://verify.skilljar.com/c/cgvzjyvboprs 
-    22. https://verify.skilljar.com/c/ex9egmt93aqf 
-    23. https://verify.skilljar.com/c/wvyzyrmo8n7i 
-    24. https://verify.skilljar.com/c/gafbb2325b9a 
-    25. https://pennylane.ai/profile/mkececi 
-    26. https://learn.microsoft.com/en-us/users/mkececi 
-    27. https://badges.plus.columbia.edu/profile/mehmetkeeci404433/wallet 
-    28. https://www.coursera.org/user/f50fe5dc943341246de13b30169ed87d
-    29. https://www.brighttalk.com/mybrighttalk/recently-viewed
-    30. https://wakelet.com/@mkececi
-    31. https://medium.com/@mkececi 
-    32. https://www.growkudos.com/profile/Mehmet_Ke%C3%A7eci 
-    33. https://anaconda.org/bilgi 
-    34. https://pypi.org/user/WhiteSymmetry 
-    35. https://github.com/WhiteSymmetry
-    36. https://osf.io/j9f5c/ 
-    37. https://figshare.com/authors/Mehmet_Ke_eci/14301782 
-    38. https://www.goodreads.com/author/show/12062046.Mehmet_Ke_eci 
-    39. https://hcommons.org/members/mkececi
-    40. https://cv.hal.science/mehmet-kececi
-    41. https://digitalworld.coursify.me
-    42. https://www.open.edu/openlearn/profiles/zw123087/achievements
+1. https://www.credly.com/users/mkececi 
+1. https://badges.parchment.com/public/collections/55f6069cb6a8861abd957632b5a465a9 
+1. https://badges.parchment.com/public/issuers/yP8s_p1_RW2xLbBXM_NL0Q/badges
+1. https://www.credential.net/profile/mkececi/wallet 
+1. https://openbadgepassport.com/app/profile/15961 
+1. https://edex.adobe.com/community/member/_9cgemrxj 
+1. https://badgelist.com/u/mkececi 
+1. https://badgelist.com/u/Mehmet-Kececi 
+1. https://www.linkedin.com/learning/certificates/47b23dc546a920aa98f813617e795e8ea9e034f99ad58a78cc68e794c72d5eac 
+1. https://www.linkedin.com/learning/certificates/bfd9e11dc7c9a6044f5074f2bd5dbf6bd48e4688f539a650f8a3686fcd7d7538 
+1. https://www.linkedin.com/learning/certificates/be80476d7cceb1ae0b14736dcdab70d163a6b339815af5ad73dbf0f44d9ad41e 
+1. https://www.linkedin.com/learning/certificates/048fd7c6079df7c079fa6fa64648d2a9dfec1e4dcd7a5ed8e524ee7afa8e6fda 
+1. https://badges.plus.columbia.edu/4e747f60-0ebc-423c-a7ac-ff8ab8da3f0d 
+1. https://badges.plus.columbia.edu/18f4fbec-2b56-41b0-8460-f4a61a58d5ed 
+1. https://mcusercontent.com/725f07a1d1a4337416c3129fd/images/df50a12c-8605-99c3-4a6f-a6223364cd3c.png
+1. https://verify.skilljar.com/c/cgc4icsbcvbg
+1. https://verify.skilljar.com/c/5n8nbq9f774r
+1. https://verify.skilljar.com/c/hwrsm9e3xch3
+1. https://verify.skilljar.com/c/n5n3qbzvs7rk
+1. https://verify.skilljar.com/c/kqxbvjnyhkjr
+1. https://verify.skilljar.com/c/8xksegkr7tiz
+1. https://verify.skilljar.com/c/p552dp5oqc5y 
+1. https://verify.skilljar.com/c/k86h2o7qxjbg 
+1. https://verify.skilljar.com/c/tqo7aiesb6tr 
+1. https://verify.skilljar.com/c/6ii26u8oqke7 
+1. https://verify.skilljar.com/c/shkbvnp3eyq5 
+1. https://verify.skilljar.com/c/cgvzjyvboprs 
+1. https://verify.skilljar.com/c/ex9egmt93aqf 
+1. https://verify.skilljar.com/c/wvyzyrmo8n7i 
+1. https://verify.skilljar.com/c/gafbb2325b9a
+1. https://pennylane.ai/profile/mkececi 
+1. https://learn.microsoft.com/en-us/users/mkececi 
+1. https://badges.plus.columbia.edu/profile/mehmetkeeci404433/wallet 
+1. https://www.coursera.org/account/accomplishments/certificate/FKT59GZXJQPS
+1. https://www.coursera.org/account/accomplishments/certificate/T4RGHM49UEV5
+1. https://www.brighttalk.com/webcast/6793/591340
+1. https://www.brighttalk.com/webcast/6793/635461
+1. https://wakelet.com/@mkececi
+1. https://medium.com/@mkececi 
+1. https://www.growkudos.com/profile/Mehmet_Ke%C3%A7eci 
+1. https://anaconda.org/bilgi 
+1. https://pypi.org/user/WhiteSymmetry 
+1. https://github.com/WhiteSymmetry
+1. https://osf.io/j9f5c/ 
+1. https://figshare.com/authors/Mehmet_Ke_eci/14301782 
+1. https://www.goodreads.com/author/show/12062046.Mehmet_Ke_eci 
+1. https://hcommons.org/members/mkececi
+1. https://cv.hal.science/mehmet-kececi
+1. https://digitalworld.coursify.me
+1. https://www.open.edu/openlearn/profiles/zw123087/achievements
+   
 100% completed:
-        a. Aerospace Propulsion
-        b. Aerospace Engineering
-        c. VCE Physics Astronomy Course
-        d. Special Class through NASA
-        e. Teaching Astronomy Online
-        f. Flight mechanics - The basis
+a. Aerospace Propulsion
+b. Aerospace Engineering
+c. VCE Physics Astronomy Course
+d. Special Class through NASA
+e. Teaching Astronomy Online
+f. Flight mechanics - The basis
 
 ---
 
