@@ -1898,6 +1898,9 @@ https://mcusercontent.com/725f07a1d1a4337416c3129fd/images/df50a12c-8605-99c3-4a
 1. https://hcommons.org/members/mkececi
 1. https://cv.hal.science/mehmet-kececi
 1. https://digitalworld.coursify.me
+1. https://connect.symfony.com/profile/mkececi
+1. https://hackaday.io/pages/884180
+1. https://www.producthunt.com/@mkecheci
 1. https://www.open.edu/openlearn/profiles/zw123087/achievements
    
 100% completed:
