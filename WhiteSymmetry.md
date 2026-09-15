@@ -24,6 +24,7 @@
 [![Open Work Flow Articles (OWFAs)](https://img.shields.io/badge/OpenWorkFlowArticles-0077B5?style=for-the-badge&logo=openworkflowarticles&logoColor=white)](https://workflowhub.eu/collections/34)
 [![Open Science Knowledge Articles (OSKAs)](https://img.shields.io/badge/OpenScienceKnowledgeArticles-0077B5?style=for-the-badge&logo=openscienceknowledgearticles&logoColor=white)](https://works.hcommons.org/collections/03072025/)
 [![OSF](https://img.shields.io/badge/OpenScienceOutputArticles-0077B5?style=for-the-badge&logo=openscienceuutputarticles&logoColor=white)](https://osf.io/j9f5c)
+[![ISNI](https://img.shields.io/badge/ISNI-0077B5?style=for-the-badge&logo=isni&logoColor=white)](https://isni.org/isni/0000000530972211)
 
 ---
   <a
@@ -1455,6 +1456,8 @@ Keçeci, M.. (2021). Türkish Lira. Zenodo. https://doi.org/10.5281/zenodo.47241
 
 1. https://www.scopus.com/authid/detail.uri?authorId=39762289000
 
+1. https://isni.org/isni/0000000530972211
+
 ---
 
 # Books:
@@ -1571,7 +1574,7 @@ Keçeci, M.. (2021). Türkish Lira. Zenodo. https://doi.org/10.5281/zenodo.47241
 
 1. https://www.overdrive.com/creators/937291/mehmet-kececi
 
-1. 1. https://www.amazon.com/stores/Mehmet-Ke%C3%A7eci/author/B00WH281P0 (achive)
+1. https://www.amazon.com/stores/Mehmet-Ke%C3%A7eci/author/B00WH281P0 (achive)
 
 ---
 
@@ -1603,6 +1606,8 @@ Keçeci, M.. (2021). Türkish Lira. Zenodo. https://doi.org/10.5281/zenodo.47241
 
 1. https://cv.hal.science/mehmet-kececi
 
+1. https://isni.org/isni/0000000530972211
+
 
 # Scientific IDs
 
@@ -1619,6 +1624,8 @@ Keçeci, M.. (2021). Türkish Lira. Zenodo. https://doi.org/10.5281/zenodo.47241
 1. Ciência ID: 411D- 32F4-237F
 
 1. Google Scholar: PleXSXMAAAAJ
+
+1. ISNI: 0000000530972211
 
 ---
 
