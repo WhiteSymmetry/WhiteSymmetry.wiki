@@ -56,7 +56,11 @@ Reviewer (~30 International Scientific Journal, 2012 - ***, > 250 English, Turki
 
 # International & National Papers, Scientific Symposium, Announcements, Conference Proceedings, etc.:
 
-Keçeci, M. (2026). kececicurve (Version V1) [Data set]. Open Dataverse Articles (ODAs), Harvard Dataverse. https://doi.org/10.7910/DVN/BWKWOY
+Keçeci, M. (2026). r3cal: Çok Dilli, Gömülebilir ve Standartlara Uygun Bir Direnç Renk Kodu Hesaplayıcı Kütüphanesi. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.23251543
+
+Keçeci, M. (2026). Signal Enhancement in X-Ray Technologies: Theoretical Foundations, Technological Implications, and Future Perspectives. SSRN. http://dx.doi.org/10.2139/ssrn.7579539 
+
+Keçeci, M. (2026). kececicurve (Version V1) [Data set]. Open Dataverse Articles (ODAs), Harvard Dataverse. https://doi.org/10.7910/DVN/BWKWOY; https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/BWKWOY
 
 Keçeci, M. (2026). X-Ray Amplification: Physics, Technology, and Perspectives. Open Pub Articles (OPAs). https://doi.org/10.21428/aaf7bfa8.e4eab22d
   
@@ -878,8 +882,6 @@ Keçeci, M.. (2021). Türkish Lira. Zenodo. https://doi.org/10.5281/zenodo.47241
 
 1. Keçeci, M. (2025). KHA-256: A Next-Generation Cryptographic Hash Function Based on Keçeci Numbers and Mathematical Constants. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.18156885
 
-1. Keçeci, M. (2025). KHA-256: A Next-Generation Cryptographic Hash Function Based on Keçeci Numbers and Mathematical Constants. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.18156885
-
 1. Keçeci, M. (2025). KHA-256. GitHub, PyPI, Anaconda, Zenodo. https://doi.org/10.5281/zenodo.18089401 & https://github.com/WhiteSymmetry/kha256 & https://pypi.org/project/kha256 & https://anaconda.org/bilgi/kha256 
 
 1. Keçeci, M. (2025). From Chaos to Clarity: The Keçeci Layout for Order-Dependent Systems. https://doi.org/10.5281/zenodo.17665770
@@ -1398,15 +1400,18 @@ Keçeci, M.. (2021). Türkish Lira. Zenodo. https://doi.org/10.5281/zenodo.47241
 
 # Internships, Courses, Certificates
 
+1. Mentoring Programme – IEC Member mentees, IEC Academy & Capacity Building, 9 Oct. 2026.
+1. New IEC Standardization Expert, IEC Academy & Capacity Building, 9 Oct. 2026.
+1. Online Standards Development (authoring), IEC Academy & Capacity Building, 9 Oct. 2026.
 1. Introduction to Quantum Computing, Quandela Hub, Oct. 06, 2026. https://training.quandela.com/certificate/CERT-2026-H66BJHMP
 1. AMD ROCm Certified Associate, AMD AI Academy, Oct 06, 2026-Oct 06, 2028. https://www.credly.com/badges/16e4dc1e-6222-4218-8446-1b73af4e8ebd
-2. Digital well-being by design: a whole-school approach, 2026, https://www.europeanschoolnetacademy.eu/certificates/1c76e9c17b6e4606bea89104061f456c
-3. AI on AMD, 11 Sep 2026, AMD AI Academy, https://academy.amd.com/certs/31042/D2B26D1D192A43549C46508592F73776166320.pdf
-4. AI Agents 101: Building AI Agents with MCP and Open-Source Inference, 11 Sep 2026, AMD AI Academy, https://academy.amd.com/certs/31042/D2B26D1D192A43549C46508592F73776166281.pdf
-2. Develocity Build Analysis and Optimization, DPE University: Gradle Inc., July 5, 2026, Yeterlilik Kimliği (ID): 6ae5b67a-afb2-40ed-808b-8b84877c8332
-3. Quantum Computing & Programming, QNickel Workshop, QPoland, Fundacja Quantum AI, QWorld, Qiskit, QNickel26-5, May 2026.
-4. Certificate of Appreciation. This certificate is proudly. Presented to Mehmet Keçeci in recognition of exceptional professionalism, timely feedback, and thoughtful academic evaluation during the peer-review process of the manuscript titled: "...". icSmartGrid 2026, Suceava/Romania.
-5. Quantum Computing & Programming, QSilver Workshop, QPloand, QWORLD, Fundacja Quantum AI, QSilver36-1, March 2026.
+1. Digital well-being by design: a whole-school approach, 2026, https://www.europeanschoolnetacademy.eu/certificates/1c76e9c17b6e4606bea89104061f456c
+1. AI on AMD, 11 Sep 2026, AMD AI Academy, https://academy.amd.com/certs/31042/D2B26D1D192A43549C46508592F73776166320.pdf
+1. AI Agents 101: Building AI Agents with MCP and Open-Source Inference, 11 Sep 2026, AMD AI Academy, https://academy.amd.com/certs/31042/D2B26D1D192A43549C46508592F73776166281.pdf
+1. Develocity Build Analysis and Optimization, DPE University: Gradle Inc., July 5, 2026, Yeterlilik Kimliği (ID): 6ae5b67a-afb2-40ed-808b-8b84877c8332
+1. Quantum Computing & Programming, QNickel Workshop, QPoland, Fundacja Quantum AI, QWorld, Qiskit, QNickel26-5, May 2026.
+1. Certificate of Appreciation. This certificate is proudly. Presented to Mehmet Keçeci in recognition of exceptional professionalism, timely feedback, and thoughtful academic evaluation during the peer-review process of the manuscript titled: "...". icSmartGrid 2026, Suceava/Romania.
+1. Quantum Computing & Programming, QSilver Workshop, QPloand, QWORLD, Fundacja Quantum AI, QSilver36-1, March 2026.
 6. Quantum Anneling, QCobalt Workshop, QCobalt8-10, QPakistan, QWorld, October 2025
 7. Quantum Sensing Workshop, Building Quantum Foundation QBarsaat 2025, Quantum Sensing Workshop1-3, QPakistan, QWorld, October 2025.
 8. 2025 Quantum Program, The Washington Institute for STEM, Entrepreneurship and Research, Badge ID: 049a61e1-4dfe-415c-a788-9faebf0aa085, 08/21/2025.	 https://www.virtualbadge.io/certificate-validator?credential=049a61e1-4dfe-415c-a788-9faebf0aa085 
