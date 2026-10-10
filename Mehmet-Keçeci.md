@@ -1,3 +1,8 @@
+# WhiteSymmetry (BeyazSimetri): Mehmet Keçeci
+
+## WhiteSymmetry <img src="https://github.com/WhiteSymmetry/WhiteSymmetry/blob/main/docs/logo.png" alt="WhiteSymmetry" align="right" height="140"/>
+
+---
 
 ![GitHub followers](https://img.shields.io/github/followers/WhiteSymmetry?label=Follow&style=social)
 
@@ -27,6 +32,7 @@
 [![ISNI](https://img.shields.io/badge/ISNI-0077B5?style=for-the-badge&logo=isni&logoColor=white)](https://isni.org/isni/0000000530972211)
 
 ---
+
   <a
     id="cy-effective-orcid-url"
     class="underline"
@@ -40,6 +46,7 @@
         alt="ORCID iD icon"/>
       https://orcid.org/0000-0001-9937-9839
     </a>
+    
 ---
 
 ![Projects](https://img.shields.io/badge/Projects-18-blue)
