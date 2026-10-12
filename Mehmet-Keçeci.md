@@ -1,27 +1,53 @@
 # WhiteSymmetry (BeyazSimetri): Mehmet Keçeci
 
-## WhiteSymmetry <img src="https://github.com/WhiteSymmetry/WhiteSymmetry/blob/main/docs/logo.png" alt="WhiteSymmetry" align="right" height="140"/>
+---
+
+## WhiteSymmetry <img src="https://github.com/WhiteSymmetry/WhiteSymmetry/blob/main/docs/logo.png" alt="WhiteSymmetry" align="right" height="120"/>
 
 ---
 
 ![GitHub followers](https://img.shields.io/github/followers/WhiteSymmetry?label=Follow&style=social)
-
-
 ![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=WhiteSymmetry&theme=2077&name=WhiteSymmetry)
 ![](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=WhiteSymmetry&theme=2077)
 ![](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=WhiteSymmetry&theme=2077)
 ![](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=WhiteSymmetry&theme=2077)
 ![](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=WhiteSymmetry&theme=2077&utcOffset=0)
 
+---
 
-[![Mehmet Keçeci's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=WhiteSymmetry&bg_color=fffff0&color=708090&line=24292e&point=24292e&area=true&hide_border=true)](https://github.com/WhiteSymmetry/WhiteSymmetry)
+[![Profile details](https://raw.githubusercontent.com/WhiteSymmetry/WhiteSymmetry/main/profile-summary-card-output/blueberry/0-profile-details.svg)](https://github.com/WhiteSymmetry)
 
+[![Repos per language](https://raw.githubusercontent.com/WhiteSymmetry/WhiteSymmetry/main/profile-summary-card-output/blueberry/1-repos-per-language.svg)](https://github.com/WhiteSymmetry)
+
+[![Most commit language](https://raw.githubusercontent.com/WhiteSymmetry/WhiteSymmetry/main/profile-summary-card-output/blueberry/2-most-commit-language.svg)](https://github.com/WhiteSymmetry)
+
+[![Stats](https://raw.githubusercontent.com/WhiteSymmetry/WhiteSymmetry/main/profile-summary-card-output/blueberry/3-stats.svg)](https://github.com/WhiteSymmetry)
+
+[![Productive time](https://raw.githubusercontent.com/WhiteSymmetry/WhiteSymmetry/main/profile-summary-card-output/blueberry/4-productive-time.svg)](https://github.com/WhiteSymmetry)
+
+---
+
+### Bu yılın katkı takvimi
+
+![Bu yılın GitHub katkı takvimi](./metrics.plugin.calendar.svg)
+
+### Tüm geçmişin katkı takvimi
+
+![Tüm geçmişin GitHub katkı takvimi](./metrics.plugin.calendar.full.svg)
 
 [![Orcid](https://img.shields.io/badge/Orcid-12100E?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0000-0001-9937-9839)
 [![ResearchGate](https://img.shields.io/badge/ResearchGate-0077B5?style=for-the-badge&logo=researchgate&logoColor=white)](https://www.researchgate.net/profile/Mehmet-Kececi)
 [![Google Scholar](https://img.shields.io/badge/GoogleScholar-0077B5?style=for-the-badge&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=PleXSXMAAAAJ&hl=en)
 [![Academia](https://img.shields.io/badge/Academia-0077B5?style=for-the-badge&logo=academia&logoColor=white)](https://independent.academia.edu/mkececi)
 [![SciProfiles](https://img.shields.io/badge/SciProfiles-0077B5?style=for-the-badge&logo=academia&logoColor=white)](https://sciprofiles.com/profile/mkececi)
+
+---
+
+### Languages
+
+![Languages used](./metrics.plugin.languages.svg)
+
+---
 
 
 [![Open Science Articles (OSAs)](https://img.shields.io/badge/OpenScienceArticles-0077B5?style=for-the-badge&logo=opensciencearticles&logoColor=white)](https://zenodo.org/communities/bilginomi/records)
@@ -62,6 +88,8 @@ Reviewer (~30 International Scientific Journal, 2012 - ***, > 250 English, Turki
 ---
 
 # International & National Papers, Scientific Symposium, Announcements, Conference Proceedings, etc.:
+
+Keçeci, M. (2026). Applications and Significance of Magneto-Optical Garnets in Quantum Computing and the Quantum Internet. https://doi.org/10.5281/zenodo.23308278
 
 Keçeci, M. (2026). Magnetooptik Granatların Kuantum Bilgisayarlar ve Kuantum İnternet Alanındaki Kullanımı ve Önemi. https://doi.org/10.5281/zenodo.23289589
 
