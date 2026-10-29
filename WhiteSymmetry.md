@@ -14,6 +14,7 @@
 ![](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=WhiteSymmetry&theme=2077&utcOffset=0)
 
 ---
+[![Scholar](https://raw.githubusercontent.com/WhiteSymmetry/WhiteSymmetry/main/images/bibliometrics.svg)](https://scholar.google.com/citations?user=PleXSXMAAAAJ)
 
 [![Profile details](https://raw.githubusercontent.com/WhiteSymmetry/WhiteSymmetry/main/profile-summary-card-output/blueberry/0-profile-details.svg)](https://github.com/WhiteSymmetry)
 
@@ -88,6 +89,8 @@ Reviewer (~30 International Scientific Journal, 2012 - ***, > 250 English, Turki
 ---
 
 # International & National Papers, Scientific Symposium, Announcements, Conference Proceedings, etc.:
+
+Keçeci, M. (2026). NV Merkezlerinde Kesirli Kuantum Bellek Tespiti: Model Seçimi, SNR ve Protokol Sayısı Kriterler. https://doi.org/10.5281/zenodo.23751138
 
 Keçeci, M. (2026). Kesirli Kuantum Dinamiği Altında Stratum Mimarisi: NV-Weyl-Majorana Karma Sistemlerinde Topolojik Koruma, Kuantum Hata Düzeltme ve Işınlanma. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.23605556
 
