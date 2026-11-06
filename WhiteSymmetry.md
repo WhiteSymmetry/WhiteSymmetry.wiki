@@ -41,6 +41,8 @@
 [![Google Scholar](https://img.shields.io/badge/GoogleScholar-0077B5?style=for-the-badge&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=PleXSXMAAAAJ&hl=en)
 [![Academia](https://img.shields.io/badge/Academia-0077B5?style=for-the-badge&logo=academia&logoColor=white)](https://independent.academia.edu/mkececi)
 [![SciProfiles](https://img.shields.io/badge/SciProfiles-0077B5?style=for-the-badge&logo=academia&logoColor=white)](https://sciprofiles.com/profile/mkececi)
+[![ISNI](https://img.shields.io/badge/ISNI-0077B5?style=for-the-badge&logo=isni&logoColor=white)](https://isni.org/isni/0000000530972211)
+
 
 ---
 
@@ -54,8 +56,10 @@
 [![Open Science Articles (OSAs)](https://img.shields.io/badge/OpenScienceArticles-0077B5?style=for-the-badge&logo=opensciencearticles&logoColor=white)](https://zenodo.org/communities/bilginomi/records)
 [![Open Work Flow Articles (OWFAs)](https://img.shields.io/badge/OpenWorkFlowArticles-0077B5?style=for-the-badge&logo=openworkflowarticles&logoColor=white)](https://workflowhub.eu/collections/34)
 [![Open Science Knowledge Articles (OSKAs)](https://img.shields.io/badge/OpenScienceKnowledgeArticles-0077B5?style=for-the-badge&logo=openscienceknowledgearticles&logoColor=white)](https://works.hcommons.org/collections/03072025/)
-[![OSF](https://img.shields.io/badge/OpenScienceOutputArticles-0077B5?style=for-the-badge&logo=openscienceuutputarticles&logoColor=white)](https://osf.io/j9f5c)
-[![ISNI](https://img.shields.io/badge/ISNI-0077B5?style=for-the-badge&logo=isni&logoColor=white)](https://isni.org/isni/0000000530972211)
+[![OSF](https://img.shields.io/badge/OSF-0077B5?style=for-the-badge&logo=osf&logoColor=white)](https://osf.io/j9f5c)
+[![Açık Bilim Veri Alanı (ABVA)](https://img.shields.io/badge/AçıkBilimVeriAlanı(ABVA)-0077B5?style=for-the-badge&logo=osf&logoColor=white)](https://aperta.ulakbim.gov.tr/communities/abva/records)
+[![Açık Bilim Veri Alanı (ABVA)](https://img.shields.io/badge/AçıkBilimVeriAlanı(ABVA)-0077B5?style=for-the-badge&logo=osf&logoColor=white)](https://aperta.ulakbim.gov.tr/communities/abva/records)
+[![Open Pub Articles (OPAs)](https://img.shields.io/badge/OpenPubArticles(OPAs)-0077B5?style=for-the-badge&logo=osf&logoColor=white)](https://opas.pubpub.org/)
 
 ---
 
