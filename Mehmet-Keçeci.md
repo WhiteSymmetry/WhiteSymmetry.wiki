@@ -42,6 +42,7 @@
 [![Academia](https://img.shields.io/badge/Academia-0077B5?style=for-the-badge&logo=academia&logoColor=white)](https://independent.academia.edu/mkececi)
 [![SciProfiles](https://img.shields.io/badge/SciProfiles-0077B5?style=for-the-badge&logo=academia&logoColor=white)](https://sciprofiles.com/profile/mkececi)
 [![ISNI](https://img.shields.io/badge/ISNI-0077B5?style=for-the-badge&logo=isni&logoColor=white)](https://isni.org/isni/0000000530972211)
+[![Colab](https://img.shields.io/badge/Colab-0077B5?style=for-the-badge&logo=isni&logoColor=white)](https://colab.ws/researchers/R-3FBF8-05DEC-SV71E)
 
 
 ---
@@ -124,6 +125,8 @@ Keçeci, M. (2026). Applications and Significance of Magneto-Optical Garnets in 
 Keçeci, M. (2026). Magnetooptik Granatların Kuantum Bilgisayarlar ve Kuantum İnternet Alanındaki Kullanımı ve Önemi. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.23289589
 
 Keçeci, M. (2026). Sınırdaki Paradigma Değişimi: Kuantum Tünelleme Bariyerinden Karbon Nanotüplere ve Hesaplama Gücüne Uzanan Kuantum Limitleri. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.23267798
+
+Keçeci, M. (2026). r3cal: A Multilingual, Embeddable, and Standards-Compliant Library for Resistor Color Code Calculation. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.24112608
 
 Keçeci, M. (2026). r3cal: Çok Dilli, Gömülebilir ve Standartlara Uygun Bir Direnç Renk Kodu Hesaplayıcı Kütüphanesi. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.23251543
 
