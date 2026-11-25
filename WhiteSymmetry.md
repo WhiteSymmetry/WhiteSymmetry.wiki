@@ -94,7 +94,17 @@ Reviewer (~30 International Scientific Journal, 2012 - ***, > 250 English, Turki
 
 # International & National Papers, Scientific Symposium, Announcements, Conference Proceedings, etc.:
 
-Keçeci, M. (2026). Detecting Fractional Quantum Memory in NV Centers: Model Selection, SNR, and Protocol-Count Criteria. https://doi.org/10.5281/zenodo.23997739
+Keçeci, M. (2026). Stratum Architecture Under Fractional Quantum Dynamics: Topological Protection, Quantum Error Correction and Teleportation in NV-Weyl-Majorana Hybrid Systems. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.24419337
+
+Keçeci, M. (2026). From Carbon Nanostructures to Fractional Quantum Dynamics: Defect Mechanics of Multi-Walled Carbon Nanotubes and Topological Protection in Stratum Hybrid Quantum Architectures. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.24316045
+
+Keçeci, M. (2026). Karbon Nano-Yapılardan Kesirli Kuantum Dinamiğine: Çok Duvarlı Karbon Nanotüplerin Kusur Mekaniği ve Stratum Hibrit Kuantum Mimarilerinde Topolojik Koruma. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.24295791
+
+Keçeci, M. (2026). From Bioinformatics to a Philosophy of Science Framework: The Stones Paved Along the Way. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.24280633
+
+Keçeci, M. (2026). Biyoenformatikten Bir Bilim Felsefesi Çerçevesine Giden Yolda Döşenen Taşlar. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.24280350
+
+Keçeci, M. (2026). Detecting Fractional Quantum Memory in NV Centers: Model Selection, SNR, and Protocol-Count Criteria. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.23997739
 
 Keçeci, M. (2026). Paradigm Shift at the Boundary: Quantum Limits from Tunneling Barriers to Carbon Nanotubes and Computational Power. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.23946585
 
@@ -491,6 +501,12 @@ Keçeci, M. (2026). Microbenchmark Performance Analysis: Python 3.15.0a3 vs 3.11
 ---
 
 # Yazılım/Software/Animation/Image/Table/Other
+
+Keçeci, M. (2026). kha256: Keçeci Hash Algorithm (Keçeci Hash Algoritması), KHA-256 [Data set]. ResearchGate. https://doi.org/10.13140/RG.2.2.35270.64324
+
+Keçeci, M. (2025). adnus [Data set]. ResearchGate. https://doi.org/10.13140/RG.2.2.13460.26248
+
+Keçeci, M. (2026). adnus (AdNuS): Advanced Number Systems. Açık Bilim Veri Alanı (ABVA), Aperta. https://doi.org/10.5281/zenodo.16341919
 
 Keçeci, M. (2026). mlfp. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.23549172
 
