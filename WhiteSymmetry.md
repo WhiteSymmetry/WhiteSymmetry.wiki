@@ -1334,8 +1334,6 @@ Keçeci, M.. (2021). Türkish Lira. Zenodo. https://doi.org/10.5281/zenodo.47241
 
 1. https://www.lulu.com/spotlight/mkececi
 
-1. https://www.overdrive.com/creators/937291/mehmet-kececi
-
 1. https://www.amazon.com/stores/Mehmet-Ke%C3%A7eci/author/B00WH281P0 (achive)
 
 ---
@@ -1370,6 +1368,7 @@ Keçeci, M.. (2021). Türkish Lira. Zenodo. https://doi.org/10.5281/zenodo.47241
 1. https://www.producthunt.com/@mkecheci
 1. https://loop.frontiersin.org/people/905355/overview
 1. https://portfolium.com/mkececi
+1. https://prefix.dev/channels/bilgi
 
 
 # Scientific IDs
